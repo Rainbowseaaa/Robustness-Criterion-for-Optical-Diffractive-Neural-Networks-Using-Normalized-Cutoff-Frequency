@@ -1,0 +1,21 @@
+2025-12-15 15:39:35:INFO:Connections per pixel is 200.33125000000004 pixels, NCF=0.33296568372422114
+2025-12-15 15:39:35:INFO:Optical model build successfully
+2025-12-15 15:39:40:INFO:Model: model5, Layer: 1, Shiftx: 0.0, Loss: 0.1330099970903955, Accuracy: 0.9625
+2025-12-15 15:39:43:INFO:Model: model5, Layer: 1, Shiftx: 0.1875, Loss: 0.1432606676369434, Accuracy: 0.9603
+2025-12-15 15:39:45:INFO:Model: model5, Layer: 1, Shiftx: 0.375, Loss: 0.20380743824039835, Accuracy: 0.9463
+2025-12-15 15:39:47:INFO:Model: model5, Layer: 1, Shiftx: 0.5625, Loss: 0.43490339079989665, Accuracy: 0.8959
+2025-12-15 15:39:50:INFO:Model: model5, Layer: 1, Shiftx: 0.75, Loss: 1.058940844445289, Accuracy: 0.6859
+2025-12-15 15:39:52:INFO:Model: model5, Layer: 1, Shiftx: 0.9375000596046448, Loss: 1.813839545732812, Accuracy: 0.3955
+2025-12-15 15:39:54:INFO:Model: model5, Layer: 1, Shiftx: 1.125, Loss: 2.2159277064890803, Accuracy: 0.2316
+2025-12-15 15:39:57:INFO:Model: model5, Layer: 1, Shiftx: 1.3125, Loss: 2.330806505830982, Accuracy: 0.1714
+2025-12-15 15:39:59:INFO:Model: model5, Layer: 1, Shiftx: 1.5, Loss: 2.370528311669072, Accuracy: 0.1606
+2025-12-15 15:40:02:INFO:Model: model5, Layer: 1, Shiftz: 0.0, Loss: 0.1330099970903955, Accuracy: 0.9625
+2025-12-15 15:40:04:INFO:Model: model5, Layer: 1, Shiftz: 4.156250476837158, Loss: 0.34238241443151163, Accuracy: 0.9078
+2025-12-15 15:40:06:INFO:Model: model5, Layer: 1, Shiftz: 8.312500953674316, Loss: 1.6056685417513303, Accuracy: 0.4162
+2025-12-15 15:40:09:INFO:Model: model5, Layer: 1, Shiftz: 12.46875, Loss: 2.188484614408469, Accuracy: 0.1938
+2025-12-15 15:40:11:INFO:Model: model5, Layer: 1, Shiftz: 16.625001907348633, Loss: 2.25081239169157, Accuracy: 0.1929
+2025-12-15 15:40:13:INFO:Model: model5, Layer: 1, Shiftz: 20.781251907348633, Loss: 2.4581326110453547, Accuracy: 0.0914
+2025-12-15 15:40:14:INFO:Accuracy figure saved to ./results/1215-121342-model_with_different_structures-trWI/robustness_analysis-1215-153935dHJq\combined_acc_impact.png
+2025-12-15 15:40:15:INFO:Loss figure saved to ./results/1215-121342-model_with_different_structures-trWI/robustness_analysis-1215-153935dHJq\combined_loss_impact.png
+2025-12-15 15:40:15:INFO:Grouped accuracy means saved to ./results/1215-121342-model_with_different_structures-trWI/robustness_analysis-1215-153935dHJq\grouped_acc_mean.csv
+2025-12-15 15:40:15:INFO:Grouped loss means saved to ./results/1215-121342-model_with_different_structures-trWI/robustness_analysis-1215-153935dHJq\grouped_loss_mean.csv

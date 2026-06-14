@@ -1,0 +1,570 @@
+import utils.model_io as mio
+import pandas as pd
+import copy
+import shutil
+import torch.nn as nn
+import string
+from datetime import datetime
+import torch
+import yaml
+import torchvision
+import os
+import numpy as np
+import matplotlib.pyplot as plt
+import random
+import logging
+from torch.utils.data import DataLoader
+from torchvision import transforms
+from utils.utils2 import *
+from model import DNN1, my_loss_function
+from tqdm import tqdm
+from transformers import get_cosine_schedule_with_warmup
+from model import optical_unit as ou
+from utils.utils import *
+from p3_train_with_different_params import model
+
+import logging
+logging.getLogger('matplotlib.font_manager').setLevel(logging.WARNING)
+
+# -----------------------------
+# config（健壮版，按你要求的精简实现）
+# -----------------------------
+def config(result_dir, prex, shiftx=None, shifty=None, shiftz=None):
+    import os, sys, shutil, string, random, logging, inspect
+    from datetime import datetime
+
+    args = {'shiftx': shiftx, 'shifty': shifty, 'shiftz': shiftz, 'model_prefix': prex}
+    exp = datetime.now().strftime("%m%d-%H%M%S") + ''.join(random.choices(string.ascii_letters + string.digits, k=4))
+    eva_dir = os.path.join(result_dir, f"robustness_analysis-{exp}")
+    os.makedirs(eva_dir, exist_ok=True)
+    args["result_dir"] = eva_dir
+    set_logger(eva_dir)
+
+    # 复制脚本快照（多重回退）
+    src = None
+    for cand in [globals().get('__file__'), sys.argv[0] if sys.argv else None, inspect.getsourcefile(lambda: 0)]:
+        if cand:
+            p = os.path.abspath(cand)
+            if os.path.isfile(p):
+                src = p; break
+    if src:
+        try:
+            shutil.copy(src, os.path.join(eva_dir, os.path.basename(src)))
+        except Exception as e:
+            logging.warning(f"Skip copying script snapshot: {e}")
+    else:
+        logging.warning("Skip copying script snapshot: script path not found.")
+
+    return args
+
+
+# -----------------------------
+# 你原来的 forward（保持不变）
+# -----------------------------
+def forward(model, x, shiftx=None, shifty=None):
+    if shifty is None:
+        shifty = [0] * 100
+    if shiftx is None:
+        shiftx = [0] * 100
+    x = x.to('cuda')
+    x = model.input_padding(x)
+    x = model.pad_prop(x, model.prop0)
+    x = model.mods[0](x, shiftx[0], shifty[0])
+    x = model.pad_prop(x, model.prop1)
+    x = model.mods[1](x, shiftx[1], shifty[1])
+    x = model.pad_prop(x, model.prop2)
+    x = model.mods[2](x, shiftx[2], shifty[2])
+    x = model.pad_prop(x, model.prop3)
+    x = model.mods[3](x, shiftx[3], shifty[3])
+    x = model.pad_prop(x, model.prop4)
+    s = model.sensor(x)
+    s = model.output_depad(s)
+    x = model.detec(s)
+    if x.dim() > 2:
+        x = x.squeeze(1)
+    return x, s
+
+
+# -----------------------------
+# （保留）你原来的单轴评估函数
+# -----------------------------
+def evaluate_robustness(args, model, model_args, layer_num=[0], shiftxs=[], shiftys=[], shiftzs=[]):
+    trans = transforms.Compose([
+        transforms.Resize(model.param['image_res']),
+        transforms.ToTensor(),
+    ])
+    dataset = torchvision.datasets.MNIST(root='./data', train=False, transform=trans, download=True)
+    dataloader = DataLoader(dataset=dataset, batch_size=128, num_workers=2, shuffle=False, persistent_workers=True)
+    cri_1 = nn.CrossEntropyLoss()
+    prefix = args['model_prefix']
+    with torch.no_grad():
+        if len(shiftxs) != 0:
+            sx_accs = []
+            sx_losses = []
+            for l in layer_num:
+                shiftx = shiftxs[l]
+                for sx in shiftx:
+                    sx_layers = [0] * model.layers_num
+                    # sx输入单位是待归一化的单位（沿用你的原写法）
+                    norm_factor = model.coor[0].px
+                    sx_layers[l] = sx * norm_factor
+                    sx_layers[l] = sx_layers[l] / model.coor[0].px
+                    right = 0
+                    losses = []
+                    for x, y in dataloader:
+                        x, y = x.to(model_args['device']), y.to(model_args['device'])
+                        pred, image = forward(model, x, shiftx=sx_layers)
+                        losses.append(cri_1(pred, y).item())
+                        right += (pred.argmax(1) == y).float().sum().item()
+                    sx_accs.append({'l': l, 'sx': sx.item() if hasattr(sx, 'item') else float(sx), 'acc': right / len(dataset), 'model': prefix})
+                    sx_losses.append({'l': l, 'sx': sx.item() if hasattr(sx, 'item') else float(sx), 'loss': np.mean(losses), 'model': prefix})
+                    logging.info(
+                        f"Model: {prefix}, Layer: {l}, Shiftx: {sx}, Loss: {np.mean(losses)}, Accuracy: {right / len(dataset)}")
+            pd.DataFrame(sx_accs).to_csv(f"{args['result_dir']}/sx_acc.csv", mode='a',
+                                         header=not os.path.exists(f"{args['result_dir']}/sx_acc.csv"), index=False)
+            pd.DataFrame(sx_losses).to_csv(f"{args['result_dir']}/sx_loss.csv", mode='a',
+                                           header=not os.path.exists(f"{args['result_dir']}/sx_loss.csv"), index=False)
+
+        if len(shiftys) != 0:
+            sy_accs = []
+            sy_losses = []
+            for l in layer_num:
+                shifty = shiftys[l]
+                for sy in shifty:
+                    sy_layers = [0] * model.layers_num
+                    norm_factor = model.coor[0].py
+                    sy_layers[l] = sy * norm_factor
+                    sy_layers[l] = sy_layers[l] / model.coor[0].py
+                    right = 0
+                    losses = []
+                    for x, y in dataloader:
+                        x, y = x.to(model_args['device']), y.to(model_args['device'])
+                        pred, image = forward(model, x, shifty=sy_layers)
+                        losses.append(cri_1(pred, y).item())
+                        right += (pred.argmax(1) == y).float().sum().item()
+                    sy_accs.append({'l': l, 'sy': sy.item() if hasattr(sy, 'item') else float(sy), 'acc': right / len(dataset), 'model': prefix})
+                    sy_losses.append({'l': l, 'sy': sy.item() if hasattr(sy, 'item') else float(sy), 'loss': np.mean(losses), 'model': prefix})
+                    logging.info(
+                        f"Model: {prefix}, Layer: {l}, Shifty: {sy}, Loss: {np.mean(losses)}, Accuracy: {right / len(dataset)}")
+            pd.DataFrame(sy_accs).to_csv(f"{args['result_dir']}/sy_acc.csv", mode='a',
+                                         header=not os.path.exists(f"{args['result_dir']}/sy_acc.csv"), index=False)
+            pd.DataFrame(sy_losses).to_csv(f"{args['result_dir']}/sy_loss.csv", mode='a',
+                                           header=not os.path.exists(f"{args['result_dir']}/sy_loss.csv"), index=False)
+
+        if len(shiftzs) != 0:
+            d0 = copy.deepcopy(model.distance)
+            sz_accs = []
+            sz_losses = []
+            for l in layer_num:
+                shiftz = shiftzs[l]
+                model.distance = copy.deepcopy(d0)
+                for sz in shiftz:
+                    right = 0
+                    losses = []
+                    norm_factor_z = model.coor[0].px**2
+                    model.distance[l] = model.distance[l] + sz * norm_factor_z
+                    model.distance[l + 1] = model.distance[l + 1] - sz * norm_factor_z
+                    model.prop0 = ou.Propagator(model.lamb, model.coor[0], model.distance[0], model_args['device'])
+                    model.prop1 = ou.Propagator(model.lamb, model.coor[1], model.distance[1], model_args['device'])
+                    model.prop2 = ou.Propagator(model.lamb, model.coor[2], model.distance[2], model_args['device'])
+                    model.prop3 = ou.Propagator(model.lamb, model.coor[3], model.distance[3], model_args['device'])
+                    for x, y in dataloader:
+                        x, y = x.to(model_args['device']), y.to(model_args['device'])
+                        pred, image = forward(model, x)
+                        losses.append(cri_1(pred, y).item())
+                        right += (pred.argmax(1) == y).float().sum().item()
+                    sz_accs.append({'l': l, 'sz': sz.item() if hasattr(sz, 'item') else float(sz), 'acc': right / len(dataset), 'model': prefix})
+                    sz_losses.append({'l': l, 'sz': sz.item() if hasattr(sz, 'item') else float(sz), 'loss': np.mean(losses), 'model': prefix})
+                    logging.info(
+                        f"Model: {prefix}, Layer: {l}, Shiftz: {sz}, Loss: {np.mean(losses)}, Accuracy: {right / len(dataset)}")
+            pd.DataFrame(sz_accs).to_csv(f"{args['result_dir']}/sz_acc.csv", mode='a',
+                                         header=not os.path.exists(f"{args['result_dir']}/sz_acc.csv"), index=False)
+            pd.DataFrame(sz_losses).to_csv(f"{args['result_dir']}/sz_loss.csv", mode='a',
+                                           header=not os.path.exists(f"{args['result_dir']}/sz_loss.csv"), index=False)
+
+
+# ----------------------------------------------------------
+# 新增：sx 与 sz 同时扰动的“网格扫描直到阈值”评估
+# ----------------------------------------------------------
+def evaluate_robustness_sx_sz_grid_until_threshold(
+    args,
+    small_input_model, small_input_model_args,
+    big_input_model,   big_input_model_args,
+    layer_num=[1],
+    sx_step=0.1,
+    sz_step=0.1,
+    max_steps=100
+):
+    """
+    用 small_input_model 从 (0,0) 开始构造 (sx,sz) 方形网格并逐步扩张，
+    直到 small 的 loss > 0.9 * 2.30258512（任一点即可）。随后用相同网格评估 big_input_model。
+    NOTE:
+    - 两个模型的输入分辨率不同，这里分别构造各自的 DataLoader（Resize 到 model.param['image_res']）。
+    - 扰动施加方式保持你原逻辑不变（xy: 乘 px 再除 px；z: ±sz*px^2 并重建 propagator）。
+    """
+    CRloss_base   = 2.30258512
+    loss_threshold = 0.5 * CRloss_base
+    criterion = nn.CrossEntropyLoss()
+
+    # === 各自的数据集/加载器（分辨率不同） ===
+    trans_small = transforms.Compose([
+        transforms.Resize(small_input_model.param['image_res']),
+        transforms.ToTensor(),
+    ])
+    trans_big = transforms.Compose([
+        transforms.Resize(big_input_model.param['image_res']),
+        transforms.ToTensor(),
+    ])
+    ds_small = torchvision.datasets.MNIST(root='./data', train=False, transform=trans_small, download=True)
+    ds_big   = torchvision.datasets.MNIST(root='./data', train=False, transform=trans_big,   download=True)
+
+    dl_small = DataLoader(ds_small, batch_size=128, num_workers=2, shuffle=False, persistent_workers=True)
+    dl_big   = DataLoader(ds_big,   batch_size=128, num_workers=2, shuffle=False, persistent_workers=True)
+
+    acc_csv_path  = os.path.join(args['result_dir'], "sxsz_acc.csv")
+    loss_csv_path = os.path.join(args['result_dir'], "sxsz_loss.csv")
+
+    def eval_one_point(target_model, target_args, dataloader, l, sx_val, sz_val):
+        """在给定 dataloader 上评估单点 (sx,sz)。扰动施加方式保持不变。"""
+        with torch.no_grad():
+            # xy shift（保持你的“乘 px 再除 px”的形式）
+            sx_layers = [0] * target_model.layers_num
+            px = target_model.coor[0].px
+            sx_layers[l] = (sx_val * px) / px
+
+            # z shift（± sz * px^2），并重建传播子
+            d_backup = copy.deepcopy(target_model.distance)
+            px2 = px ** 2
+            target_model.distance[l]     = target_model.distance[l]     + sz_val * px2
+            target_model.distance[l + 1] = target_model.distance[l + 1] - sz_val * px2
+            target_model.prop0 = ou.Propagator(target_model.lamb, target_model.coor[0], target_model.distance[0], target_args['device'])
+            target_model.prop1 = ou.Propagator(target_model.lamb, target_model.coor[1], target_model.distance[1], target_args['device'])
+            target_model.prop2 = ou.Propagator(target_model.lamb, target_model.coor[2], target_model.distance[2], target_args['device'])
+            target_model.prop3 = ou.Propagator(target_model.lamb, target_model.coor[3], target_model.distance[3], target_args['device'])
+
+            right = 0
+            losses = []
+            for x, y in dataloader:
+                x = x.to(target_args['device']); y = y.to(target_args['device'])
+                pred, _ = forward(target_model, x, shiftx=sx_layers)
+                losses.append(criterion(pred, y).item())
+                right += (pred.argmax(1) == y).float().sum().item()
+
+            # 还原
+            target_model.distance = d_backup
+            target_model.prop0 = ou.Propagator(target_model.lamb, target_model.coor[0],
+                                               target_model.distance[0], target_args['device'])
+            target_model.prop1 = ou.Propagator(target_model.lamb, target_model.coor[1],
+                                               target_model.distance[1], target_args['device'])
+            target_model.prop2 = ou.Propagator(target_model.lamb, target_model.coor[2],
+                                               target_model.distance[2], target_args['device'])
+            target_model.prop3 = ou.Propagator(target_model.lamb, target_model.coor[3],
+                                               target_model.distance[3], target_args['device'])
+
+            acc = right / len(dataloader.dataset)
+            return acc, float(np.mean(losses))
+
+    # ===== 1) small_input_model：扩张网格直到过阈值 =====
+    visited = set()
+    sx_list = [0.0]
+    sz_list = [0.0]
+
+    for l in layer_num:
+        steps = 0
+        small_acc_rows, small_loss_rows = [], []
+        while True:
+            # 新增点
+            new_points = []
+            for sx in sx_list:
+                for sz in sz_list:
+                    key = (round(float(sx), 12), round(float(sz), 12))
+                    if key not in visited:
+                        visited.add(key)
+                        new_points.append((sx, sz))
+
+            # 评估 small 的这些新增点
+            for sx, sz in new_points:
+                acc, loss_val = eval_one_point(small_input_model, small_input_model_args, dl_small, l, float(sx), float(sz))
+                small_acc_rows.append({'l': l, 'sx': float(sx), 'sz': float(sz), 'acc': acc,       'model': 'small_input_model'})
+                small_loss_rows.append({'l': l, 'sx': float(sx), 'sz': float(sz), 'loss': loss_val, 'model': 'small_input_model'})
+                logging.info(f"[small] L{l} sx={sx}, sz={sz} -> loss={loss_val:.6f}, acc={acc:.6f}")
+
+            # 是否越阈
+            if any(r['loss'] > loss_threshold for r in small_loss_rows):
+                break
+
+            steps += 1
+            if steps >= max_steps:
+                logging.warning(f"[small] 未在 max_steps={max_steps} 内超过阈值 {loss_threshold:.6f}，以当前网格终止。")
+                break
+
+            # 扩张网格（步长可不同，但“同时扰动”的方形网格）
+            sx_list.append(len(sx_list) * sx_step)
+            sz_list.append(len(sz_list) * sz_step)
+
+        # small 结果落盘
+        if small_acc_rows:
+            pd.DataFrame(small_acc_rows).to_csv(acc_csv_path,  mode='a', header=not os.path.exists(acc_csv_path),  index=False)
+        if small_loss_rows:
+            pd.DataFrame(small_loss_rows).to_csv(loss_csv_path, mode='a', header=not os.path.exists(loss_csv_path), index=False)
+
+        # ===== 2) big_input_model：在同一网格上评估 =====
+        big_acc_rows, big_loss_rows = [], []
+        for sx in sx_list:
+            for sz in sz_list:
+                acc, loss_val = eval_one_point(big_input_model, big_input_model_args, dl_big, l, float(sx), float(sz))
+                big_acc_rows.append({'l': l, 'sx': float(sx), 'sz': float(sz), 'acc': acc,       'model': 'big_input_model'})
+                big_loss_rows.append({'l': l, 'sx': float(sx), 'sz': float(sz), 'loss': loss_val, 'model': 'big_input_model'})
+                logging.info(f"[big ] L{l} sx={sx}, sz={sz} -> loss={loss_val:.6f}, acc={acc:.6f}")
+
+        if big_acc_rows:
+            pd.DataFrame(big_acc_rows).to_csv(acc_csv_path,  mode='a', header=not os.path.exists(acc_csv_path),  index=False)
+        if big_loss_rows:
+            pd.DataFrame(big_loss_rows).to_csv(loss_csv_path, mode='a', header=not os.path.exists(loss_csv_path), index=False)
+
+        # 下一层前复位
+        visited.clear()
+        sx_list, sz_list = [0.0], [0.0]
+
+
+# -----------------------------
+# 画图函数（保留你的）
+# -----------------------------
+import scienceplots
+def visualize_shift_results(args, n_average=3, acc_filename='combined_acc_impact.png',
+                            loss_filename='combined_loss_impact.png'):
+    plt.style.use(['science', 'no-latex','nature'])
+    plt.rcParams.update({
+        'font.size': 10,
+        'font.family': 'Arial',
+        'axes.linewidth': 1,
+        'xtick.direction': 'in',
+        'ytick.direction': 'in',
+        'xtick.major.width': 1,
+        'ytick.major.width': 1,
+        'lines.linewidth': 1.5,
+        'lines.markersize': 6
+    })
+
+    result_dir = args['result_dir']
+    directions = ['sx', 'sy', 'sz']
+    available_dirs = [d for d in directions if os.path.exists(os.path.join(result_dir, f"{d}_acc.csv"))]
+
+    if not available_dirs:
+        print("No result files found.")
+        return
+
+    sample_df = pd.read_csv(os.path.join(result_dir, f"{available_dirs[0]}_acc.csv"))
+    layers = sorted(sample_df['l'].unique())
+    num_rows = len(available_dirs)
+    num_cols = len(layers)
+
+    # === ACCURACY FIG ===
+    fig_acc, axes_acc = plt.subplots(num_rows, num_cols, figsize=(6 * num_cols, 4 * num_rows))
+    if num_rows == 1 and num_cols == 1:
+        axes_acc = np.array([[axes_acc]])
+    elif num_rows == 1:
+        axes_acc = np.array([axes_acc])
+    elif num_cols == 1:
+        axes_acc = np.array([[ax] for ax in axes_acc])
+
+    # === LOSS FIG ===
+    fig_loss, axes_loss = plt.subplots(num_rows, num_cols, figsize=(6 * num_cols, 4 * num_rows))
+    if num_rows == 1 and num_cols == 1:
+        axes_loss = np.array([[axes_loss]])
+    elif num_rows == 1:
+        axes_loss = np.array([axes_loss])
+    elif num_cols == 1:
+        axes_loss = np.array([[ax] for ax in axes_loss])
+
+    for row_idx, dir in enumerate(available_dirs):
+        for col_idx, l in enumerate(layers):
+            acc_df = pd.read_csv(os.path.join(result_dir, f"{dir}_acc.csv"))
+            loss_df = pd.read_csv(os.path.join(result_dir, f"{dir}_loss.csv"))
+
+            acc_layer = acc_df[acc_df['l'] == l]
+            loss_layer = loss_df[loss_df['l'] == l]
+
+            # 提取所有唯一模型编号并分组
+            model_list = list(dict.fromkeys(acc_layer['model']))
+            # 这里假设每 n_average 个 model 是同一结构
+            group_count = len(model_list) // n_average
+            grouped_models = [model_list[i * n_average:(i + 1) * n_average] for i in range(group_count)]
+            group_names = [f"Model-{i + 1}" for i in range(group_count)]
+
+            ax_acc = axes_acc[row_idx, col_idx]
+            ax_loss = axes_loss[row_idx, col_idx]
+
+            for group, group_name in zip(grouped_models, group_names):
+                # 取 group 中所有编号对应的数据
+                acc_group_df = acc_layer[acc_layer['model'].isin(group)]
+                loss_group_df = loss_layer[loss_layer['model'].isin(group)]
+
+                # 按 shift 聚合平均（这里的 dir 是 sx/sy/sz）
+                acc_mean = acc_group_df.groupby(dir, as_index=False)['acc'].mean()
+                loss_mean = loss_group_df.groupby(dir, as_index=False)['loss'].mean()
+
+                # Normalize acc
+                acc_values = acc_mean['acc'].values
+                acc_norm = acc_values / acc_values.max() if acc_values.max() > 0 else acc_values
+
+                ax_acc.plot(acc_mean[dir], acc_norm, marker='o', label=group_name)
+                ax_loss.plot(loss_mean[dir], loss_mean['loss'], marker='s', linestyle='--', label=group_name)
+
+            # ACC plot settings
+            ax_acc.set_ylabel("Normalized Accuracy")
+            ax_acc.set_xlabel(f"{dir} (shift)")
+            ax_acc.set_title(f"{dir.upper()} Shift - Layer {l}")
+            ax_acc.legend(loc='upper left', fontsize=8)
+            ax_acc.grid(False)
+
+            # LOSS plot settings
+            ax_loss.set_ylabel("Loss")
+            ax_loss.set_xlabel(f"{dir} (shift)")
+            ax_loss.set_title(f"{dir.upper()} Shift - Layer {l}")
+            ax_loss.legend(loc='upper left', fontsize=8)
+            ax_loss.grid(False)
+
+    plt.tight_layout()
+    acc_path = os.path.join(result_dir, acc_filename)
+    fig_acc.savefig(acc_path, dpi=600, bbox_inches='tight')
+    logging.info(f"Accuracy figure saved to {acc_path}")
+
+    plt.tight_layout()
+    loss_path = os.path.join(result_dir, loss_filename)
+    fig_loss.savefig(loss_path, dpi=600, bbox_inches='tight')
+    logging.info(f"Loss figure saved to {loss_path}")
+
+def visualize_sxsz_surface_loss(args, l=1, cr_base=2.30258512,
+                                elev=25, azim=225, cmap_name='RdBu_r',
+                                alpha_surface=0.90):
+    import os, pandas as pd, numpy as np, matplotlib.pyplot as plt
+    from matplotlib.colors import Normalize
+
+    csv_path = os.path.join(args['result_dir'], "sxsz_loss.csv")
+    if not os.path.exists(csv_path):
+        raise FileNotFoundError(f"找不到 {csv_path}")
+    df = pd.read_csv(csv_path)
+    df = df[df["l"] == l].copy()
+
+    # 支持任意模型标签（small_input_model / big_input_model / 其他）
+    models = list(df['model'].unique())
+    if len(models) == 0:
+        raise RuntimeError("没有可用的数据。")
+
+    def make_grid(sub):
+        base = sub[(sub['sx'] == 0) & (sub['sz'] == 0)]['loss']
+        if base.empty:
+            sx0 = sub.loc[sub['sx'].abs().idxmin(), 'sx']
+            sz0 = sub.loc[sub['sz'].abs().idxmin(), 'sz']
+            base = sub[(sub['sx'] == sx0) & (sub['sz'] == sz0)]['loss']
+        base = float(base.mean()) if not base.empty else float(sub['loss'].mean())
+        g = (sub.pivot_table(index="sz", columns="sx", values="loss", aggfunc="mean")
+               .sort_index().sort_index(axis=1))
+        X, Y = np.meshgrid(g.columns.values, g.index.values)
+        Z = (g.values - base) / cr_base
+        return X, Y, Z
+
+    grids = {}
+    for m in models:
+        sub = df[df["model"] == m]
+        if not sub.empty:
+            grids[m] = make_grid(sub)
+
+    # 统一色表/归一化
+    cmap = plt.get_cmap(cmap_name)
+    allZ = np.concatenate([Z.ravel() for (_, _, Z) in grids.values()])
+    vmin, vmax = 0.0, (float(np.nanmax(allZ)) if np.isfinite(np.nanmax(allZ)) and np.nanmax(allZ) > 0 else 1.0)
+    norm = Normalize(vmin=vmin, vmax=vmax)
+
+    fig = plt.figure(figsize=(6.2, 4.2))
+    ax = fig.add_subplot(111, projection="3d")
+
+    # 背景透明 & 关坐标网格
+    try:
+        for a in (ax.xaxis, ax.yaxis, ax.zaxis):
+            a.pane.set_facecolor((1,1,1,0)); a.pane.set_edgecolor((1,1,1,0))
+        fig.patch.set_alpha(0); ax.patch.set_alpha(0)
+    except Exception: pass
+    ax.grid(False)
+    for a in (ax.xaxis, ax.yaxis, ax.zaxis):
+        try: a._axinfo['grid']['linewidth'] = 0
+        except Exception: pass
+
+    # 视角 & 比例
+    ax.view_init(elev=elev, azim=azim)
+    ax.set_box_aspect((1, 1, 0.75))
+
+    # 统一着色（按模型顺序画；无网格线、无文本标注）
+    def draw_surface(X, Y, Z):
+        ax.plot_surface(X, Y, Z,
+                        facecolors=cmap(norm(Z)),
+                        rstride=1, cstride=1, linewidth=0.0, edgecolor='none',
+                        antialiased=True, shade=False, alpha=alpha_surface)
+
+    # 为了不遮挡，把底层的先画（按每个 Z 的中位数排序）
+    order = sorted(grids.items(), key=lambda kv: np.nanmedian(kv[1][2]))
+    for _, (X, Y, Z) in order:
+        draw_surface(X, Y, Z)
+
+    # 轴/刻度 & 竖排 Loss
+    label_fs = 14; tick_fs = 12
+    ax.set_xlabel("Δx/p",  fontsize=label_fs, labelpad=2)
+    ax.set_ylabel("Δz/p²", fontsize=label_fs, labelpad=0)
+    try: ax.zaxis.set_rotate_label(False)
+    except Exception: pass
+    ax.set_zlabel("Loss",  fontsize=label_fs, labelpad=-2, rotation=90)
+    ax.tick_params(axis='both', which='major', pad=1, labelsize=tick_fs)
+    ax.tick_params(axis='z',    which='major', pad=1, labelsize=tick_fs)
+
+    # 手动 3 个主刻度 + 翻转 Δz/p²
+    # 选第一个网格做范围参考
+    Xref, Yref, _ = next(iter(grids.values()))
+    xmin, xmax = float(np.nanmin(Xref)), float(np.nanmax(Xref))
+    ymin, ymax = float(np.nanmin(Yref)), float(np.nanmax(Yref))
+    ax.set_xlim(xmin, xmax); ax.set_ylim(ymax, ymin)
+    ax.set_zlim(vmin, vmax)
+
+    ax.set_xticks([xmin, 0.5*(xmin+xmax), xmax])
+    ax.set_yticks([ymax, 0.5*(ymin+ymax), ymin])
+    ax.set_zticks([vmin, 0.5*vmax, vmax])
+
+    ax.set_xticklabels(["0","0.5","1"], fontsize=tick_fs)
+    ax.set_yticklabels(["0","5","10"],  fontsize=tick_fs)
+    ax.set_zticklabels(["0","0.5","1"], fontsize=tick_fs)
+
+    out = os.path.join(args['result_dir'], f'sxsz_loss_surface_l{l}.pdf')
+    plt.savefig(out, dpi=600, transparent=True, bbox_inches='tight', pad_inches=0.3)
+    return fig, ax
+if __name__ == '__main__':
+    model_dir = "./results/1028-211004-3_model_with_different_params-PtxK"
+
+    small_input_model = mio.load_model_from_results(model_dir, pth_name="net_params_setting1.pth", device="cuda")
+    small_input_model.eval()
+    with open(f"{model_dir}/config.yml", "r") as f:
+        small_args = yaml.load(f, Loader=yaml.Loader)
+
+    big_input_model = mio.load_model_from_results(model_dir, pth_name="net_params_setting2.pth", device="cuda")
+    big_input_model.eval()
+    with open(f"{model_dir}/config.yml", "r") as f:
+        big_args = yaml.load(f, Loader=yaml.Loader)
+
+    args = config(model_dir, prex='combined')
+    args['model_prefix'] = 'combined'
+
+    layer_num = [1]
+    sx_step   = 0.2     # small 上的相对步长
+    sz_step   = 5e6
+    max_steps = 200
+
+    evaluate_robustness_sx_sz_grid_until_threshold(
+        args=args,
+        small_input_model=small_input_model, small_input_model_args=small_args,
+        big_input_model=big_input_model,     big_input_model_args=big_args,
+        layer_num=layer_num,
+        sx_step=sx_step, sz_step=sz_step,
+        max_steps=max_steps
+    )
+
+    # 画 3D 面
+    visualize_sxsz_surface_loss(args, l=1)

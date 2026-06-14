@@ -1,0 +1,2913 @@
+2025-12-15 01:36:49:INFO:EXP: 1_linear_transform_model
+2025-12-15 01:36:49:INFO:Using 1 NVIDIA GeForce RTX 4090 GPU(s)
+2025-12-15 01:36:49:INFO:params list is [[{'number': 1, 'px': 6e-06, 'N_mod': 100, 'd': 0.0112782}, {'number': 2, 'px': 6e-06, 'N_mod': 100, 'd': 0.0112782}, {'number': 3, 'px': 6e-06, 'N_mod': 100, 'd': 0.0112782}, {'number': 4, 'px': 8e-06, 'N_mod': 200, 'd': 0.0401003}, {'number': 5, 'px': 8e-06, 'N_mod': 200, 'd': 0.0401003}, {'number': 6, 'px': 8e-06, 'N_mod': 200, 'd': 0.0401003}, {'number': 7, 'px': 1e-05, 'N_mod': 150, 'd': 0.0469925}, {'number': 8, 'px': 1e-05, 'N_mod': 150, 'd': 0.0469925}, {'number': 9, 'px': 1e-05, 'N_mod': 150, 'd': 0.0469925}, {'number': 10, 'px': 1.2e-05, 'N_mod': 130, 'd': 0.0586466}, {'number': 11, 'px': 1.2e-05, 'N_mod': 130, 'd': 0.0586466}, {'number': 12, 'px': 1.2e-05, 'N_mod': 130, 'd': 0.0586466}, {'number': 13, 'px': 1.4e-05, 'N_mod': 120, 'd': 0.0736842}, {'number': 14, 'px': 1.4e-05, 'N_mod': 120, 'd': 0.0736842}, {'number': 15, 'px': 1.4e-05, 'N_mod': 120, 'd': 0.0736842}]]
+2025-12-15 01:36:49:INFO:Connections per pixel is 166.66673333333333 pixels, NCF=0.37499990625002344
+2025-12-15 01:36:50:INFO:Optical model build successfully
+2025-12-15 01:36:50:INFO:Connections per pixel is 166.66673333333333 pixels, NCF=0.37499990625002344
+2025-12-15 01:36:50:INFO:Optical model build successfully
+2025-12-15 01:36:50:INFO:Connections per pixel is 166.66673333333333 pixels, NCF=0.37499990625002344
+2025-12-15 01:36:50:INFO:Optical model build successfully
+2025-12-15 01:36:50:INFO:Connections per pixel is 333.33374375 pixels, NCF=0.3749997114260033
+2025-12-15 01:36:50:INFO:Optical model build successfully
+2025-12-15 01:36:51:INFO:Connections per pixel is 333.33374375 pixels, NCF=0.3749997114260033
+2025-12-15 01:36:51:INFO:Optical model build successfully
+2025-12-15 01:36:51:INFO:Connections per pixel is 333.33374375 pixels, NCF=0.3749997114260033
+2025-12-15 01:36:51:INFO:Optical model build successfully
+2025-12-15 01:36:51:INFO:Connections per pixel is 250.00009999999997 pixels, NCF=0.37499990625002344
+2025-12-15 01:36:51:INFO:Optical model build successfully
+2025-12-15 01:36:51:INFO:Connections per pixel is 250.00009999999997 pixels, NCF=0.37499990625002344
+2025-12-15 01:36:51:INFO:Optical model build successfully
+2025-12-15 01:36:51:INFO:Connections per pixel is 250.00009999999997 pixels, NCF=0.37499990625002344
+2025-12-15 01:36:51:INFO:Optical model build successfully
+2025-12-15 01:36:51:INFO:Connections per pixel is 216.66660555555555 pixels, NCF=0.3750000661057809
+2025-12-15 01:36:51:INFO:Optical model build successfully
+2025-12-15 01:36:52:INFO:Connections per pixel is 216.66660555555555 pixels, NCF=0.3750000661057809
+2025-12-15 01:36:52:INFO:Optical model build successfully
+2025-12-15 01:36:52:INFO:Connections per pixel is 216.66660555555555 pixels, NCF=0.3750000661057809
+2025-12-15 01:36:52:INFO:Optical model build successfully
+2025-12-15 01:36:52:INFO:Connections per pixel is 199.99997142857146 pixels, NCF=0.3750000334821458
+2025-12-15 01:36:52:INFO:Optical model build successfully
+2025-12-15 01:36:52:INFO:Connections per pixel is 199.99997142857146 pixels, NCF=0.3750000334821458
+2025-12-15 01:36:52:INFO:Optical model build successfully
+2025-12-15 01:36:52:INFO:Connections per pixel is 199.99997142857146 pixels, NCF=0.3750000334821458
+2025-12-15 01:36:52:INFO:Optical model build successfully
+2025-12-15 01:36:52:INFO:Connections per pixel is 166.66673333333333 pixels, NCF=0.37499990625002344
+2025-12-15 01:36:52:INFO:Optical model build successfully
+2025-12-15 01:36:52:INFO:Start training with param={'number': 1, 'px': 6e-06, 'N_mod': 100, 'd': 0.0112782}
+2025-12-15 01:37:18:INFO:Epoch1 finishs.
+2025-12-15 01:37:18:INFO:Epoch [1/100], Mean train loss [1.0009],Mean valid loss [0.9887]
+2025-12-15 01:37:19:INFO:Epoch2 finishs.
+2025-12-15 01:37:19:INFO:Epoch [2/100], Mean train loss [0.9539],Mean valid loss [0.8968]
+2025-12-15 01:37:20:INFO:Epoch3 finishs.
+2025-12-15 01:37:20:INFO:Epoch [3/100], Mean train loss [0.8016],Mean valid loss [0.6832]
+2025-12-15 01:37:22:INFO:Epoch4 finishs.
+2025-12-15 01:37:22:INFO:Epoch [4/100], Mean train loss [0.5609],Mean valid loss [0.4345]
+2025-12-15 01:37:23:INFO:Epoch5 finishs.
+2025-12-15 01:37:23:INFO:Epoch [5/100], Mean train loss [0.3324],Mean valid loss [0.2362]
+2025-12-15 01:37:25:INFO:Epoch6 finishs.
+2025-12-15 01:37:25:INFO:Epoch [6/100], Mean train loss [0.1704],Mean valid loss [0.1139]
+2025-12-15 01:37:26:INFO:Epoch7 finishs.
+2025-12-15 01:37:26:INFO:Epoch [7/100], Mean train loss [0.0817],Mean valid loss [0.0554]
+2025-12-15 01:37:28:INFO:Epoch8 finishs.
+2025-12-15 01:37:28:INFO:Epoch [8/100], Mean train loss [0.0411],Mean valid loss [0.0293]
+2025-12-15 01:37:29:INFO:Epoch9 finishs.
+2025-12-15 01:37:29:INFO:Epoch [9/100], Mean train loss [0.0230],Mean valid loss [0.0179]
+2025-12-15 01:37:31:INFO:Epoch10 finishs.
+2025-12-15 01:37:31:INFO:Epoch [10/100], Mean train loss [0.0151],Mean valid loss [0.0127]
+2025-12-15 01:37:32:INFO:Epoch11 finishs.
+2025-12-15 01:37:32:INFO:Epoch [11/100], Mean train loss [0.0112],Mean valid loss [0.0096]
+2025-12-15 01:37:34:INFO:Epoch12 finishs.
+2025-12-15 01:37:34:INFO:Epoch [12/100], Mean train loss [0.0085],Mean valid loss [0.0073]
+2025-12-15 01:37:35:INFO:Epoch13 finishs.
+2025-12-15 01:37:35:INFO:Epoch [13/100], Mean train loss [0.0063],Mean valid loss [0.0054]
+2025-12-15 01:37:36:INFO:Epoch14 finishs.
+2025-12-15 01:37:36:INFO:Epoch [14/100], Mean train loss [0.0047],Mean valid loss [0.0041]
+2025-12-15 01:37:38:INFO:Epoch15 finishs.
+2025-12-15 01:37:38:INFO:Epoch [15/100], Mean train loss [0.0036],Mean valid loss [0.0032]
+2025-12-15 01:37:39:INFO:Epoch16 finishs.
+2025-12-15 01:37:39:INFO:Epoch [16/100], Mean train loss [0.0030],Mean valid loss [0.0027]
+2025-12-15 01:37:41:INFO:Epoch17 finishs.
+2025-12-15 01:37:41:INFO:Epoch [17/100], Mean train loss [0.0026],Mean valid loss [0.0024]
+2025-12-15 01:37:42:INFO:Epoch18 finishs.
+2025-12-15 01:37:42:INFO:Epoch [18/100], Mean train loss [0.0023],Mean valid loss [0.0021]
+2025-12-15 01:37:44:INFO:Epoch19 finishs.
+2025-12-15 01:37:44:INFO:Epoch [19/100], Mean train loss [0.0021],Mean valid loss [0.0020]
+2025-12-15 01:37:45:INFO:Epoch20 finishs.
+2025-12-15 01:37:45:INFO:Epoch [20/100], Mean train loss [0.0019],Mean valid loss [0.0019]
+2025-12-15 01:37:47:INFO:Epoch21 finishs.
+2025-12-15 01:37:47:INFO:Epoch [21/100], Mean train loss [0.0018],Mean valid loss [0.0018]
+2025-12-15 01:37:48:INFO:Epoch22 finishs.
+2025-12-15 01:37:48:INFO:Epoch [22/100], Mean train loss [0.0017],Mean valid loss [0.0017]
+2025-12-15 01:37:50:INFO:Epoch23 finishs.
+2025-12-15 01:37:50:INFO:Epoch [23/100], Mean train loss [0.0017],Mean valid loss [0.0016]
+2025-12-15 01:37:51:INFO:Epoch24 finishs.
+2025-12-15 01:37:51:INFO:Epoch [24/100], Mean train loss [0.0016],Mean valid loss [0.0016]
+2025-12-15 01:37:52:INFO:Epoch25 finishs.
+2025-12-15 01:37:52:INFO:Epoch [25/100], Mean train loss [0.0016],Mean valid loss [0.0015]
+2025-12-15 01:37:54:INFO:Epoch26 finishs.
+2025-12-15 01:37:54:INFO:Epoch [26/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 01:37:55:INFO:Epoch27 finishs.
+2025-12-15 01:37:55:INFO:Epoch [27/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 01:37:57:INFO:Epoch28 finishs.
+2025-12-15 01:37:57:INFO:Epoch [28/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 01:37:58:INFO:Epoch29 finishs.
+2025-12-15 01:37:58:INFO:Epoch [29/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 01:38:00:INFO:Epoch30 finishs.
+2025-12-15 01:38:00:INFO:Epoch [30/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 01:38:01:INFO:Epoch31 finishs.
+2025-12-15 01:38:01:INFO:Epoch [31/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 01:38:03:INFO:Epoch32 finishs.
+2025-12-15 01:38:03:INFO:Epoch [32/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 01:38:04:INFO:Epoch33 finishs.
+2025-12-15 01:38:04:INFO:Epoch [33/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:38:04:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:38:06:INFO:Epoch34 finishs.
+2025-12-15 01:38:06:INFO:Epoch [34/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:38:07:INFO:Epoch35 finishs.
+2025-12-15 01:38:07:INFO:Epoch [35/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:38:07:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:38:08:INFO:Epoch36 finishs.
+2025-12-15 01:38:08:INFO:Epoch [36/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:38:10:INFO:Epoch37 finishs.
+2025-12-15 01:38:10:INFO:Epoch [37/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 01:38:10:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:38:11:INFO:Epoch38 finishs.
+2025-12-15 01:38:11:INFO:Epoch [38/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:38:13:INFO:Epoch39 finishs.
+2025-12-15 01:38:13:INFO:Epoch [39/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:38:13:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:38:14:INFO:Epoch40 finishs.
+2025-12-15 01:38:14:INFO:Epoch [40/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:38:16:INFO:Epoch41 finishs.
+2025-12-15 01:38:16:INFO:Epoch [41/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:38:16:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:38:17:INFO:Epoch42 finishs.
+2025-12-15 01:38:17:INFO:Epoch [42/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:38:18:INFO:Epoch43 finishs.
+2025-12-15 01:38:18:INFO:Epoch [43/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:38:18:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:38:20:INFO:Epoch44 finishs.
+2025-12-15 01:38:20:INFO:Epoch [44/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:38:20:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:38:21:INFO:Epoch45 finishs.
+2025-12-15 01:38:21:INFO:Epoch [45/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:38:23:INFO:Epoch46 finishs.
+2025-12-15 01:38:23:INFO:Epoch [46/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 01:38:23:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:38:24:INFO:Epoch47 finishs.
+2025-12-15 01:38:24:INFO:Epoch [47/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 01:38:24:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:38:26:INFO:Epoch48 finishs.
+2025-12-15 01:38:26:INFO:Epoch [48/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:27:INFO:Epoch49 finishs.
+2025-12-15 01:38:27:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:27:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:38:28:INFO:Epoch50 finishs.
+2025-12-15 01:38:28:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:28:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:38:30:INFO:Epoch51 finishs.
+2025-12-15 01:38:30:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:31:INFO:Epoch52 finishs.
+2025-12-15 01:38:31:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:31:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:38:33:INFO:Epoch53 finishs.
+2025-12-15 01:38:33:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:33:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:38:34:INFO:Epoch54 finishs.
+2025-12-15 01:38:34:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:34:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:38:35:INFO:Epoch55 finishs.
+2025-12-15 01:38:35:INFO:Epoch [55/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:37:INFO:Epoch56 finishs.
+2025-12-15 01:38:37:INFO:Epoch [56/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:37:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:38:38:INFO:Epoch57 finishs.
+2025-12-15 01:38:38:INFO:Epoch [57/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:38:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:38:40:INFO:Epoch58 finishs.
+2025-12-15 01:38:40:INFO:Epoch [58/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:40:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:38:41:INFO:Epoch59 finishs.
+2025-12-15 01:38:41:INFO:Epoch [59/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:43:INFO:Epoch60 finishs.
+2025-12-15 01:38:43:INFO:Epoch [60/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:43:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:38:44:INFO:Epoch61 finishs.
+2025-12-15 01:38:44:INFO:Epoch [61/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:38:44:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:38:45:INFO:Epoch62 finishs.
+2025-12-15 01:38:45:INFO:Epoch [62/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 01:38:45:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:38:47:INFO:Epoch63 finishs.
+2025-12-15 01:38:47:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:38:48:INFO:Epoch64 finishs.
+2025-12-15 01:38:48:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:38:48:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:38:50:INFO:Epoch65 finishs.
+2025-12-15 01:38:50:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:38:50:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:38:51:INFO:Epoch66 finishs.
+2025-12-15 01:38:51:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:38:52:INFO:Epoch67 finishs.
+2025-12-15 01:38:52:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:38:52:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:38:54:INFO:Epoch68 finishs.
+2025-12-15 01:38:54:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:38:54:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:38:55:INFO:Epoch69 finishs.
+2025-12-15 01:38:55:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:38:55:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:38:57:INFO:Epoch70 finishs.
+2025-12-15 01:38:57:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:38:57:INFO:No improvement, patience counter: 4/5
+2025-12-15 01:38:58:INFO:Epoch71 finishs.
+2025-12-15 01:38:58:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:38:58:INFO:No improvement, patience counter: 5/5
+2025-12-15 01:38:58:INFO:Early stopping at epoch 71
+2025-12-15 01:39:00:INFO:Connections per pixel is 166.66673333333333 pixels, NCF=0.37499990625002344
+2025-12-15 01:39:00:INFO:Optical model build successfully
+2025-12-15 01:39:00:INFO:Start training with param={'number': 2, 'px': 6e-06, 'N_mod': 100, 'd': 0.0112782}
+2025-12-15 01:39:23:INFO:Epoch1 finishs.
+2025-12-15 01:39:23:INFO:Epoch [1/100], Mean train loss [1.0005],Mean valid loss [0.9878]
+2025-12-15 01:39:25:INFO:Epoch2 finishs.
+2025-12-15 01:39:25:INFO:Epoch [2/100], Mean train loss [0.9527],Mean valid loss [0.8966]
+2025-12-15 01:39:26:INFO:Epoch3 finishs.
+2025-12-15 01:39:26:INFO:Epoch [3/100], Mean train loss [0.8051],Mean valid loss [0.6910]
+2025-12-15 01:39:28:INFO:Epoch4 finishs.
+2025-12-15 01:39:28:INFO:Epoch [4/100], Mean train loss [0.5706],Mean valid loss [0.4467]
+2025-12-15 01:39:29:INFO:Epoch5 finishs.
+2025-12-15 01:39:29:INFO:Epoch [5/100], Mean train loss [0.3495],Mean valid loss [0.2578]
+2025-12-15 01:39:30:INFO:Epoch6 finishs.
+2025-12-15 01:39:30:INFO:Epoch [6/100], Mean train loss [0.1896],Mean valid loss [0.1273]
+2025-12-15 01:39:32:INFO:Epoch7 finishs.
+2025-12-15 01:39:32:INFO:Epoch [7/100], Mean train loss [0.0890],Mean valid loss [0.0581]
+2025-12-15 01:39:33:INFO:Epoch8 finishs.
+2025-12-15 01:39:33:INFO:Epoch [8/100], Mean train loss [0.0416],Mean valid loss [0.0286]
+2025-12-15 01:39:35:INFO:Epoch9 finishs.
+2025-12-15 01:39:35:INFO:Epoch [9/100], Mean train loss [0.0215],Mean valid loss [0.0158]
+2025-12-15 01:39:36:INFO:Epoch10 finishs.
+2025-12-15 01:39:36:INFO:Epoch [10/100], Mean train loss [0.0126],Mean valid loss [0.0099]
+2025-12-15 01:39:38:INFO:Epoch11 finishs.
+2025-12-15 01:39:38:INFO:Epoch [11/100], Mean train loss [0.0082],Mean valid loss [0.0068]
+2025-12-15 01:39:39:INFO:Epoch12 finishs.
+2025-12-15 01:39:39:INFO:Epoch [12/100], Mean train loss [0.0058],Mean valid loss [0.0050]
+2025-12-15 01:39:40:INFO:Epoch13 finishs.
+2025-12-15 01:39:40:INFO:Epoch [13/100], Mean train loss [0.0044],Mean valid loss [0.0039]
+2025-12-15 01:39:42:INFO:Epoch14 finishs.
+2025-12-15 01:39:42:INFO:Epoch [14/100], Mean train loss [0.0035],Mean valid loss [0.0032]
+2025-12-15 01:39:43:INFO:Epoch15 finishs.
+2025-12-15 01:39:43:INFO:Epoch [15/100], Mean train loss [0.0030],Mean valid loss [0.0027]
+2025-12-15 01:39:45:INFO:Epoch16 finishs.
+2025-12-15 01:39:45:INFO:Epoch [16/100], Mean train loss [0.0025],Mean valid loss [0.0024]
+2025-12-15 01:39:46:INFO:Epoch17 finishs.
+2025-12-15 01:39:46:INFO:Epoch [17/100], Mean train loss [0.0023],Mean valid loss [0.0021]
+2025-12-15 01:39:47:INFO:Epoch18 finishs.
+2025-12-15 01:39:47:INFO:Epoch [18/100], Mean train loss [0.0021],Mean valid loss [0.0020]
+2025-12-15 01:39:49:INFO:Epoch19 finishs.
+2025-12-15 01:39:49:INFO:Epoch [19/100], Mean train loss [0.0019],Mean valid loss [0.0018]
+2025-12-15 01:39:50:INFO:Epoch20 finishs.
+2025-12-15 01:39:50:INFO:Epoch [20/100], Mean train loss [0.0018],Mean valid loss [0.0017]
+2025-12-15 01:39:52:INFO:Epoch21 finishs.
+2025-12-15 01:39:52:INFO:Epoch [21/100], Mean train loss [0.0017],Mean valid loss [0.0017]
+2025-12-15 01:39:53:INFO:Epoch22 finishs.
+2025-12-15 01:39:53:INFO:Epoch [22/100], Mean train loss [0.0017],Mean valid loss [0.0016]
+2025-12-15 01:39:55:INFO:Epoch23 finishs.
+2025-12-15 01:39:55:INFO:Epoch [23/100], Mean train loss [0.0016],Mean valid loss [0.0016]
+2025-12-15 01:39:56:INFO:Epoch24 finishs.
+2025-12-15 01:39:56:INFO:Epoch [24/100], Mean train loss [0.0016],Mean valid loss [0.0015]
+2025-12-15 01:39:57:INFO:Epoch25 finishs.
+2025-12-15 01:39:57:INFO:Epoch [25/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 01:39:59:INFO:Epoch26 finishs.
+2025-12-15 01:39:59:INFO:Epoch [26/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 01:40:00:INFO:Epoch27 finishs.
+2025-12-15 01:40:00:INFO:Epoch [27/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 01:40:02:INFO:Epoch28 finishs.
+2025-12-15 01:40:02:INFO:Epoch [28/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 01:40:03:INFO:Epoch29 finishs.
+2025-12-15 01:40:03:INFO:Epoch [29/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 01:40:03:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:40:04:INFO:Epoch30 finishs.
+2025-12-15 01:40:04:INFO:Epoch [30/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 01:40:06:INFO:Epoch31 finishs.
+2025-12-15 01:40:06:INFO:Epoch [31/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 01:40:06:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:40:07:INFO:Epoch32 finishs.
+2025-12-15 01:40:07:INFO:Epoch [32/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:40:09:INFO:Epoch33 finishs.
+2025-12-15 01:40:09:INFO:Epoch [33/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:40:09:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:40:10:INFO:Epoch34 finishs.
+2025-12-15 01:40:10:INFO:Epoch [34/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:40:12:INFO:Epoch35 finishs.
+2025-12-15 01:40:12:INFO:Epoch [35/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:40:12:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:40:13:INFO:Epoch36 finishs.
+2025-12-15 01:40:13:INFO:Epoch [36/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:40:14:INFO:Epoch37 finishs.
+2025-12-15 01:40:14:INFO:Epoch [37/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 01:40:14:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:40:16:INFO:Epoch38 finishs.
+2025-12-15 01:40:16:INFO:Epoch [38/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:40:17:INFO:Epoch39 finishs.
+2025-12-15 01:40:17:INFO:Epoch [39/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:40:17:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:40:19:INFO:Epoch40 finishs.
+2025-12-15 01:40:19:INFO:Epoch [40/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:40:19:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:40:20:INFO:Epoch41 finishs.
+2025-12-15 01:40:20:INFO:Epoch [41/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:40:21:INFO:Epoch42 finishs.
+2025-12-15 01:40:21:INFO:Epoch [42/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:40:21:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:40:23:INFO:Epoch43 finishs.
+2025-12-15 01:40:23:INFO:Epoch [43/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:40:23:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:40:24:INFO:Epoch44 finishs.
+2025-12-15 01:40:24:INFO:Epoch [44/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:40:26:INFO:Epoch45 finishs.
+2025-12-15 01:40:26:INFO:Epoch [45/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:40:26:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:40:27:INFO:Epoch46 finishs.
+2025-12-15 01:40:27:INFO:Epoch [46/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:40:27:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:40:29:INFO:Epoch47 finishs.
+2025-12-15 01:40:29:INFO:Epoch [47/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 01:40:30:INFO:Epoch48 finishs.
+2025-12-15 01:40:30:INFO:Epoch [48/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 01:40:30:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:40:31:INFO:Epoch49 finishs.
+2025-12-15 01:40:31:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:31:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:40:33:INFO:Epoch50 finishs.
+2025-12-15 01:40:33:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:34:INFO:Epoch51 finishs.
+2025-12-15 01:40:34:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:34:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:40:36:INFO:Epoch52 finishs.
+2025-12-15 01:40:36:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:36:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:40:37:INFO:Epoch53 finishs.
+2025-12-15 01:40:37:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:37:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:40:38:INFO:Epoch54 finishs.
+2025-12-15 01:40:38:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:40:INFO:Epoch55 finishs.
+2025-12-15 01:40:40:INFO:Epoch [55/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:40:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:40:41:INFO:Epoch56 finishs.
+2025-12-15 01:40:41:INFO:Epoch [56/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:41:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:40:43:INFO:Epoch57 finishs.
+2025-12-15 01:40:43:INFO:Epoch [57/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:43:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:40:44:INFO:Epoch58 finishs.
+2025-12-15 01:40:44:INFO:Epoch [58/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:46:INFO:Epoch59 finishs.
+2025-12-15 01:40:46:INFO:Epoch [59/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:46:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:40:47:INFO:Epoch60 finishs.
+2025-12-15 01:40:47:INFO:Epoch [60/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:47:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:40:48:INFO:Epoch61 finishs.
+2025-12-15 01:40:48:INFO:Epoch [61/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:48:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:40:50:INFO:Epoch62 finishs.
+2025-12-15 01:40:50:INFO:Epoch [62/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:50:INFO:No improvement, patience counter: 4/5
+2025-12-15 01:40:51:INFO:Epoch63 finishs.
+2025-12-15 01:40:51:INFO:Epoch [63/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:40:53:INFO:Epoch64 finishs.
+2025-12-15 01:40:53:INFO:Epoch [64/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 01:40:53:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:40:54:INFO:Epoch65 finishs.
+2025-12-15 01:40:54:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:40:54:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:40:55:INFO:Epoch66 finishs.
+2025-12-15 01:40:55:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:40:55:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:40:57:INFO:Epoch67 finishs.
+2025-12-15 01:40:57:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:40:58:INFO:Epoch68 finishs.
+2025-12-15 01:40:58:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:40:58:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:41:00:INFO:Epoch69 finishs.
+2025-12-15 01:41:00:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:41:00:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:41:01:INFO:Epoch70 finishs.
+2025-12-15 01:41:01:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:41:01:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:41:03:INFO:Epoch71 finishs.
+2025-12-15 01:41:03:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:41:03:INFO:No improvement, patience counter: 4/5
+2025-12-15 01:41:04:INFO:Epoch72 finishs.
+2025-12-15 01:41:04:INFO:Epoch [72/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:41:04:INFO:No improvement, patience counter: 5/5
+2025-12-15 01:41:04:INFO:Early stopping at epoch 72
+2025-12-15 01:41:06:INFO:Connections per pixel is 166.66673333333333 pixels, NCF=0.37499990625002344
+2025-12-15 01:41:06:INFO:Optical model build successfully
+2025-12-15 01:41:06:INFO:Start training with param={'number': 3, 'px': 6e-06, 'N_mod': 100, 'd': 0.0112782}
+2025-12-15 01:41:29:INFO:Epoch1 finishs.
+2025-12-15 01:41:29:INFO:Epoch [1/100], Mean train loss [1.0015],Mean valid loss [0.9903]
+2025-12-15 01:41:31:INFO:Epoch2 finishs.
+2025-12-15 01:41:31:INFO:Epoch [2/100], Mean train loss [0.9581],Mean valid loss [0.9057]
+2025-12-15 01:41:32:INFO:Epoch3 finishs.
+2025-12-15 01:41:32:INFO:Epoch [3/100], Mean train loss [0.8167],Mean valid loss [0.7018]
+2025-12-15 01:41:34:INFO:Epoch4 finishs.
+2025-12-15 01:41:34:INFO:Epoch [4/100], Mean train loss [0.5742],Mean valid loss [0.4420]
+2025-12-15 01:41:35:INFO:Epoch5 finishs.
+2025-12-15 01:41:35:INFO:Epoch [5/100], Mean train loss [0.3420],Mean valid loss [0.2519]
+2025-12-15 01:41:36:INFO:Epoch6 finishs.
+2025-12-15 01:41:36:INFO:Epoch [6/100], Mean train loss [0.1910],Mean valid loss [0.1350]
+2025-12-15 01:41:38:INFO:Epoch7 finishs.
+2025-12-15 01:41:38:INFO:Epoch [7/100], Mean train loss [0.0976],Mean valid loss [0.0663]
+2025-12-15 01:41:39:INFO:Epoch8 finishs.
+2025-12-15 01:41:39:INFO:Epoch [8/100], Mean train loss [0.0498],Mean valid loss [0.0371]
+2025-12-15 01:41:41:INFO:Epoch9 finishs.
+2025-12-15 01:41:41:INFO:Epoch [9/100], Mean train loss [0.0306],Mean valid loss [0.0253]
+2025-12-15 01:41:42:INFO:Epoch10 finishs.
+2025-12-15 01:41:42:INFO:Epoch [10/100], Mean train loss [0.0222],Mean valid loss [0.0193]
+2025-12-15 01:41:44:INFO:Epoch11 finishs.
+2025-12-15 01:41:44:INFO:Epoch [11/100], Mean train loss [0.0173],Mean valid loss [0.0155]
+2025-12-15 01:41:45:INFO:Epoch12 finishs.
+2025-12-15 01:41:45:INFO:Epoch [12/100], Mean train loss [0.0140],Mean valid loss [0.0126]
+2025-12-15 01:41:46:INFO:Epoch13 finishs.
+2025-12-15 01:41:46:INFO:Epoch [13/100], Mean train loss [0.0114],Mean valid loss [0.0102]
+2025-12-15 01:41:48:INFO:Epoch14 finishs.
+2025-12-15 01:41:48:INFO:Epoch [14/100], Mean train loss [0.0092],Mean valid loss [0.0083]
+2025-12-15 01:41:49:INFO:Epoch15 finishs.
+2025-12-15 01:41:49:INFO:Epoch [15/100], Mean train loss [0.0075],Mean valid loss [0.0068]
+2025-12-15 01:41:51:INFO:Epoch16 finishs.
+2025-12-15 01:41:51:INFO:Epoch [16/100], Mean train loss [0.0063],Mean valid loss [0.0057]
+2025-12-15 01:41:52:INFO:Epoch17 finishs.
+2025-12-15 01:41:52:INFO:Epoch [17/100], Mean train loss [0.0053],Mean valid loss [0.0049]
+2025-12-15 01:41:53:INFO:Epoch18 finishs.
+2025-12-15 01:41:53:INFO:Epoch [18/100], Mean train loss [0.0046],Mean valid loss [0.0043]
+2025-12-15 01:41:55:INFO:Epoch19 finishs.
+2025-12-15 01:41:55:INFO:Epoch [19/100], Mean train loss [0.0041],Mean valid loss [0.0038]
+2025-12-15 01:41:56:INFO:Epoch20 finishs.
+2025-12-15 01:41:56:INFO:Epoch [20/100], Mean train loss [0.0037],Mean valid loss [0.0035]
+2025-12-15 01:41:58:INFO:Epoch21 finishs.
+2025-12-15 01:41:58:INFO:Epoch [21/100], Mean train loss [0.0034],Mean valid loss [0.0032]
+2025-12-15 01:41:59:INFO:Epoch22 finishs.
+2025-12-15 01:41:59:INFO:Epoch [22/100], Mean train loss [0.0031],Mean valid loss [0.0029]
+2025-12-15 01:42:01:INFO:Epoch23 finishs.
+2025-12-15 01:42:01:INFO:Epoch [23/100], Mean train loss [0.0028],Mean valid loss [0.0027]
+2025-12-15 01:42:02:INFO:Epoch24 finishs.
+2025-12-15 01:42:02:INFO:Epoch [24/100], Mean train loss [0.0026],Mean valid loss [0.0025]
+2025-12-15 01:42:03:INFO:Epoch25 finishs.
+2025-12-15 01:42:03:INFO:Epoch [25/100], Mean train loss [0.0025],Mean valid loss [0.0023]
+2025-12-15 01:42:05:INFO:Epoch26 finishs.
+2025-12-15 01:42:05:INFO:Epoch [26/100], Mean train loss [0.0023],Mean valid loss [0.0022]
+2025-12-15 01:42:06:INFO:Epoch27 finishs.
+2025-12-15 01:42:06:INFO:Epoch [27/100], Mean train loss [0.0022],Mean valid loss [0.0021]
+2025-12-15 01:42:08:INFO:Epoch28 finishs.
+2025-12-15 01:42:08:INFO:Epoch [28/100], Mean train loss [0.0020],Mean valid loss [0.0019]
+2025-12-15 01:42:09:INFO:Epoch29 finishs.
+2025-12-15 01:42:09:INFO:Epoch [29/100], Mean train loss [0.0019],Mean valid loss [0.0018]
+2025-12-15 01:42:10:INFO:Epoch30 finishs.
+2025-12-15 01:42:10:INFO:Epoch [30/100], Mean train loss [0.0018],Mean valid loss [0.0017]
+2025-12-15 01:42:12:INFO:Epoch31 finishs.
+2025-12-15 01:42:12:INFO:Epoch [31/100], Mean train loss [0.0017],Mean valid loss [0.0017]
+2025-12-15 01:42:13:INFO:Epoch32 finishs.
+2025-12-15 01:42:13:INFO:Epoch [32/100], Mean train loss [0.0016],Mean valid loss [0.0016]
+2025-12-15 01:42:15:INFO:Epoch33 finishs.
+2025-12-15 01:42:15:INFO:Epoch [33/100], Mean train loss [0.0016],Mean valid loss [0.0015]
+2025-12-15 01:42:16:INFO:Epoch34 finishs.
+2025-12-15 01:42:16:INFO:Epoch [34/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 01:42:18:INFO:Epoch35 finishs.
+2025-12-15 01:42:18:INFO:Epoch [35/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 01:42:19:INFO:Epoch36 finishs.
+2025-12-15 01:42:19:INFO:Epoch [36/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 01:42:20:INFO:Epoch37 finishs.
+2025-12-15 01:42:20:INFO:Epoch [37/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 01:42:22:INFO:Epoch38 finishs.
+2025-12-15 01:42:22:INFO:Epoch [38/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:42:23:INFO:Epoch39 finishs.
+2025-12-15 01:42:23:INFO:Epoch [39/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:42:25:INFO:Epoch40 finishs.
+2025-12-15 01:42:25:INFO:Epoch [40/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:42:26:INFO:Epoch41 finishs.
+2025-12-15 01:42:26:INFO:Epoch [41/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 01:42:27:INFO:Epoch42 finishs.
+2025-12-15 01:42:27:INFO:Epoch [42/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:42:27:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:42:29:INFO:Epoch43 finishs.
+2025-12-15 01:42:29:INFO:Epoch [43/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:42:30:INFO:Epoch44 finishs.
+2025-12-15 01:42:30:INFO:Epoch [44/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:42:30:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:42:32:INFO:Epoch45 finishs.
+2025-12-15 01:42:32:INFO:Epoch [45/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:42:33:INFO:Epoch46 finishs.
+2025-12-15 01:42:33:INFO:Epoch [46/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 01:42:33:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:42:35:INFO:Epoch47 finishs.
+2025-12-15 01:42:35:INFO:Epoch [47/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 01:42:36:INFO:Epoch48 finishs.
+2025-12-15 01:42:36:INFO:Epoch [48/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:42:36:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:42:37:INFO:Epoch49 finishs.
+2025-12-15 01:42:37:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:42:37:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:42:39:INFO:Epoch50 finishs.
+2025-12-15 01:42:39:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:42:40:INFO:Epoch51 finishs.
+2025-12-15 01:42:40:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:42:40:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:42:42:INFO:Epoch52 finishs.
+2025-12-15 01:42:42:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:42:42:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:42:43:INFO:Epoch53 finishs.
+2025-12-15 01:42:43:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:42:44:INFO:Epoch54 finishs.
+2025-12-15 01:42:44:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:42:44:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:42:46:INFO:Epoch55 finishs.
+2025-12-15 01:42:46:INFO:Epoch [55/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:42:46:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:42:47:INFO:Epoch56 finishs.
+2025-12-15 01:42:47:INFO:Epoch [56/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:42:49:INFO:Epoch57 finishs.
+2025-12-15 01:42:49:INFO:Epoch [57/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 01:42:49:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:42:50:INFO:Epoch58 finishs.
+2025-12-15 01:42:50:INFO:Epoch [58/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:42:50:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:42:52:INFO:Epoch59 finishs.
+2025-12-15 01:42:52:INFO:Epoch [59/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:42:53:INFO:Epoch60 finishs.
+2025-12-15 01:42:53:INFO:Epoch [60/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:42:53:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:42:54:INFO:Epoch61 finishs.
+2025-12-15 01:42:54:INFO:Epoch [61/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:42:54:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:42:56:INFO:Epoch62 finishs.
+2025-12-15 01:42:56:INFO:Epoch [62/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:42:56:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:42:57:INFO:Epoch63 finishs.
+2025-12-15 01:42:57:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:42:59:INFO:Epoch64 finishs.
+2025-12-15 01:42:59:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:42:59:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:43:00:INFO:Epoch65 finishs.
+2025-12-15 01:43:00:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:43:00:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:43:01:INFO:Epoch66 finishs.
+2025-12-15 01:43:01:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:43:01:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:43:03:INFO:Epoch67 finishs.
+2025-12-15 01:43:03:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:43:04:INFO:Epoch68 finishs.
+2025-12-15 01:43:04:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:43:04:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:43:06:INFO:Epoch69 finishs.
+2025-12-15 01:43:06:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:43:06:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:43:07:INFO:Epoch70 finishs.
+2025-12-15 01:43:07:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:43:07:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:43:09:INFO:Epoch71 finishs.
+2025-12-15 01:43:09:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:43:09:INFO:No improvement, patience counter: 4/5
+2025-12-15 01:43:10:INFO:Epoch72 finishs.
+2025-12-15 01:43:10:INFO:Epoch [72/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:43:11:INFO:Epoch73 finishs.
+2025-12-15 01:43:11:INFO:Epoch [73/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:43:11:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:43:13:INFO:Epoch74 finishs.
+2025-12-15 01:43:13:INFO:Epoch [74/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 01:43:13:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:43:14:INFO:Epoch75 finishs.
+2025-12-15 01:43:14:INFO:Epoch [75/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 01:43:14:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:43:16:INFO:Epoch76 finishs.
+2025-12-15 01:43:16:INFO:Epoch [76/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:43:16:INFO:No improvement, patience counter: 4/5
+2025-12-15 01:43:17:INFO:Epoch77 finishs.
+2025-12-15 01:43:17:INFO:Epoch [77/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:43:19:INFO:Epoch78 finishs.
+2025-12-15 01:43:19:INFO:Epoch [78/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:43:19:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:43:20:INFO:Epoch79 finishs.
+2025-12-15 01:43:20:INFO:Epoch [79/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:43:20:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:43:21:INFO:Epoch80 finishs.
+2025-12-15 01:43:21:INFO:Epoch [80/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:43:21:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:43:23:INFO:Epoch81 finishs.
+2025-12-15 01:43:23:INFO:Epoch [81/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:43:23:INFO:No improvement, patience counter: 4/5
+2025-12-15 01:43:24:INFO:Epoch82 finishs.
+2025-12-15 01:43:24:INFO:Epoch [82/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:43:26:INFO:Epoch83 finishs.
+2025-12-15 01:43:26:INFO:Epoch [83/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:43:26:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:43:27:INFO:Epoch84 finishs.
+2025-12-15 01:43:27:INFO:Epoch [84/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:43:27:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:43:28:INFO:Epoch85 finishs.
+2025-12-15 01:43:28:INFO:Epoch [85/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:43:28:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:43:30:INFO:Epoch86 finishs.
+2025-12-15 01:43:30:INFO:Epoch [86/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:43:30:INFO:No improvement, patience counter: 4/5
+2025-12-15 01:43:31:INFO:Epoch87 finishs.
+2025-12-15 01:43:31:INFO:Epoch [87/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:43:31:INFO:No improvement, patience counter: 5/5
+2025-12-15 01:43:31:INFO:Early stopping at epoch 87
+2025-12-15 01:43:33:INFO:Connections per pixel is 333.33374375 pixels, NCF=0.3749997114260033
+2025-12-15 01:43:33:INFO:Optical model build successfully
+2025-12-15 01:43:33:INFO:Start training with param={'number': 4, 'px': 8e-06, 'N_mod': 200, 'd': 0.0401003}
+2025-12-15 01:44:02:INFO:Epoch1 finishs.
+2025-12-15 01:44:02:INFO:Epoch [1/100], Mean train loss [1.0020],Mean valid loss [0.9912]
+2025-12-15 01:44:09:INFO:Epoch2 finishs.
+2025-12-15 01:44:09:INFO:Epoch [2/100], Mean train loss [0.9584],Mean valid loss [0.9044]
+2025-12-15 01:44:16:INFO:Epoch3 finishs.
+2025-12-15 01:44:16:INFO:Epoch [3/100], Mean train loss [0.8150],Mean valid loss [0.7050]
+2025-12-15 01:44:23:INFO:Epoch4 finishs.
+2025-12-15 01:44:23:INFO:Epoch [4/100], Mean train loss [0.5915],Mean valid loss [0.4723]
+2025-12-15 01:44:30:INFO:Epoch5 finishs.
+2025-12-15 01:44:30:INFO:Epoch [5/100], Mean train loss [0.3729],Mean valid loss [0.2798]
+2025-12-15 01:44:37:INFO:Epoch6 finishs.
+2025-12-15 01:44:37:INFO:Epoch [6/100], Mean train loss [0.2167],Mean valid loss [0.1601]
+2025-12-15 01:44:44:INFO:Epoch7 finishs.
+2025-12-15 01:44:44:INFO:Epoch [7/100], Mean train loss [0.1241],Mean valid loss [0.0939]
+2025-12-15 01:44:51:INFO:Epoch8 finishs.
+2025-12-15 01:44:51:INFO:Epoch [8/100], Mean train loss [0.0738],Mean valid loss [0.0533]
+2025-12-15 01:44:57:INFO:Epoch9 finishs.
+2025-12-15 01:44:57:INFO:Epoch [9/100], Mean train loss [0.0390],Mean valid loss [0.0282]
+2025-12-15 01:45:04:INFO:Epoch10 finishs.
+2025-12-15 01:45:04:INFO:Epoch [10/100], Mean train loss [0.0226],Mean valid loss [0.0180]
+2025-12-15 01:45:11:INFO:Epoch11 finishs.
+2025-12-15 01:45:11:INFO:Epoch [11/100], Mean train loss [0.0152],Mean valid loss [0.0127]
+2025-12-15 01:45:18:INFO:Epoch12 finishs.
+2025-12-15 01:45:18:INFO:Epoch [12/100], Mean train loss [0.0109],Mean valid loss [0.0093]
+2025-12-15 01:45:25:INFO:Epoch13 finishs.
+2025-12-15 01:45:25:INFO:Epoch [13/100], Mean train loss [0.0082],Mean valid loss [0.0071]
+2025-12-15 01:45:32:INFO:Epoch14 finishs.
+2025-12-15 01:45:32:INFO:Epoch [14/100], Mean train loss [0.0063],Mean valid loss [0.0055]
+2025-12-15 01:45:39:INFO:Epoch15 finishs.
+2025-12-15 01:45:39:INFO:Epoch [15/100], Mean train loss [0.0050],Mean valid loss [0.0044]
+2025-12-15 01:45:46:INFO:Epoch16 finishs.
+2025-12-15 01:45:46:INFO:Epoch [16/100], Mean train loss [0.0040],Mean valid loss [0.0036]
+2025-12-15 01:45:53:INFO:Epoch17 finishs.
+2025-12-15 01:45:53:INFO:Epoch [17/100], Mean train loss [0.0033],Mean valid loss [0.0030]
+2025-12-15 01:46:00:INFO:Epoch18 finishs.
+2025-12-15 01:46:00:INFO:Epoch [18/100], Mean train loss [0.0028],Mean valid loss [0.0026]
+2025-12-15 01:46:07:INFO:Epoch19 finishs.
+2025-12-15 01:46:07:INFO:Epoch [19/100], Mean train loss [0.0025],Mean valid loss [0.0023]
+2025-12-15 01:46:14:INFO:Epoch20 finishs.
+2025-12-15 01:46:14:INFO:Epoch [20/100], Mean train loss [0.0022],Mean valid loss [0.0021]
+2025-12-15 01:46:21:INFO:Epoch21 finishs.
+2025-12-15 01:46:21:INFO:Epoch [21/100], Mean train loss [0.0021],Mean valid loss [0.0020]
+2025-12-15 01:46:27:INFO:Epoch22 finishs.
+2025-12-15 01:46:27:INFO:Epoch [22/100], Mean train loss [0.0019],Mean valid loss [0.0018]
+2025-12-15 01:46:34:INFO:Epoch23 finishs.
+2025-12-15 01:46:34:INFO:Epoch [23/100], Mean train loss [0.0018],Mean valid loss [0.0017]
+2025-12-15 01:46:41:INFO:Epoch24 finishs.
+2025-12-15 01:46:41:INFO:Epoch [24/100], Mean train loss [0.0017],Mean valid loss [0.0016]
+2025-12-15 01:46:48:INFO:Epoch25 finishs.
+2025-12-15 01:46:48:INFO:Epoch [25/100], Mean train loss [0.0016],Mean valid loss [0.0016]
+2025-12-15 01:46:55:INFO:Epoch26 finishs.
+2025-12-15 01:46:55:INFO:Epoch [26/100], Mean train loss [0.0016],Mean valid loss [0.0015]
+2025-12-15 01:47:02:INFO:Epoch27 finishs.
+2025-12-15 01:47:02:INFO:Epoch [27/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 01:47:09:INFO:Epoch28 finishs.
+2025-12-15 01:47:09:INFO:Epoch [28/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 01:47:16:INFO:Epoch29 finishs.
+2025-12-15 01:47:16:INFO:Epoch [29/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 01:47:23:INFO:Epoch30 finishs.
+2025-12-15 01:47:23:INFO:Epoch [30/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 01:47:30:INFO:Epoch31 finishs.
+2025-12-15 01:47:30:INFO:Epoch [31/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 01:47:37:INFO:Epoch32 finishs.
+2025-12-15 01:47:37:INFO:Epoch [32/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:47:44:INFO:Epoch33 finishs.
+2025-12-15 01:47:44:INFO:Epoch [33/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:47:51:INFO:Epoch34 finishs.
+2025-12-15 01:47:51:INFO:Epoch [34/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:47:57:INFO:Epoch35 finishs.
+2025-12-15 01:47:57:INFO:Epoch [35/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 01:47:57:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:48:04:INFO:Epoch36 finishs.
+2025-12-15 01:48:04:INFO:Epoch [36/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 01:48:11:INFO:Epoch37 finishs.
+2025-12-15 01:48:11:INFO:Epoch [37/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:48:11:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:48:18:INFO:Epoch38 finishs.
+2025-12-15 01:48:18:INFO:Epoch [38/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:48:25:INFO:Epoch39 finishs.
+2025-12-15 01:48:25:INFO:Epoch [39/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:48:25:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:48:32:INFO:Epoch40 finishs.
+2025-12-15 01:48:32:INFO:Epoch [40/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:48:39:INFO:Epoch41 finishs.
+2025-12-15 01:48:39:INFO:Epoch [41/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:48:39:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:48:46:INFO:Epoch42 finishs.
+2025-12-15 01:48:46:INFO:Epoch [42/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 01:48:53:INFO:Epoch43 finishs.
+2025-12-15 01:48:53:INFO:Epoch [43/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 01:48:53:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:49:00:INFO:Epoch44 finishs.
+2025-12-15 01:49:00:INFO:Epoch [44/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:49:00:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:49:07:INFO:Epoch45 finishs.
+2025-12-15 01:49:07:INFO:Epoch [45/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:49:14:INFO:Epoch46 finishs.
+2025-12-15 01:49:14:INFO:Epoch [46/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:49:14:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:49:21:INFO:Epoch47 finishs.
+2025-12-15 01:49:21:INFO:Epoch [47/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:49:27:INFO:Epoch48 finishs.
+2025-12-15 01:49:27:INFO:Epoch [48/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:49:27:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:49:34:INFO:Epoch49 finishs.
+2025-12-15 01:49:34:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:49:34:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:49:41:INFO:Epoch50 finishs.
+2025-12-15 01:49:41:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:49:48:INFO:Epoch51 finishs.
+2025-12-15 01:49:48:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:49:48:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:49:55:INFO:Epoch52 finishs.
+2025-12-15 01:49:55:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:49:55:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:50:02:INFO:Epoch53 finishs.
+2025-12-15 01:50:02:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:50:02:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:50:09:INFO:Epoch54 finishs.
+2025-12-15 01:50:09:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 01:50:16:INFO:Epoch55 finishs.
+2025-12-15 01:50:16:INFO:Epoch [55/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 01:50:16:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:50:23:INFO:Epoch56 finishs.
+2025-12-15 01:50:23:INFO:Epoch [56/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 01:50:23:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:50:30:INFO:Epoch57 finishs.
+2025-12-15 01:50:30:INFO:Epoch [57/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:50:30:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:50:37:INFO:Epoch58 finishs.
+2025-12-15 01:50:37:INFO:Epoch [58/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:50:37:INFO:No improvement, patience counter: 4/5
+2025-12-15 01:50:44:INFO:Epoch59 finishs.
+2025-12-15 01:50:44:INFO:Epoch [59/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:50:51:INFO:Epoch60 finishs.
+2025-12-15 01:50:51:INFO:Epoch [60/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:50:51:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:50:57:INFO:Epoch61 finishs.
+2025-12-15 01:50:57:INFO:Epoch [61/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:50:57:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:51:04:INFO:Epoch62 finishs.
+2025-12-15 01:51:04:INFO:Epoch [62/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:51:04:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:51:11:INFO:Epoch63 finishs.
+2025-12-15 01:51:11:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:51:18:INFO:Epoch64 finishs.
+2025-12-15 01:51:18:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:51:18:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:51:25:INFO:Epoch65 finishs.
+2025-12-15 01:51:25:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:51:25:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:51:32:INFO:Epoch66 finishs.
+2025-12-15 01:51:32:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:51:32:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:51:39:INFO:Epoch67 finishs.
+2025-12-15 01:51:39:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:51:39:INFO:No improvement, patience counter: 4/5
+2025-12-15 01:51:46:INFO:Epoch68 finishs.
+2025-12-15 01:51:46:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:51:53:INFO:Epoch69 finishs.
+2025-12-15 01:51:53:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:51:53:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:52:00:INFO:Epoch70 finishs.
+2025-12-15 01:52:00:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:52:00:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:52:07:INFO:Epoch71 finishs.
+2025-12-15 01:52:07:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:52:07:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:52:14:INFO:Epoch72 finishs.
+2025-12-15 01:52:14:INFO:Epoch [72/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:52:14:INFO:No improvement, patience counter: 4/5
+2025-12-15 01:52:21:INFO:Epoch73 finishs.
+2025-12-15 01:52:21:INFO:Epoch [73/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:52:28:INFO:Epoch74 finishs.
+2025-12-15 01:52:28:INFO:Epoch [74/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:52:28:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:52:34:INFO:Epoch75 finishs.
+2025-12-15 01:52:34:INFO:Epoch [75/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 01:52:34:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:52:41:INFO:Epoch76 finishs.
+2025-12-15 01:52:41:INFO:Epoch [76/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 01:52:41:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:52:48:INFO:Epoch77 finishs.
+2025-12-15 01:52:48:INFO:Epoch [77/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:52:48:INFO:No improvement, patience counter: 4/5
+2025-12-15 01:52:55:INFO:Epoch78 finishs.
+2025-12-15 01:52:55:INFO:Epoch [78/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:53:02:INFO:Epoch79 finishs.
+2025-12-15 01:53:02:INFO:Epoch [79/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:53:02:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:53:09:INFO:Epoch80 finishs.
+2025-12-15 01:53:09:INFO:Epoch [80/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:53:09:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:53:16:INFO:Epoch81 finishs.
+2025-12-15 01:53:16:INFO:Epoch [81/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:53:16:INFO:No improvement, patience counter: 3/5
+2025-12-15 01:53:23:INFO:Epoch82 finishs.
+2025-12-15 01:53:23:INFO:Epoch [82/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:53:23:INFO:No improvement, patience counter: 4/5
+2025-12-15 01:53:30:INFO:Epoch83 finishs.
+2025-12-15 01:53:30:INFO:Epoch [83/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 01:53:30:INFO:No improvement, patience counter: 5/5
+2025-12-15 01:53:30:INFO:Early stopping at epoch 83
+2025-12-15 01:53:32:INFO:Connections per pixel is 333.33374375 pixels, NCF=0.3749997114260033
+2025-12-15 01:53:32:INFO:Optical model build successfully
+2025-12-15 01:53:32:INFO:Start training with param={'number': 5, 'px': 8e-06, 'N_mod': 200, 'd': 0.0401003}
+2025-12-15 01:54:01:INFO:Epoch1 finishs.
+2025-12-15 01:54:01:INFO:Epoch [1/100], Mean train loss [1.0022],Mean valid loss [0.9918]
+2025-12-15 01:54:08:INFO:Epoch2 finishs.
+2025-12-15 01:54:08:INFO:Epoch [2/100], Mean train loss [0.9596],Mean valid loss [0.9053]
+2025-12-15 01:54:15:INFO:Epoch3 finishs.
+2025-12-15 01:54:15:INFO:Epoch [3/100], Mean train loss [0.8094],Mean valid loss [0.6869]
+2025-12-15 01:54:22:INFO:Epoch4 finishs.
+2025-12-15 01:54:22:INFO:Epoch [4/100], Mean train loss [0.5560],Mean valid loss [0.4211]
+2025-12-15 01:54:29:INFO:Epoch5 finishs.
+2025-12-15 01:54:29:INFO:Epoch [5/100], Mean train loss [0.3168],Mean valid loss [0.2220]
+2025-12-15 01:54:35:INFO:Epoch6 finishs.
+2025-12-15 01:54:35:INFO:Epoch [6/100], Mean train loss [0.1617],Mean valid loss [0.1105]
+2025-12-15 01:54:42:INFO:Epoch7 finishs.
+2025-12-15 01:54:42:INFO:Epoch [7/100], Mean train loss [0.0813],Mean valid loss [0.0573]
+2025-12-15 01:54:49:INFO:Epoch8 finishs.
+2025-12-15 01:54:49:INFO:Epoch [8/100], Mean train loss [0.0443],Mean valid loss [0.0337]
+2025-12-15 01:54:56:INFO:Epoch9 finishs.
+2025-12-15 01:54:56:INFO:Epoch [9/100], Mean train loss [0.0277],Mean valid loss [0.0225]
+2025-12-15 01:55:03:INFO:Epoch10 finishs.
+2025-12-15 01:55:03:INFO:Epoch [10/100], Mean train loss [0.0192],Mean valid loss [0.0162]
+2025-12-15 01:55:10:INFO:Epoch11 finishs.
+2025-12-15 01:55:10:INFO:Epoch [11/100], Mean train loss [0.0142],Mean valid loss [0.0122]
+2025-12-15 01:55:17:INFO:Epoch12 finishs.
+2025-12-15 01:55:17:INFO:Epoch [12/100], Mean train loss [0.0107],Mean valid loss [0.0093]
+2025-12-15 01:55:24:INFO:Epoch13 finishs.
+2025-12-15 01:55:24:INFO:Epoch [13/100], Mean train loss [0.0082],Mean valid loss [0.0070]
+2025-12-15 01:55:31:INFO:Epoch14 finishs.
+2025-12-15 01:55:31:INFO:Epoch [14/100], Mean train loss [0.0062],Mean valid loss [0.0052]
+2025-12-15 01:55:38:INFO:Epoch15 finishs.
+2025-12-15 01:55:38:INFO:Epoch [15/100], Mean train loss [0.0046],Mean valid loss [0.0040]
+2025-12-15 01:55:45:INFO:Epoch16 finishs.
+2025-12-15 01:55:45:INFO:Epoch [16/100], Mean train loss [0.0036],Mean valid loss [0.0032]
+2025-12-15 01:55:52:INFO:Epoch17 finishs.
+2025-12-15 01:55:52:INFO:Epoch [17/100], Mean train loss [0.0030],Mean valid loss [0.0027]
+2025-12-15 01:55:59:INFO:Epoch18 finishs.
+2025-12-15 01:55:59:INFO:Epoch [18/100], Mean train loss [0.0026],Mean valid loss [0.0024]
+2025-12-15 01:56:05:INFO:Epoch19 finishs.
+2025-12-15 01:56:05:INFO:Epoch [19/100], Mean train loss [0.0023],Mean valid loss [0.0022]
+2025-12-15 01:56:12:INFO:Epoch20 finishs.
+2025-12-15 01:56:12:INFO:Epoch [20/100], Mean train loss [0.0021],Mean valid loss [0.0020]
+2025-12-15 01:56:19:INFO:Epoch21 finishs.
+2025-12-15 01:56:19:INFO:Epoch [21/100], Mean train loss [0.0020],Mean valid loss [0.0019]
+2025-12-15 01:56:26:INFO:Epoch22 finishs.
+2025-12-15 01:56:26:INFO:Epoch [22/100], Mean train loss [0.0018],Mean valid loss [0.0017]
+2025-12-15 01:56:33:INFO:Epoch23 finishs.
+2025-12-15 01:56:33:INFO:Epoch [23/100], Mean train loss [0.0017],Mean valid loss [0.0017]
+2025-12-15 01:56:40:INFO:Epoch24 finishs.
+2025-12-15 01:56:40:INFO:Epoch [24/100], Mean train loss [0.0016],Mean valid loss [0.0016]
+2025-12-15 01:56:47:INFO:Epoch25 finishs.
+2025-12-15 01:56:47:INFO:Epoch [25/100], Mean train loss [0.0016],Mean valid loss [0.0015]
+2025-12-15 01:56:54:INFO:Epoch26 finishs.
+2025-12-15 01:56:54:INFO:Epoch [26/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 01:57:01:INFO:Epoch27 finishs.
+2025-12-15 01:57:01:INFO:Epoch [27/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 01:57:08:INFO:Epoch28 finishs.
+2025-12-15 01:57:08:INFO:Epoch [28/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 01:57:15:INFO:Epoch29 finishs.
+2025-12-15 01:57:15:INFO:Epoch [29/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 01:57:22:INFO:Epoch30 finishs.
+2025-12-15 01:57:22:INFO:Epoch [30/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 01:57:29:INFO:Epoch31 finishs.
+2025-12-15 01:57:29:INFO:Epoch [31/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:57:36:INFO:Epoch32 finishs.
+2025-12-15 01:57:36:INFO:Epoch [32/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 01:57:42:INFO:Epoch33 finishs.
+2025-12-15 01:57:42:INFO:Epoch [33/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 01:57:49:INFO:Epoch34 finishs.
+2025-12-15 01:57:49:INFO:Epoch [34/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 01:57:49:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:57:56:INFO:Epoch35 finishs.
+2025-12-15 01:57:56:INFO:Epoch [35/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:58:03:INFO:Epoch36 finishs.
+2025-12-15 01:58:03:INFO:Epoch [36/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:58:03:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:58:10:INFO:Epoch37 finishs.
+2025-12-15 01:58:10:INFO:Epoch [37/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:58:17:INFO:Epoch38 finishs.
+2025-12-15 01:58:17:INFO:Epoch [38/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:58:17:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:58:24:INFO:Epoch39 finishs.
+2025-12-15 01:58:24:INFO:Epoch [39/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 01:58:31:INFO:Epoch40 finishs.
+2025-12-15 01:58:31:INFO:Epoch [40/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 01:58:31:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:58:38:INFO:Epoch41 finishs.
+2025-12-15 01:58:38:INFO:Epoch [41/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 01:58:38:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:58:45:INFO:Epoch42 finishs.
+2025-12-15 01:58:45:INFO:Epoch [42/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:58:52:INFO:Epoch43 finishs.
+2025-12-15 01:58:52:INFO:Epoch [43/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:58:52:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:58:59:INFO:Epoch44 finishs.
+2025-12-15 01:58:59:INFO:Epoch [44/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:58:59:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:59:06:INFO:Epoch45 finishs.
+2025-12-15 01:59:06:INFO:Epoch [45/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:59:12:INFO:Epoch46 finishs.
+2025-12-15 01:59:12:INFO:Epoch [46/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:59:12:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:59:19:INFO:Epoch47 finishs.
+2025-12-15 01:59:19:INFO:Epoch [47/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:59:19:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:59:26:INFO:Epoch48 finishs.
+2025-12-15 01:59:26:INFO:Epoch [48/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:59:33:INFO:Epoch49 finishs.
+2025-12-15 01:59:33:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:59:33:INFO:No improvement, patience counter: 1/5
+2025-12-15 01:59:40:INFO:Epoch50 finishs.
+2025-12-15 01:59:40:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:59:40:INFO:No improvement, patience counter: 2/5
+2025-12-15 01:59:47:INFO:Epoch51 finishs.
+2025-12-15 01:59:47:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 01:59:54:INFO:Epoch52 finishs.
+2025-12-15 01:59:54:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 01:59:54:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:00:01:INFO:Epoch53 finishs.
+2025-12-15 02:00:01:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:00:01:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:00:08:INFO:Epoch54 finishs.
+2025-12-15 02:00:08:INFO:Epoch [54/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:00:15:INFO:Epoch55 finishs.
+2025-12-15 02:00:15:INFO:Epoch [55/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:00:15:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:00:22:INFO:Epoch56 finishs.
+2025-12-15 02:00:22:INFO:Epoch [56/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:00:22:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:00:29:INFO:Epoch57 finishs.
+2025-12-15 02:00:29:INFO:Epoch [57/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:00:29:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:00:36:INFO:Epoch58 finishs.
+2025-12-15 02:00:36:INFO:Epoch [58/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:00:42:INFO:Epoch59 finishs.
+2025-12-15 02:00:42:INFO:Epoch [59/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:00:42:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:00:49:INFO:Epoch60 finishs.
+2025-12-15 02:00:49:INFO:Epoch [60/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:00:49:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:00:56:INFO:Epoch61 finishs.
+2025-12-15 02:00:56:INFO:Epoch [61/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:00:56:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:01:03:INFO:Epoch62 finishs.
+2025-12-15 02:01:03:INFO:Epoch [62/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:01:03:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:01:10:INFO:Epoch63 finishs.
+2025-12-15 02:01:10:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:01:17:INFO:Epoch64 finishs.
+2025-12-15 02:01:17:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:01:17:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:01:24:INFO:Epoch65 finishs.
+2025-12-15 02:01:24:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:01:24:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:01:31:INFO:Epoch66 finishs.
+2025-12-15 02:01:31:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:01:31:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:01:38:INFO:Epoch67 finishs.
+2025-12-15 02:01:38:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:01:38:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:01:45:INFO:Epoch68 finishs.
+2025-12-15 02:01:45:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:01:52:INFO:Epoch69 finishs.
+2025-12-15 02:01:52:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:01:52:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:01:59:INFO:Epoch70 finishs.
+2025-12-15 02:01:59:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:01:59:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:02:06:INFO:Epoch71 finishs.
+2025-12-15 02:02:06:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:02:06:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:02:13:INFO:Epoch72 finishs.
+2025-12-15 02:02:13:INFO:Epoch [72/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:02:13:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:02:20:INFO:Epoch73 finishs.
+2025-12-15 02:02:20:INFO:Epoch [73/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:02:26:INFO:Epoch74 finishs.
+2025-12-15 02:02:26:INFO:Epoch [74/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:02:26:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:02:33:INFO:Epoch75 finishs.
+2025-12-15 02:02:33:INFO:Epoch [75/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:02:33:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:02:40:INFO:Epoch76 finishs.
+2025-12-15 02:02:40:INFO:Epoch [76/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:02:40:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:02:47:INFO:Epoch77 finishs.
+2025-12-15 02:02:47:INFO:Epoch [77/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:02:47:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:02:54:INFO:Epoch78 finishs.
+2025-12-15 02:02:54:INFO:Epoch [78/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:02:54:INFO:No improvement, patience counter: 5/5
+2025-12-15 02:02:54:INFO:Early stopping at epoch 78
+2025-12-15 02:02:56:INFO:Connections per pixel is 333.33374375 pixels, NCF=0.3749997114260033
+2025-12-15 02:02:56:INFO:Optical model build successfully
+2025-12-15 02:02:56:INFO:Start training with param={'number': 6, 'px': 8e-06, 'N_mod': 200, 'd': 0.0401003}
+2025-12-15 02:03:25:INFO:Epoch1 finishs.
+2025-12-15 02:03:25:INFO:Epoch [1/100], Mean train loss [1.0023],Mean valid loss [0.9920]
+2025-12-15 02:03:32:INFO:Epoch2 finishs.
+2025-12-15 02:03:32:INFO:Epoch [2/100], Mean train loss [0.9599],Mean valid loss [0.9059]
+2025-12-15 02:03:39:INFO:Epoch3 finishs.
+2025-12-15 02:03:39:INFO:Epoch [3/100], Mean train loss [0.8118],Mean valid loss [0.6921]
+2025-12-15 02:03:46:INFO:Epoch4 finishs.
+2025-12-15 02:03:46:INFO:Epoch [4/100], Mean train loss [0.5672],Mean valid loss [0.4410]
+2025-12-15 02:03:53:INFO:Epoch5 finishs.
+2025-12-15 02:03:53:INFO:Epoch [5/100], Mean train loss [0.3471],Mean valid loss [0.2620]
+2025-12-15 02:03:59:INFO:Epoch6 finishs.
+2025-12-15 02:03:59:INFO:Epoch [6/100], Mean train loss [0.2031],Mean valid loss [0.1490]
+2025-12-15 02:04:06:INFO:Epoch7 finishs.
+2025-12-15 02:04:06:INFO:Epoch [7/100], Mean train loss [0.1114],Mean valid loss [0.0790]
+2025-12-15 02:04:13:INFO:Epoch8 finishs.
+2025-12-15 02:04:13:INFO:Epoch [8/100], Mean train loss [0.0605],Mean valid loss [0.0452]
+2025-12-15 02:04:20:INFO:Epoch9 finishs.
+2025-12-15 02:04:20:INFO:Epoch [9/100], Mean train loss [0.0359],Mean valid loss [0.0275]
+2025-12-15 02:04:27:INFO:Epoch10 finishs.
+2025-12-15 02:04:27:INFO:Epoch [10/100], Mean train loss [0.0221],Mean valid loss [0.0172]
+2025-12-15 02:04:34:INFO:Epoch11 finishs.
+2025-12-15 02:04:34:INFO:Epoch [11/100], Mean train loss [0.0142],Mean valid loss [0.0115]
+2025-12-15 02:04:41:INFO:Epoch12 finishs.
+2025-12-15 02:04:41:INFO:Epoch [12/100], Mean train loss [0.0098],Mean valid loss [0.0083]
+2025-12-15 02:04:48:INFO:Epoch13 finishs.
+2025-12-15 02:04:48:INFO:Epoch [13/100], Mean train loss [0.0074],Mean valid loss [0.0064]
+2025-12-15 02:04:55:INFO:Epoch14 finishs.
+2025-12-15 02:04:55:INFO:Epoch [14/100], Mean train loss [0.0058],Mean valid loss [0.0052]
+2025-12-15 02:05:02:INFO:Epoch15 finishs.
+2025-12-15 02:05:02:INFO:Epoch [15/100], Mean train loss [0.0048],Mean valid loss [0.0044]
+2025-12-15 02:05:09:INFO:Epoch16 finishs.
+2025-12-15 02:05:09:INFO:Epoch [16/100], Mean train loss [0.0041],Mean valid loss [0.0038]
+2025-12-15 02:05:16:INFO:Epoch17 finishs.
+2025-12-15 02:05:16:INFO:Epoch [17/100], Mean train loss [0.0036],Mean valid loss [0.0033]
+2025-12-15 02:05:23:INFO:Epoch18 finishs.
+2025-12-15 02:05:23:INFO:Epoch [18/100], Mean train loss [0.0031],Mean valid loss [0.0029]
+2025-12-15 02:05:29:INFO:Epoch19 finishs.
+2025-12-15 02:05:29:INFO:Epoch [19/100], Mean train loss [0.0028],Mean valid loss [0.0026]
+2025-12-15 02:05:36:INFO:Epoch20 finishs.
+2025-12-15 02:05:36:INFO:Epoch [20/100], Mean train loss [0.0025],Mean valid loss [0.0023]
+2025-12-15 02:05:43:INFO:Epoch21 finishs.
+2025-12-15 02:05:43:INFO:Epoch [21/100], Mean train loss [0.0022],Mean valid loss [0.0021]
+2025-12-15 02:05:50:INFO:Epoch22 finishs.
+2025-12-15 02:05:50:INFO:Epoch [22/100], Mean train loss [0.0020],Mean valid loss [0.0019]
+2025-12-15 02:05:57:INFO:Epoch23 finishs.
+2025-12-15 02:05:57:INFO:Epoch [23/100], Mean train loss [0.0018],Mean valid loss [0.0017]
+2025-12-15 02:06:04:INFO:Epoch24 finishs.
+2025-12-15 02:06:04:INFO:Epoch [24/100], Mean train loss [0.0017],Mean valid loss [0.0016]
+2025-12-15 02:06:11:INFO:Epoch25 finishs.
+2025-12-15 02:06:11:INFO:Epoch [25/100], Mean train loss [0.0016],Mean valid loss [0.0015]
+2025-12-15 02:06:18:INFO:Epoch26 finishs.
+2025-12-15 02:06:18:INFO:Epoch [26/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 02:06:25:INFO:Epoch27 finishs.
+2025-12-15 02:06:25:INFO:Epoch [27/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 02:06:32:INFO:Epoch28 finishs.
+2025-12-15 02:06:32:INFO:Epoch [28/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:06:39:INFO:Epoch29 finishs.
+2025-12-15 02:06:39:INFO:Epoch [29/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:06:46:INFO:Epoch30 finishs.
+2025-12-15 02:06:46:INFO:Epoch [30/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 02:06:53:INFO:Epoch31 finishs.
+2025-12-15 02:06:53:INFO:Epoch [31/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:06:59:INFO:Epoch32 finishs.
+2025-12-15 02:06:59:INFO:Epoch [32/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:07:06:INFO:Epoch33 finishs.
+2025-12-15 02:07:06:INFO:Epoch [33/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:07:13:INFO:Epoch34 finishs.
+2025-12-15 02:07:13:INFO:Epoch [34/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:07:13:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:07:20:INFO:Epoch35 finishs.
+2025-12-15 02:07:20:INFO:Epoch [35/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:07:27:INFO:Epoch36 finishs.
+2025-12-15 02:07:27:INFO:Epoch [36/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:07:27:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:07:34:INFO:Epoch37 finishs.
+2025-12-15 02:07:34:INFO:Epoch [37/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:07:41:INFO:Epoch38 finishs.
+2025-12-15 02:07:41:INFO:Epoch [38/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:07:41:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:07:48:INFO:Epoch39 finishs.
+2025-12-15 02:07:48:INFO:Epoch [39/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:07:55:INFO:Epoch40 finishs.
+2025-12-15 02:07:55:INFO:Epoch [40/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:07:55:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:08:02:INFO:Epoch41 finishs.
+2025-12-15 02:08:02:INFO:Epoch [41/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:08:09:INFO:Epoch42 finishs.
+2025-12-15 02:08:09:INFO:Epoch [42/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:08:09:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:08:16:INFO:Epoch43 finishs.
+2025-12-15 02:08:16:INFO:Epoch [43/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:08:23:INFO:Epoch44 finishs.
+2025-12-15 02:08:23:INFO:Epoch [44/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:08:23:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:08:30:INFO:Epoch45 finishs.
+2025-12-15 02:08:30:INFO:Epoch [45/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:08:30:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:08:36:INFO:Epoch46 finishs.
+2025-12-15 02:08:36:INFO:Epoch [46/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:08:43:INFO:Epoch47 finishs.
+2025-12-15 02:08:43:INFO:Epoch [47/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:08:43:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:08:50:INFO:Epoch48 finishs.
+2025-12-15 02:08:50:INFO:Epoch [48/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:08:50:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:08:57:INFO:Epoch49 finishs.
+2025-12-15 02:08:57:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:09:04:INFO:Epoch50 finishs.
+2025-12-15 02:09:04:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:09:04:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:09:11:INFO:Epoch51 finishs.
+2025-12-15 02:09:11:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:09:11:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:09:18:INFO:Epoch52 finishs.
+2025-12-15 02:09:18:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:09:25:INFO:Epoch53 finishs.
+2025-12-15 02:09:25:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:09:25:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:09:32:INFO:Epoch54 finishs.
+2025-12-15 02:09:32:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:09:32:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:09:39:INFO:Epoch55 finishs.
+2025-12-15 02:09:39:INFO:Epoch [55/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:09:39:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:09:46:INFO:Epoch56 finishs.
+2025-12-15 02:09:46:INFO:Epoch [56/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:09:53:INFO:Epoch57 finishs.
+2025-12-15 02:09:53:INFO:Epoch [57/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:09:53:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:10:00:INFO:Epoch58 finishs.
+2025-12-15 02:10:00:INFO:Epoch [58/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:10:00:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:10:06:INFO:Epoch59 finishs.
+2025-12-15 02:10:06:INFO:Epoch [59/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:10:06:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:10:13:INFO:Epoch60 finishs.
+2025-12-15 02:10:13:INFO:Epoch [60/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:10:13:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:10:20:INFO:Epoch61 finishs.
+2025-12-15 02:10:20:INFO:Epoch [61/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:10:27:INFO:Epoch62 finishs.
+2025-12-15 02:10:27:INFO:Epoch [62/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:10:27:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:10:34:INFO:Epoch63 finishs.
+2025-12-15 02:10:34:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:10:34:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:10:41:INFO:Epoch64 finishs.
+2025-12-15 02:10:41:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:10:41:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:10:48:INFO:Epoch65 finishs.
+2025-12-15 02:10:48:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:10:48:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:10:55:INFO:Epoch66 finishs.
+2025-12-15 02:10:55:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:11:02:INFO:Epoch67 finishs.
+2025-12-15 02:11:02:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:11:02:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:11:09:INFO:Epoch68 finishs.
+2025-12-15 02:11:09:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:11:09:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:11:16:INFO:Epoch69 finishs.
+2025-12-15 02:11:16:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:11:16:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:11:23:INFO:Epoch70 finishs.
+2025-12-15 02:11:23:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:11:23:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:11:30:INFO:Epoch71 finishs.
+2025-12-15 02:11:30:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:11:30:INFO:No improvement, patience counter: 5/5
+2025-12-15 02:11:30:INFO:Early stopping at epoch 71
+2025-12-15 02:11:31:INFO:Connections per pixel is 250.00009999999997 pixels, NCF=0.37499990625002344
+2025-12-15 02:11:31:INFO:Optical model build successfully
+2025-12-15 02:11:31:INFO:Start training with param={'number': 7, 'px': 1e-05, 'N_mod': 150, 'd': 0.0469925}
+2025-12-15 02:11:57:INFO:Epoch1 finishs.
+2025-12-15 02:11:57:INFO:Epoch [1/100], Mean train loss [1.0021],Mean valid loss [0.9917]
+2025-12-15 02:11:59:INFO:Epoch2 finishs.
+2025-12-15 02:11:59:INFO:Epoch [2/100], Mean train loss [0.9607],Mean valid loss [0.9089]
+2025-12-15 02:12:02:INFO:Epoch3 finishs.
+2025-12-15 02:12:02:INFO:Epoch [3/100], Mean train loss [0.8202],Mean valid loss [0.7078]
+2025-12-15 02:12:05:INFO:Epoch4 finishs.
+2025-12-15 02:12:05:INFO:Epoch [4/100], Mean train loss [0.5858],Mean valid loss [0.4579]
+2025-12-15 02:12:08:INFO:Epoch5 finishs.
+2025-12-15 02:12:08:INFO:Epoch [5/100], Mean train loss [0.3565],Mean valid loss [0.2623]
+2025-12-15 02:12:11:INFO:Epoch6 finishs.
+2025-12-15 02:12:11:INFO:Epoch [6/100], Mean train loss [0.1964],Mean valid loss [0.1391]
+2025-12-15 02:12:13:INFO:Epoch7 finishs.
+2025-12-15 02:12:13:INFO:Epoch [7/100], Mean train loss [0.1057],Mean valid loss [0.0792]
+2025-12-15 02:12:16:INFO:Epoch8 finishs.
+2025-12-15 02:12:16:INFO:Epoch [8/100], Mean train loss [0.0654],Mean valid loss [0.0546]
+2025-12-15 02:12:19:INFO:Epoch9 finishs.
+2025-12-15 02:12:19:INFO:Epoch [9/100], Mean train loss [0.0477],Mean valid loss [0.0413]
+2025-12-15 02:12:22:INFO:Epoch10 finishs.
+2025-12-15 02:12:22:INFO:Epoch [10/100], Mean train loss [0.0355],Mean valid loss [0.0295]
+2025-12-15 02:12:25:INFO:Epoch11 finishs.
+2025-12-15 02:12:25:INFO:Epoch [11/100], Mean train loss [0.0242],Mean valid loss [0.0194]
+2025-12-15 02:12:28:INFO:Epoch12 finishs.
+2025-12-15 02:12:28:INFO:Epoch [12/100], Mean train loss [0.0160],Mean valid loss [0.0129]
+2025-12-15 02:12:30:INFO:Epoch13 finishs.
+2025-12-15 02:12:30:INFO:Epoch [13/100], Mean train loss [0.0103],Mean valid loss [0.0079]
+2025-12-15 02:12:33:INFO:Epoch14 finishs.
+2025-12-15 02:12:33:INFO:Epoch [14/100], Mean train loss [0.0065],Mean valid loss [0.0053]
+2025-12-15 02:12:36:INFO:Epoch15 finishs.
+2025-12-15 02:12:36:INFO:Epoch [15/100], Mean train loss [0.0046],Mean valid loss [0.0040]
+2025-12-15 02:12:39:INFO:Epoch16 finishs.
+2025-12-15 02:12:39:INFO:Epoch [16/100], Mean train loss [0.0037],Mean valid loss [0.0033]
+2025-12-15 02:12:42:INFO:Epoch17 finishs.
+2025-12-15 02:12:42:INFO:Epoch [17/100], Mean train loss [0.0031],Mean valid loss [0.0029]
+2025-12-15 02:12:44:INFO:Epoch18 finishs.
+2025-12-15 02:12:44:INFO:Epoch [18/100], Mean train loss [0.0027],Mean valid loss [0.0025]
+2025-12-15 02:12:47:INFO:Epoch19 finishs.
+2025-12-15 02:12:47:INFO:Epoch [19/100], Mean train loss [0.0024],Mean valid loss [0.0023]
+2025-12-15 02:12:50:INFO:Epoch20 finishs.
+2025-12-15 02:12:50:INFO:Epoch [20/100], Mean train loss [0.0022],Mean valid loss [0.0021]
+2025-12-15 02:12:53:INFO:Epoch21 finishs.
+2025-12-15 02:12:53:INFO:Epoch [21/100], Mean train loss [0.0020],Mean valid loss [0.0019]
+2025-12-15 02:12:56:INFO:Epoch22 finishs.
+2025-12-15 02:12:56:INFO:Epoch [22/100], Mean train loss [0.0019],Mean valid loss [0.0018]
+2025-12-15 02:12:58:INFO:Epoch23 finishs.
+2025-12-15 02:12:58:INFO:Epoch [23/100], Mean train loss [0.0018],Mean valid loss [0.0017]
+2025-12-15 02:13:01:INFO:Epoch24 finishs.
+2025-12-15 02:13:01:INFO:Epoch [24/100], Mean train loss [0.0017],Mean valid loss [0.0016]
+2025-12-15 02:13:04:INFO:Epoch25 finishs.
+2025-12-15 02:13:04:INFO:Epoch [25/100], Mean train loss [0.0016],Mean valid loss [0.0016]
+2025-12-15 02:13:07:INFO:Epoch26 finishs.
+2025-12-15 02:13:07:INFO:Epoch [26/100], Mean train loss [0.0016],Mean valid loss [0.0015]
+2025-12-15 02:13:10:INFO:Epoch27 finishs.
+2025-12-15 02:13:10:INFO:Epoch [27/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 02:13:13:INFO:Epoch28 finishs.
+2025-12-15 02:13:13:INFO:Epoch [28/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 02:13:15:INFO:Epoch29 finishs.
+2025-12-15 02:13:15:INFO:Epoch [29/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:13:18:INFO:Epoch30 finishs.
+2025-12-15 02:13:18:INFO:Epoch [30/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:13:21:INFO:Epoch31 finishs.
+2025-12-15 02:13:21:INFO:Epoch [31/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 02:13:24:INFO:Epoch32 finishs.
+2025-12-15 02:13:24:INFO:Epoch [32/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:13:27:INFO:Epoch33 finishs.
+2025-12-15 02:13:27:INFO:Epoch [33/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:13:29:INFO:Epoch34 finishs.
+2025-12-15 02:13:29:INFO:Epoch [34/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:13:32:INFO:Epoch35 finishs.
+2025-12-15 02:13:32:INFO:Epoch [35/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:13:32:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:13:35:INFO:Epoch36 finishs.
+2025-12-15 02:13:35:INFO:Epoch [36/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:13:38:INFO:Epoch37 finishs.
+2025-12-15 02:13:38:INFO:Epoch [37/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:13:38:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:13:41:INFO:Epoch38 finishs.
+2025-12-15 02:13:41:INFO:Epoch [38/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:13:44:INFO:Epoch39 finishs.
+2025-12-15 02:13:44:INFO:Epoch [39/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:13:44:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:13:46:INFO:Epoch40 finishs.
+2025-12-15 02:13:46:INFO:Epoch [40/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:13:49:INFO:Epoch41 finishs.
+2025-12-15 02:13:49:INFO:Epoch [41/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:13:49:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:13:52:INFO:Epoch42 finishs.
+2025-12-15 02:13:52:INFO:Epoch [42/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:13:52:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:13:55:INFO:Epoch43 finishs.
+2025-12-15 02:13:55:INFO:Epoch [43/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:13:58:INFO:Epoch44 finishs.
+2025-12-15 02:13:58:INFO:Epoch [44/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:13:58:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:14:00:INFO:Epoch45 finishs.
+2025-12-15 02:14:00:INFO:Epoch [45/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:14:03:INFO:Epoch46 finishs.
+2025-12-15 02:14:03:INFO:Epoch [46/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:14:03:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:14:06:INFO:Epoch47 finishs.
+2025-12-15 02:14:06:INFO:Epoch [47/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:14:09:INFO:Epoch48 finishs.
+2025-12-15 02:14:09:INFO:Epoch [48/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:14:09:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:14:12:INFO:Epoch49 finishs.
+2025-12-15 02:14:12:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:14:12:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:14:14:INFO:Epoch50 finishs.
+2025-12-15 02:14:14:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:14:14:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:14:17:INFO:Epoch51 finishs.
+2025-12-15 02:14:17:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:14:20:INFO:Epoch52 finishs.
+2025-12-15 02:14:20:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:14:20:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:14:23:INFO:Epoch53 finishs.
+2025-12-15 02:14:23:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:14:23:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:14:26:INFO:Epoch54 finishs.
+2025-12-15 02:14:26:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:14:26:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:14:29:INFO:Epoch55 finishs.
+2025-12-15 02:14:29:INFO:Epoch [55/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:14:31:INFO:Epoch56 finishs.
+2025-12-15 02:14:31:INFO:Epoch [56/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:14:31:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:14:34:INFO:Epoch57 finishs.
+2025-12-15 02:14:34:INFO:Epoch [57/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:14:34:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:14:37:INFO:Epoch58 finishs.
+2025-12-15 02:14:37:INFO:Epoch [58/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:14:40:INFO:Epoch59 finishs.
+2025-12-15 02:14:40:INFO:Epoch [59/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:14:40:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:14:43:INFO:Epoch60 finishs.
+2025-12-15 02:14:43:INFO:Epoch [60/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:14:43:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:14:45:INFO:Epoch61 finishs.
+2025-12-15 02:14:45:INFO:Epoch [61/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:14:45:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:14:48:INFO:Epoch62 finishs.
+2025-12-15 02:14:48:INFO:Epoch [62/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:14:51:INFO:Epoch63 finishs.
+2025-12-15 02:14:51:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:14:51:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:14:54:INFO:Epoch64 finishs.
+2025-12-15 02:14:54:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:14:54:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:14:57:INFO:Epoch65 finishs.
+2025-12-15 02:14:57:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:14:57:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:15:00:INFO:Epoch66 finishs.
+2025-12-15 02:15:00:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:15:00:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:15:02:INFO:Epoch67 finishs.
+2025-12-15 02:15:02:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:15:05:INFO:Epoch68 finishs.
+2025-12-15 02:15:05:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:15:05:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:15:08:INFO:Epoch69 finishs.
+2025-12-15 02:15:08:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:15:08:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:15:11:INFO:Epoch70 finishs.
+2025-12-15 02:15:11:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:15:11:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:15:14:INFO:Epoch71 finishs.
+2025-12-15 02:15:14:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:15:14:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:15:16:INFO:Epoch72 finishs.
+2025-12-15 02:15:16:INFO:Epoch [72/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:15:19:INFO:Epoch73 finishs.
+2025-12-15 02:15:19:INFO:Epoch [73/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:15:19:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:15:22:INFO:Epoch74 finishs.
+2025-12-15 02:15:22:INFO:Epoch [74/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:15:22:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:15:25:INFO:Epoch75 finishs.
+2025-12-15 02:15:25:INFO:Epoch [75/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:15:25:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:15:28:INFO:Epoch76 finishs.
+2025-12-15 02:15:28:INFO:Epoch [76/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:15:28:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:15:30:INFO:Epoch77 finishs.
+2025-12-15 02:15:30:INFO:Epoch [77/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:15:33:INFO:Epoch78 finishs.
+2025-12-15 02:15:33:INFO:Epoch [78/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:15:33:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:15:36:INFO:Epoch79 finishs.
+2025-12-15 02:15:36:INFO:Epoch [79/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:15:36:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:15:39:INFO:Epoch80 finishs.
+2025-12-15 02:15:39:INFO:Epoch [80/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:15:39:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:15:42:INFO:Epoch81 finishs.
+2025-12-15 02:15:42:INFO:Epoch [81/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:15:42:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:15:45:INFO:Epoch82 finishs.
+2025-12-15 02:15:45:INFO:Epoch [82/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:15:45:INFO:No improvement, patience counter: 5/5
+2025-12-15 02:15:45:INFO:Early stopping at epoch 82
+2025-12-15 02:15:46:INFO:Connections per pixel is 250.00009999999997 pixels, NCF=0.37499990625002344
+2025-12-15 02:15:46:INFO:Optical model build successfully
+2025-12-15 02:15:46:INFO:Start training with param={'number': 8, 'px': 1e-05, 'N_mod': 150, 'd': 0.0469925}
+2025-12-15 02:16:11:INFO:Epoch1 finishs.
+2025-12-15 02:16:11:INFO:Epoch [1/100], Mean train loss [1.0014],Mean valid loss [0.9899]
+2025-12-15 02:16:14:INFO:Epoch2 finishs.
+2025-12-15 02:16:14:INFO:Epoch [2/100], Mean train loss [0.9565],Mean valid loss [0.9018]
+2025-12-15 02:16:17:INFO:Epoch3 finishs.
+2025-12-15 02:16:17:INFO:Epoch [3/100], Mean train loss [0.8105],Mean valid loss [0.6969]
+2025-12-15 02:16:20:INFO:Epoch4 finishs.
+2025-12-15 02:16:20:INFO:Epoch [4/100], Mean train loss [0.5793],Mean valid loss [0.4584]
+2025-12-15 02:16:22:INFO:Epoch5 finishs.
+2025-12-15 02:16:22:INFO:Epoch [5/100], Mean train loss [0.3619],Mean valid loss [0.2704]
+2025-12-15 02:16:25:INFO:Epoch6 finishs.
+2025-12-15 02:16:25:INFO:Epoch [6/100], Mean train loss [0.2074],Mean valid loss [0.1519]
+2025-12-15 02:16:28:INFO:Epoch7 finishs.
+2025-12-15 02:16:28:INFO:Epoch [7/100], Mean train loss [0.1162],Mean valid loss [0.0856]
+2025-12-15 02:16:31:INFO:Epoch8 finishs.
+2025-12-15 02:16:31:INFO:Epoch [8/100], Mean train loss [0.0651],Mean valid loss [0.0469]
+2025-12-15 02:16:34:INFO:Epoch9 finishs.
+2025-12-15 02:16:34:INFO:Epoch [9/100], Mean train loss [0.0374],Mean valid loss [0.0301]
+2025-12-15 02:16:37:INFO:Epoch10 finishs.
+2025-12-15 02:16:37:INFO:Epoch [10/100], Mean train loss [0.0260],Mean valid loss [0.0224]
+2025-12-15 02:16:39:INFO:Epoch11 finishs.
+2025-12-15 02:16:39:INFO:Epoch [11/100], Mean train loss [0.0198],Mean valid loss [0.0171]
+2025-12-15 02:16:42:INFO:Epoch12 finishs.
+2025-12-15 02:16:42:INFO:Epoch [12/100], Mean train loss [0.0150],Mean valid loss [0.0128]
+2025-12-15 02:16:45:INFO:Epoch13 finishs.
+2025-12-15 02:16:45:INFO:Epoch [13/100], Mean train loss [0.0112],Mean valid loss [0.0096]
+2025-12-15 02:16:48:INFO:Epoch14 finishs.
+2025-12-15 02:16:48:INFO:Epoch [14/100], Mean train loss [0.0083],Mean valid loss [0.0071]
+2025-12-15 02:16:51:INFO:Epoch15 finishs.
+2025-12-15 02:16:51:INFO:Epoch [15/100], Mean train loss [0.0063],Mean valid loss [0.0054]
+2025-12-15 02:16:53:INFO:Epoch16 finishs.
+2025-12-15 02:16:53:INFO:Epoch [16/100], Mean train loss [0.0048],Mean valid loss [0.0043]
+2025-12-15 02:16:56:INFO:Epoch17 finishs.
+2025-12-15 02:16:56:INFO:Epoch [17/100], Mean train loss [0.0039],Mean valid loss [0.0035]
+2025-12-15 02:16:59:INFO:Epoch18 finishs.
+2025-12-15 02:16:59:INFO:Epoch [18/100], Mean train loss [0.0032],Mean valid loss [0.0030]
+2025-12-15 02:17:02:INFO:Epoch19 finishs.
+2025-12-15 02:17:02:INFO:Epoch [19/100], Mean train loss [0.0028],Mean valid loss [0.0026]
+2025-12-15 02:17:05:INFO:Epoch20 finishs.
+2025-12-15 02:17:05:INFO:Epoch [20/100], Mean train loss [0.0025],Mean valid loss [0.0023]
+2025-12-15 02:17:07:INFO:Epoch21 finishs.
+2025-12-15 02:17:07:INFO:Epoch [21/100], Mean train loss [0.0023],Mean valid loss [0.0021]
+2025-12-15 02:17:10:INFO:Epoch22 finishs.
+2025-12-15 02:17:10:INFO:Epoch [22/100], Mean train loss [0.0021],Mean valid loss [0.0020]
+2025-12-15 02:17:13:INFO:Epoch23 finishs.
+2025-12-15 02:17:13:INFO:Epoch [23/100], Mean train loss [0.0019],Mean valid loss [0.0018]
+2025-12-15 02:17:16:INFO:Epoch24 finishs.
+2025-12-15 02:17:16:INFO:Epoch [24/100], Mean train loss [0.0018],Mean valid loss [0.0017]
+2025-12-15 02:17:19:INFO:Epoch25 finishs.
+2025-12-15 02:17:19:INFO:Epoch [25/100], Mean train loss [0.0017],Mean valid loss [0.0016]
+2025-12-15 02:17:22:INFO:Epoch26 finishs.
+2025-12-15 02:17:22:INFO:Epoch [26/100], Mean train loss [0.0016],Mean valid loss [0.0016]
+2025-12-15 02:17:24:INFO:Epoch27 finishs.
+2025-12-15 02:17:24:INFO:Epoch [27/100], Mean train loss [0.0016],Mean valid loss [0.0015]
+2025-12-15 02:17:27:INFO:Epoch28 finishs.
+2025-12-15 02:17:27:INFO:Epoch [28/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 02:17:30:INFO:Epoch29 finishs.
+2025-12-15 02:17:30:INFO:Epoch [29/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 02:17:33:INFO:Epoch30 finishs.
+2025-12-15 02:17:33:INFO:Epoch [30/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:17:36:INFO:Epoch31 finishs.
+2025-12-15 02:17:36:INFO:Epoch [31/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 02:17:38:INFO:Epoch32 finishs.
+2025-12-15 02:17:38:INFO:Epoch [32/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:17:41:INFO:Epoch33 finishs.
+2025-12-15 02:17:41:INFO:Epoch [33/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:17:44:INFO:Epoch34 finishs.
+2025-12-15 02:17:44:INFO:Epoch [34/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:17:47:INFO:Epoch35 finishs.
+2025-12-15 02:17:47:INFO:Epoch [35/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:17:50:INFO:Epoch36 finishs.
+2025-12-15 02:17:50:INFO:Epoch [36/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:17:50:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:17:52:INFO:Epoch37 finishs.
+2025-12-15 02:17:52:INFO:Epoch [37/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:17:55:INFO:Epoch38 finishs.
+2025-12-15 02:17:55:INFO:Epoch [38/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:17:55:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:17:58:INFO:Epoch39 finishs.
+2025-12-15 02:17:58:INFO:Epoch [39/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:18:01:INFO:Epoch40 finishs.
+2025-12-15 02:18:01:INFO:Epoch [40/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:18:01:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:18:04:INFO:Epoch41 finishs.
+2025-12-15 02:18:04:INFO:Epoch [41/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:18:07:INFO:Epoch42 finishs.
+2025-12-15 02:18:07:INFO:Epoch [42/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:18:07:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:18:09:INFO:Epoch43 finishs.
+2025-12-15 02:18:09:INFO:Epoch [43/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:18:09:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:18:12:INFO:Epoch44 finishs.
+2025-12-15 02:18:12:INFO:Epoch [44/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:18:15:INFO:Epoch45 finishs.
+2025-12-15 02:18:15:INFO:Epoch [45/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:18:15:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:18:18:INFO:Epoch46 finishs.
+2025-12-15 02:18:18:INFO:Epoch [46/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:18:18:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:18:21:INFO:Epoch47 finishs.
+2025-12-15 02:18:21:INFO:Epoch [47/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:18:23:INFO:Epoch48 finishs.
+2025-12-15 02:18:23:INFO:Epoch [48/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:18:23:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:18:26:INFO:Epoch49 finishs.
+2025-12-15 02:18:26:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:18:26:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:18:29:INFO:Epoch50 finishs.
+2025-12-15 02:18:29:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:18:32:INFO:Epoch51 finishs.
+2025-12-15 02:18:32:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:18:32:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:18:35:INFO:Epoch52 finishs.
+2025-12-15 02:18:35:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:18:35:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:18:38:INFO:Epoch53 finishs.
+2025-12-15 02:18:38:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:18:40:INFO:Epoch54 finishs.
+2025-12-15 02:18:40:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:18:40:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:18:43:INFO:Epoch55 finishs.
+2025-12-15 02:18:43:INFO:Epoch [55/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:18:43:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:18:46:INFO:Epoch56 finishs.
+2025-12-15 02:18:46:INFO:Epoch [56/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:18:46:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:18:49:INFO:Epoch57 finishs.
+2025-12-15 02:18:49:INFO:Epoch [57/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:18:52:INFO:Epoch58 finishs.
+2025-12-15 02:18:52:INFO:Epoch [58/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:18:52:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:18:54:INFO:Epoch59 finishs.
+2025-12-15 02:18:54:INFO:Epoch [59/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:18:54:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:18:57:INFO:Epoch60 finishs.
+2025-12-15 02:18:57:INFO:Epoch [60/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:18:57:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:19:00:INFO:Epoch61 finishs.
+2025-12-15 02:19:00:INFO:Epoch [61/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:19:03:INFO:Epoch62 finishs.
+2025-12-15 02:19:03:INFO:Epoch [62/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:19:03:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:19:06:INFO:Epoch63 finishs.
+2025-12-15 02:19:06:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:19:06:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:19:09:INFO:Epoch64 finishs.
+2025-12-15 02:19:09:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:19:09:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:19:11:INFO:Epoch65 finishs.
+2025-12-15 02:19:11:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:19:14:INFO:Epoch66 finishs.
+2025-12-15 02:19:14:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:19:14:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:19:17:INFO:Epoch67 finishs.
+2025-12-15 02:19:17:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:19:17:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:19:20:INFO:Epoch68 finishs.
+2025-12-15 02:19:20:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:19:20:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:19:23:INFO:Epoch69 finishs.
+2025-12-15 02:19:23:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:19:23:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:19:25:INFO:Epoch70 finishs.
+2025-12-15 02:19:25:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:19:28:INFO:Epoch71 finishs.
+2025-12-15 02:19:28:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:19:28:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:19:31:INFO:Epoch72 finishs.
+2025-12-15 02:19:31:INFO:Epoch [72/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:19:31:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:19:34:INFO:Epoch73 finishs.
+2025-12-15 02:19:34:INFO:Epoch [73/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:19:34:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:19:37:INFO:Epoch74 finishs.
+2025-12-15 02:19:37:INFO:Epoch [74/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:19:37:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:19:40:INFO:Epoch75 finishs.
+2025-12-15 02:19:40:INFO:Epoch [75/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:19:40:INFO:No improvement, patience counter: 5/5
+2025-12-15 02:19:40:INFO:Early stopping at epoch 75
+2025-12-15 02:19:41:INFO:Connections per pixel is 250.00009999999997 pixels, NCF=0.37499990625002344
+2025-12-15 02:19:41:INFO:Optical model build successfully
+2025-12-15 02:19:41:INFO:Start training with param={'number': 9, 'px': 1e-05, 'N_mod': 150, 'd': 0.0469925}
+2025-12-15 02:20:06:INFO:Epoch1 finishs.
+2025-12-15 02:20:06:INFO:Epoch [1/100], Mean train loss [1.0017],Mean valid loss [0.9903]
+2025-12-15 02:20:09:INFO:Epoch2 finishs.
+2025-12-15 02:20:09:INFO:Epoch [2/100], Mean train loss [0.9568],Mean valid loss [0.9015]
+2025-12-15 02:20:12:INFO:Epoch3 finishs.
+2025-12-15 02:20:12:INFO:Epoch [3/100], Mean train loss [0.8075],Mean valid loss [0.6896]
+2025-12-15 02:20:15:INFO:Epoch4 finishs.
+2025-12-15 02:20:15:INFO:Epoch [4/100], Mean train loss [0.5675],Mean valid loss [0.4433]
+2025-12-15 02:20:17:INFO:Epoch5 finishs.
+2025-12-15 02:20:17:INFO:Epoch [5/100], Mean train loss [0.3456],Mean valid loss [0.2544]
+2025-12-15 02:20:20:INFO:Epoch6 finishs.
+2025-12-15 02:20:20:INFO:Epoch [6/100], Mean train loss [0.1931],Mean valid loss [0.1400]
+2025-12-15 02:20:23:INFO:Epoch7 finishs.
+2025-12-15 02:20:23:INFO:Epoch [7/100], Mean train loss [0.1076],Mean valid loss [0.0801]
+2025-12-15 02:20:26:INFO:Epoch8 finishs.
+2025-12-15 02:20:26:INFO:Epoch [8/100], Mean train loss [0.0627],Mean valid loss [0.0471]
+2025-12-15 02:20:29:INFO:Epoch9 finishs.
+2025-12-15 02:20:29:INFO:Epoch [9/100], Mean train loss [0.0370],Mean valid loss [0.0279]
+2025-12-15 02:20:31:INFO:Epoch10 finishs.
+2025-12-15 02:20:31:INFO:Epoch [10/100], Mean train loss [0.0223],Mean valid loss [0.0172]
+2025-12-15 02:20:34:INFO:Epoch11 finishs.
+2025-12-15 02:20:34:INFO:Epoch [11/100], Mean train loss [0.0140],Mean valid loss [0.0112]
+2025-12-15 02:20:37:INFO:Epoch12 finishs.
+2025-12-15 02:20:37:INFO:Epoch [12/100], Mean train loss [0.0095],Mean valid loss [0.0079]
+2025-12-15 02:20:40:INFO:Epoch13 finishs.
+2025-12-15 02:20:40:INFO:Epoch [13/100], Mean train loss [0.0070],Mean valid loss [0.0060]
+2025-12-15 02:20:43:INFO:Epoch14 finishs.
+2025-12-15 02:20:43:INFO:Epoch [14/100], Mean train loss [0.0055],Mean valid loss [0.0049]
+2025-12-15 02:20:46:INFO:Epoch15 finishs.
+2025-12-15 02:20:46:INFO:Epoch [15/100], Mean train loss [0.0045],Mean valid loss [0.0041]
+2025-12-15 02:20:48:INFO:Epoch16 finishs.
+2025-12-15 02:20:48:INFO:Epoch [16/100], Mean train loss [0.0038],Mean valid loss [0.0035]
+2025-12-15 02:20:51:INFO:Epoch17 finishs.
+2025-12-15 02:20:51:INFO:Epoch [17/100], Mean train loss [0.0034],Mean valid loss [0.0031]
+2025-12-15 02:20:54:INFO:Epoch18 finishs.
+2025-12-15 02:20:54:INFO:Epoch [18/100], Mean train loss [0.0030],Mean valid loss [0.0028]
+2025-12-15 02:20:57:INFO:Epoch19 finishs.
+2025-12-15 02:20:57:INFO:Epoch [19/100], Mean train loss [0.0027],Mean valid loss [0.0026]
+2025-12-15 02:21:00:INFO:Epoch20 finishs.
+2025-12-15 02:21:00:INFO:Epoch [20/100], Mean train loss [0.0025],Mean valid loss [0.0024]
+2025-12-15 02:21:02:INFO:Epoch21 finishs.
+2025-12-15 02:21:02:INFO:Epoch [21/100], Mean train loss [0.0024],Mean valid loss [0.0023]
+2025-12-15 02:21:05:INFO:Epoch22 finishs.
+2025-12-15 02:21:05:INFO:Epoch [22/100], Mean train loss [0.0022],Mean valid loss [0.0021]
+2025-12-15 02:21:08:INFO:Epoch23 finishs.
+2025-12-15 02:21:08:INFO:Epoch [23/100], Mean train loss [0.0021],Mean valid loss [0.0020]
+2025-12-15 02:21:11:INFO:Epoch24 finishs.
+2025-12-15 02:21:11:INFO:Epoch [24/100], Mean train loss [0.0020],Mean valid loss [0.0019]
+2025-12-15 02:21:14:INFO:Epoch25 finishs.
+2025-12-15 02:21:14:INFO:Epoch [25/100], Mean train loss [0.0019],Mean valid loss [0.0018]
+2025-12-15 02:21:16:INFO:Epoch26 finishs.
+2025-12-15 02:21:16:INFO:Epoch [26/100], Mean train loss [0.0018],Mean valid loss [0.0017]
+2025-12-15 02:21:19:INFO:Epoch27 finishs.
+2025-12-15 02:21:19:INFO:Epoch [27/100], Mean train loss [0.0017],Mean valid loss [0.0016]
+2025-12-15 02:21:22:INFO:Epoch28 finishs.
+2025-12-15 02:21:22:INFO:Epoch [28/100], Mean train loss [0.0016],Mean valid loss [0.0016]
+2025-12-15 02:21:25:INFO:Epoch29 finishs.
+2025-12-15 02:21:25:INFO:Epoch [29/100], Mean train loss [0.0016],Mean valid loss [0.0015]
+2025-12-15 02:21:28:INFO:Epoch30 finishs.
+2025-12-15 02:21:28:INFO:Epoch [30/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 02:21:31:INFO:Epoch31 finishs.
+2025-12-15 02:21:31:INFO:Epoch [31/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 02:21:33:INFO:Epoch32 finishs.
+2025-12-15 02:21:33:INFO:Epoch [32/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:21:36:INFO:Epoch33 finishs.
+2025-12-15 02:21:36:INFO:Epoch [33/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 02:21:39:INFO:Epoch34 finishs.
+2025-12-15 02:21:39:INFO:Epoch [34/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 02:21:42:INFO:Epoch35 finishs.
+2025-12-15 02:21:42:INFO:Epoch [35/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:21:45:INFO:Epoch36 finishs.
+2025-12-15 02:21:45:INFO:Epoch [36/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:21:47:INFO:Epoch37 finishs.
+2025-12-15 02:21:47:INFO:Epoch [37/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:21:47:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:21:50:INFO:Epoch38 finishs.
+2025-12-15 02:21:50:INFO:Epoch [38/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:21:53:INFO:Epoch39 finishs.
+2025-12-15 02:21:53:INFO:Epoch [39/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:21:53:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:21:56:INFO:Epoch40 finishs.
+2025-12-15 02:21:56:INFO:Epoch [40/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:21:59:INFO:Epoch41 finishs.
+2025-12-15 02:21:59:INFO:Epoch [41/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:21:59:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:22:01:INFO:Epoch42 finishs.
+2025-12-15 02:22:01:INFO:Epoch [42/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:22:04:INFO:Epoch43 finishs.
+2025-12-15 02:22:04:INFO:Epoch [43/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:22:04:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:22:07:INFO:Epoch44 finishs.
+2025-12-15 02:22:07:INFO:Epoch [44/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:22:07:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:22:10:INFO:Epoch45 finishs.
+2025-12-15 02:22:10:INFO:Epoch [45/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:22:13:INFO:Epoch46 finishs.
+2025-12-15 02:22:13:INFO:Epoch [46/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:22:13:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:22:16:INFO:Epoch47 finishs.
+2025-12-15 02:22:16:INFO:Epoch [47/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:22:16:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:22:18:INFO:Epoch48 finishs.
+2025-12-15 02:22:18:INFO:Epoch [48/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:22:21:INFO:Epoch49 finishs.
+2025-12-15 02:22:21:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:22:21:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:22:24:INFO:Epoch50 finishs.
+2025-12-15 02:22:24:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:22:24:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:22:27:INFO:Epoch51 finishs.
+2025-12-15 02:22:27:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:22:30:INFO:Epoch52 finishs.
+2025-12-15 02:22:30:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:22:30:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:22:32:INFO:Epoch53 finishs.
+2025-12-15 02:22:32:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:22:32:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:22:35:INFO:Epoch54 finishs.
+2025-12-15 02:22:35:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:22:35:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:22:38:INFO:Epoch55 finishs.
+2025-12-15 02:22:38:INFO:Epoch [55/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:22:41:INFO:Epoch56 finishs.
+2025-12-15 02:22:41:INFO:Epoch [56/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:22:41:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:22:44:INFO:Epoch57 finishs.
+2025-12-15 02:22:44:INFO:Epoch [57/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:22:44:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:22:46:INFO:Epoch58 finishs.
+2025-12-15 02:22:46:INFO:Epoch [58/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:22:49:INFO:Epoch59 finishs.
+2025-12-15 02:22:49:INFO:Epoch [59/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:22:49:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:22:52:INFO:Epoch60 finishs.
+2025-12-15 02:22:52:INFO:Epoch [60/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:22:52:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:22:55:INFO:Epoch61 finishs.
+2025-12-15 02:22:55:INFO:Epoch [61/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:22:55:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:22:58:INFO:Epoch62 finishs.
+2025-12-15 02:22:58:INFO:Epoch [62/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:22:58:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:23:01:INFO:Epoch63 finishs.
+2025-12-15 02:23:01:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:03:INFO:Epoch64 finishs.
+2025-12-15 02:23:03:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:03:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:23:06:INFO:Epoch65 finishs.
+2025-12-15 02:23:06:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:06:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:23:09:INFO:Epoch66 finishs.
+2025-12-15 02:23:09:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:09:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:23:12:INFO:Epoch67 finishs.
+2025-12-15 02:23:12:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:15:INFO:Epoch68 finishs.
+2025-12-15 02:23:15:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:15:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:23:17:INFO:Epoch69 finishs.
+2025-12-15 02:23:17:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:17:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:23:20:INFO:Epoch70 finishs.
+2025-12-15 02:23:20:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:20:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:23:23:INFO:Epoch71 finishs.
+2025-12-15 02:23:23:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:23:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:23:26:INFO:Epoch72 finishs.
+2025-12-15 02:23:26:INFO:Epoch [72/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:29:INFO:Epoch73 finishs.
+2025-12-15 02:23:29:INFO:Epoch [73/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:29:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:23:32:INFO:Epoch74 finishs.
+2025-12-15 02:23:32:INFO:Epoch [74/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:32:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:23:34:INFO:Epoch75 finishs.
+2025-12-15 02:23:34:INFO:Epoch [75/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:34:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:23:37:INFO:Epoch76 finishs.
+2025-12-15 02:23:37:INFO:Epoch [76/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:37:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:23:40:INFO:Epoch77 finishs.
+2025-12-15 02:23:40:INFO:Epoch [77/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:43:INFO:Epoch78 finishs.
+2025-12-15 02:23:43:INFO:Epoch [78/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:43:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:23:46:INFO:Epoch79 finishs.
+2025-12-15 02:23:46:INFO:Epoch [79/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:23:46:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:23:48:INFO:Epoch80 finishs.
+2025-12-15 02:23:48:INFO:Epoch [80/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:23:48:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:23:51:INFO:Epoch81 finishs.
+2025-12-15 02:23:51:INFO:Epoch [81/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:23:51:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:23:54:INFO:Epoch82 finishs.
+2025-12-15 02:23:54:INFO:Epoch [82/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:23:54:INFO:No improvement, patience counter: 5/5
+2025-12-15 02:23:54:INFO:Early stopping at epoch 82
+2025-12-15 02:23:56:INFO:Connections per pixel is 216.66660555555555 pixels, NCF=0.3750000661057809
+2025-12-15 02:23:56:INFO:Optical model build successfully
+2025-12-15 02:23:56:INFO:Start training with param={'number': 10, 'px': 1.2e-05, 'N_mod': 130, 'd': 0.0586466}
+2025-12-15 02:24:20:INFO:Epoch1 finishs.
+2025-12-15 02:24:20:INFO:Epoch [1/100], Mean train loss [1.0011],Mean valid loss [0.9893]
+2025-12-15 02:24:23:INFO:Epoch2 finishs.
+2025-12-15 02:24:23:INFO:Epoch [2/100], Mean train loss [0.9558],Mean valid loss [0.9016]
+2025-12-15 02:24:25:INFO:Epoch3 finishs.
+2025-12-15 02:24:25:INFO:Epoch [3/100], Mean train loss [0.8125],Mean valid loss [0.7008]
+2025-12-15 02:24:27:INFO:Epoch4 finishs.
+2025-12-15 02:24:27:INFO:Epoch [4/100], Mean train loss [0.5811],Mean valid loss [0.4559]
+2025-12-15 02:24:29:INFO:Epoch5 finishs.
+2025-12-15 02:24:29:INFO:Epoch [5/100], Mean train loss [0.3523],Mean valid loss [0.2536]
+2025-12-15 02:24:31:INFO:Epoch6 finishs.
+2025-12-15 02:24:31:INFO:Epoch [6/100], Mean train loss [0.1851],Mean valid loss [0.1258]
+2025-12-15 02:24:34:INFO:Epoch7 finishs.
+2025-12-15 02:24:34:INFO:Epoch [7/100], Mean train loss [0.0910],Mean valid loss [0.0627]
+2025-12-15 02:24:36:INFO:Epoch8 finishs.
+2025-12-15 02:24:36:INFO:Epoch [8/100], Mean train loss [0.0475],Mean valid loss [0.0354]
+2025-12-15 02:24:38:INFO:Epoch9 finishs.
+2025-12-15 02:24:38:INFO:Epoch [9/100], Mean train loss [0.0290],Mean valid loss [0.0239]
+2025-12-15 02:24:40:INFO:Epoch10 finishs.
+2025-12-15 02:24:40:INFO:Epoch [10/100], Mean train loss [0.0210],Mean valid loss [0.0186]
+2025-12-15 02:24:43:INFO:Epoch11 finishs.
+2025-12-15 02:24:43:INFO:Epoch [11/100], Mean train loss [0.0169],Mean valid loss [0.0154]
+2025-12-15 02:24:45:INFO:Epoch12 finishs.
+2025-12-15 02:24:45:INFO:Epoch [12/100], Mean train loss [0.0143],Mean valid loss [0.0133]
+2025-12-15 02:24:47:INFO:Epoch13 finishs.
+2025-12-15 02:24:47:INFO:Epoch [13/100], Mean train loss [0.0125],Mean valid loss [0.0117]
+2025-12-15 02:24:49:INFO:Epoch14 finishs.
+2025-12-15 02:24:49:INFO:Epoch [14/100], Mean train loss [0.0110],Mean valid loss [0.0104]
+2025-12-15 02:24:51:INFO:Epoch15 finishs.
+2025-12-15 02:24:51:INFO:Epoch [15/100], Mean train loss [0.0098],Mean valid loss [0.0093]
+2025-12-15 02:24:54:INFO:Epoch16 finishs.
+2025-12-15 02:24:54:INFO:Epoch [16/100], Mean train loss [0.0089],Mean valid loss [0.0084]
+2025-12-15 02:24:56:INFO:Epoch17 finishs.
+2025-12-15 02:24:56:INFO:Epoch [17/100], Mean train loss [0.0080],Mean valid loss [0.0076]
+2025-12-15 02:24:58:INFO:Epoch18 finishs.
+2025-12-15 02:24:58:INFO:Epoch [18/100], Mean train loss [0.0073],Mean valid loss [0.0069]
+2025-12-15 02:25:00:INFO:Epoch19 finishs.
+2025-12-15 02:25:00:INFO:Epoch [19/100], Mean train loss [0.0066],Mean valid loss [0.0063]
+2025-12-15 02:25:03:INFO:Epoch20 finishs.
+2025-12-15 02:25:03:INFO:Epoch [20/100], Mean train loss [0.0060],Mean valid loss [0.0057]
+2025-12-15 02:25:05:INFO:Epoch21 finishs.
+2025-12-15 02:25:05:INFO:Epoch [21/100], Mean train loss [0.0055],Mean valid loss [0.0052]
+2025-12-15 02:25:07:INFO:Epoch22 finishs.
+2025-12-15 02:25:07:INFO:Epoch [22/100], Mean train loss [0.0050],Mean valid loss [0.0047]
+2025-12-15 02:25:09:INFO:Epoch23 finishs.
+2025-12-15 02:25:09:INFO:Epoch [23/100], Mean train loss [0.0045],Mean valid loss [0.0043]
+2025-12-15 02:25:11:INFO:Epoch24 finishs.
+2025-12-15 02:25:11:INFO:Epoch [24/100], Mean train loss [0.0041],Mean valid loss [0.0039]
+2025-12-15 02:25:14:INFO:Epoch25 finishs.
+2025-12-15 02:25:14:INFO:Epoch [25/100], Mean train loss [0.0037],Mean valid loss [0.0035]
+2025-12-15 02:25:16:INFO:Epoch26 finishs.
+2025-12-15 02:25:16:INFO:Epoch [26/100], Mean train loss [0.0033],Mean valid loss [0.0032]
+2025-12-15 02:25:18:INFO:Epoch27 finishs.
+2025-12-15 02:25:18:INFO:Epoch [27/100], Mean train loss [0.0030],Mean valid loss [0.0029]
+2025-12-15 02:25:20:INFO:Epoch28 finishs.
+2025-12-15 02:25:20:INFO:Epoch [28/100], Mean train loss [0.0028],Mean valid loss [0.0026]
+2025-12-15 02:25:22:INFO:Epoch29 finishs.
+2025-12-15 02:25:22:INFO:Epoch [29/100], Mean train loss [0.0025],Mean valid loss [0.0024]
+2025-12-15 02:25:25:INFO:Epoch30 finishs.
+2025-12-15 02:25:25:INFO:Epoch [30/100], Mean train loss [0.0024],Mean valid loss [0.0022]
+2025-12-15 02:25:27:INFO:Epoch31 finishs.
+2025-12-15 02:25:27:INFO:Epoch [31/100], Mean train loss [0.0022],Mean valid loss [0.0021]
+2025-12-15 02:25:29:INFO:Epoch32 finishs.
+2025-12-15 02:25:29:INFO:Epoch [32/100], Mean train loss [0.0020],Mean valid loss [0.0020]
+2025-12-15 02:25:31:INFO:Epoch33 finishs.
+2025-12-15 02:25:31:INFO:Epoch [33/100], Mean train loss [0.0019],Mean valid loss [0.0018]
+2025-12-15 02:25:34:INFO:Epoch34 finishs.
+2025-12-15 02:25:34:INFO:Epoch [34/100], Mean train loss [0.0018],Mean valid loss [0.0017]
+2025-12-15 02:25:36:INFO:Epoch35 finishs.
+2025-12-15 02:25:36:INFO:Epoch [35/100], Mean train loss [0.0017],Mean valid loss [0.0017]
+2025-12-15 02:25:38:INFO:Epoch36 finishs.
+2025-12-15 02:25:38:INFO:Epoch [36/100], Mean train loss [0.0016],Mean valid loss [0.0016]
+2025-12-15 02:25:40:INFO:Epoch37 finishs.
+2025-12-15 02:25:40:INFO:Epoch [37/100], Mean train loss [0.0016],Mean valid loss [0.0015]
+2025-12-15 02:25:42:INFO:Epoch38 finishs.
+2025-12-15 02:25:42:INFO:Epoch [38/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 02:25:45:INFO:Epoch39 finishs.
+2025-12-15 02:25:45:INFO:Epoch [39/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 02:25:47:INFO:Epoch40 finishs.
+2025-12-15 02:25:47:INFO:Epoch [40/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:25:49:INFO:Epoch41 finishs.
+2025-12-15 02:25:49:INFO:Epoch [41/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 02:25:51:INFO:Epoch42 finishs.
+2025-12-15 02:25:51:INFO:Epoch [42/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:25:54:INFO:Epoch43 finishs.
+2025-12-15 02:25:54:INFO:Epoch [43/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:25:56:INFO:Epoch44 finishs.
+2025-12-15 02:25:56:INFO:Epoch [44/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:25:58:INFO:Epoch45 finishs.
+2025-12-15 02:25:58:INFO:Epoch [45/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:25:58:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:26:00:INFO:Epoch46 finishs.
+2025-12-15 02:26:00:INFO:Epoch [46/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:26:02:INFO:Epoch47 finishs.
+2025-12-15 02:26:02:INFO:Epoch [47/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:26:05:INFO:Epoch48 finishs.
+2025-12-15 02:26:05:INFO:Epoch [48/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:26:05:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:26:07:INFO:Epoch49 finishs.
+2025-12-15 02:26:07:INFO:Epoch [49/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:26:09:INFO:Epoch50 finishs.
+2025-12-15 02:26:09:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:26:09:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:26:11:INFO:Epoch51 finishs.
+2025-12-15 02:26:11:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:26:14:INFO:Epoch52 finishs.
+2025-12-15 02:26:14:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:26:14:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:26:16:INFO:Epoch53 finishs.
+2025-12-15 02:26:16:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:26:18:INFO:Epoch54 finishs.
+2025-12-15 02:26:18:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:26:18:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:26:20:INFO:Epoch55 finishs.
+2025-12-15 02:26:20:INFO:Epoch [55/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:26:22:INFO:Epoch56 finishs.
+2025-12-15 02:26:22:INFO:Epoch [56/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:26:22:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:26:25:INFO:Epoch57 finishs.
+2025-12-15 02:26:25:INFO:Epoch [57/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:26:25:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:26:27:INFO:Epoch58 finishs.
+2025-12-15 02:26:27:INFO:Epoch [58/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:26:29:INFO:Epoch59 finishs.
+2025-12-15 02:26:29:INFO:Epoch [59/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:26:29:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:26:31:INFO:Epoch60 finishs.
+2025-12-15 02:26:31:INFO:Epoch [60/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:26:31:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:26:34:INFO:Epoch61 finishs.
+2025-12-15 02:26:34:INFO:Epoch [61/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:26:34:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:26:36:INFO:Epoch62 finishs.
+2025-12-15 02:26:36:INFO:Epoch [62/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:26:38:INFO:Epoch63 finishs.
+2025-12-15 02:26:38:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:26:38:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:26:40:INFO:Epoch64 finishs.
+2025-12-15 02:26:40:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:26:40:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:26:42:INFO:Epoch65 finishs.
+2025-12-15 02:26:42:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:26:45:INFO:Epoch66 finishs.
+2025-12-15 02:26:45:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:26:45:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:26:47:INFO:Epoch67 finishs.
+2025-12-15 02:26:47:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:26:47:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:26:49:INFO:Epoch68 finishs.
+2025-12-15 02:26:49:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:26:49:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:26:51:INFO:Epoch69 finishs.
+2025-12-15 02:26:51:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:26:53:INFO:Epoch70 finishs.
+2025-12-15 02:26:53:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:26:53:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:26:56:INFO:Epoch71 finishs.
+2025-12-15 02:26:56:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:26:56:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:26:58:INFO:Epoch72 finishs.
+2025-12-15 02:26:58:INFO:Epoch [72/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:26:58:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:27:00:INFO:Epoch73 finishs.
+2025-12-15 02:27:00:INFO:Epoch [73/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:27:00:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:27:02:INFO:Epoch74 finishs.
+2025-12-15 02:27:02:INFO:Epoch [74/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:27:05:INFO:Epoch75 finishs.
+2025-12-15 02:27:05:INFO:Epoch [75/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:27:05:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:27:07:INFO:Epoch76 finishs.
+2025-12-15 02:27:07:INFO:Epoch [76/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:07:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:27:09:INFO:Epoch77 finishs.
+2025-12-15 02:27:09:INFO:Epoch [77/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:09:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:27:11:INFO:Epoch78 finishs.
+2025-12-15 02:27:11:INFO:Epoch [78/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:11:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:27:13:INFO:Epoch79 finishs.
+2025-12-15 02:27:13:INFO:Epoch [79/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:16:INFO:Epoch80 finishs.
+2025-12-15 02:27:16:INFO:Epoch [80/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:16:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:27:18:INFO:Epoch81 finishs.
+2025-12-15 02:27:18:INFO:Epoch [81/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:18:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:27:20:INFO:Epoch82 finishs.
+2025-12-15 02:27:20:INFO:Epoch [82/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:20:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:27:22:INFO:Epoch83 finishs.
+2025-12-15 02:27:22:INFO:Epoch [83/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:22:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:27:24:INFO:Epoch84 finishs.
+2025-12-15 02:27:24:INFO:Epoch [84/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:27:INFO:Epoch85 finishs.
+2025-12-15 02:27:27:INFO:Epoch [85/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:27:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:27:29:INFO:Epoch86 finishs.
+2025-12-15 02:27:29:INFO:Epoch [86/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:29:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:27:31:INFO:Epoch87 finishs.
+2025-12-15 02:27:31:INFO:Epoch [87/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:31:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:27:33:INFO:Epoch88 finishs.
+2025-12-15 02:27:33:INFO:Epoch [88/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:33:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:27:36:INFO:Epoch89 finishs.
+2025-12-15 02:27:36:INFO:Epoch [89/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:27:36:INFO:No improvement, patience counter: 5/5
+2025-12-15 02:27:36:INFO:Early stopping at epoch 89
+2025-12-15 02:27:37:INFO:Connections per pixel is 216.66660555555555 pixels, NCF=0.3750000661057809
+2025-12-15 02:27:37:INFO:Optical model build successfully
+2025-12-15 02:27:37:INFO:Start training with param={'number': 11, 'px': 1.2e-05, 'N_mod': 130, 'd': 0.0586466}
+2025-12-15 02:28:02:INFO:Epoch1 finishs.
+2025-12-15 02:28:02:INFO:Epoch [1/100], Mean train loss [1.0020],Mean valid loss [0.9913]
+2025-12-15 02:28:04:INFO:Epoch2 finishs.
+2025-12-15 02:28:04:INFO:Epoch [2/100], Mean train loss [0.9591],Mean valid loss [0.9054]
+2025-12-15 02:28:06:INFO:Epoch3 finishs.
+2025-12-15 02:28:06:INFO:Epoch [3/100], Mean train loss [0.8122],Mean valid loss [0.6938]
+2025-12-15 02:28:08:INFO:Epoch4 finishs.
+2025-12-15 02:28:08:INFO:Epoch [4/100], Mean train loss [0.5689],Mean valid loss [0.4408]
+2025-12-15 02:28:11:INFO:Epoch5 finishs.
+2025-12-15 02:28:11:INFO:Epoch [5/100], Mean train loss [0.3393],Mean valid loss [0.2437]
+2025-12-15 02:28:13:INFO:Epoch6 finishs.
+2025-12-15 02:28:13:INFO:Epoch [6/100], Mean train loss [0.1787],Mean valid loss [0.1234]
+2025-12-15 02:28:15:INFO:Epoch7 finishs.
+2025-12-15 02:28:15:INFO:Epoch [7/100], Mean train loss [0.0912],Mean valid loss [0.0649]
+2025-12-15 02:28:17:INFO:Epoch8 finishs.
+2025-12-15 02:28:17:INFO:Epoch [8/100], Mean train loss [0.0505],Mean valid loss [0.0390]
+2025-12-15 02:28:20:INFO:Epoch9 finishs.
+2025-12-15 02:28:20:INFO:Epoch [9/100], Mean train loss [0.0329],Mean valid loss [0.0280]
+2025-12-15 02:28:22:INFO:Epoch10 finishs.
+2025-12-15 02:28:22:INFO:Epoch [10/100], Mean train loss [0.0254],Mean valid loss [0.0232]
+2025-12-15 02:28:24:INFO:Epoch11 finishs.
+2025-12-15 02:28:24:INFO:Epoch [11/100], Mean train loss [0.0218],Mean valid loss [0.0205]
+2025-12-15 02:28:26:INFO:Epoch12 finishs.
+2025-12-15 02:28:26:INFO:Epoch [12/100], Mean train loss [0.0195],Mean valid loss [0.0184]
+2025-12-15 02:28:28:INFO:Epoch13 finishs.
+2025-12-15 02:28:28:INFO:Epoch [13/100], Mean train loss [0.0176],Mean valid loss [0.0166]
+2025-12-15 02:28:31:INFO:Epoch14 finishs.
+2025-12-15 02:28:31:INFO:Epoch [14/100], Mean train loss [0.0157],Mean valid loss [0.0147]
+2025-12-15 02:28:33:INFO:Epoch15 finishs.
+2025-12-15 02:28:33:INFO:Epoch [15/100], Mean train loss [0.0139],Mean valid loss [0.0129]
+2025-12-15 02:28:35:INFO:Epoch16 finishs.
+2025-12-15 02:28:35:INFO:Epoch [16/100], Mean train loss [0.0121],Mean valid loss [0.0112]
+2025-12-15 02:28:37:INFO:Epoch17 finishs.
+2025-12-15 02:28:37:INFO:Epoch [17/100], Mean train loss [0.0106],Mean valid loss [0.0098]
+2025-12-15 02:28:39:INFO:Epoch18 finishs.
+2025-12-15 02:28:39:INFO:Epoch [18/100], Mean train loss [0.0092],Mean valid loss [0.0086]
+2025-12-15 02:28:42:INFO:Epoch19 finishs.
+2025-12-15 02:28:42:INFO:Epoch [19/100], Mean train loss [0.0081],Mean valid loss [0.0076]
+2025-12-15 02:28:44:INFO:Epoch20 finishs.
+2025-12-15 02:28:44:INFO:Epoch [20/100], Mean train loss [0.0072],Mean valid loss [0.0067]
+2025-12-15 02:28:46:INFO:Epoch21 finishs.
+2025-12-15 02:28:46:INFO:Epoch [21/100], Mean train loss [0.0064],Mean valid loss [0.0060]
+2025-12-15 02:28:48:INFO:Epoch22 finishs.
+2025-12-15 02:28:48:INFO:Epoch [22/100], Mean train loss [0.0057],Mean valid loss [0.0053]
+2025-12-15 02:28:51:INFO:Epoch23 finishs.
+2025-12-15 02:28:51:INFO:Epoch [23/100], Mean train loss [0.0050],Mean valid loss [0.0046]
+2025-12-15 02:28:53:INFO:Epoch24 finishs.
+2025-12-15 02:28:53:INFO:Epoch [24/100], Mean train loss [0.0044],Mean valid loss [0.0040]
+2025-12-15 02:28:55:INFO:Epoch25 finishs.
+2025-12-15 02:28:55:INFO:Epoch [25/100], Mean train loss [0.0038],Mean valid loss [0.0035]
+2025-12-15 02:28:57:INFO:Epoch26 finishs.
+2025-12-15 02:28:57:INFO:Epoch [26/100], Mean train loss [0.0032],Mean valid loss [0.0030]
+2025-12-15 02:28:59:INFO:Epoch27 finishs.
+2025-12-15 02:28:59:INFO:Epoch [27/100], Mean train loss [0.0028],Mean valid loss [0.0026]
+2025-12-15 02:29:02:INFO:Epoch28 finishs.
+2025-12-15 02:29:02:INFO:Epoch [28/100], Mean train loss [0.0024],Mean valid loss [0.0022]
+2025-12-15 02:29:04:INFO:Epoch29 finishs.
+2025-12-15 02:29:04:INFO:Epoch [29/100], Mean train loss [0.0021],Mean valid loss [0.0020]
+2025-12-15 02:29:06:INFO:Epoch30 finishs.
+2025-12-15 02:29:06:INFO:Epoch [30/100], Mean train loss [0.0019],Mean valid loss [0.0018]
+2025-12-15 02:29:08:INFO:Epoch31 finishs.
+2025-12-15 02:29:08:INFO:Epoch [31/100], Mean train loss [0.0017],Mean valid loss [0.0016]
+2025-12-15 02:29:11:INFO:Epoch32 finishs.
+2025-12-15 02:29:11:INFO:Epoch [32/100], Mean train loss [0.0016],Mean valid loss [0.0015]
+2025-12-15 02:29:13:INFO:Epoch33 finishs.
+2025-12-15 02:29:13:INFO:Epoch [33/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 02:29:15:INFO:Epoch34 finishs.
+2025-12-15 02:29:15:INFO:Epoch [34/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:29:17:INFO:Epoch35 finishs.
+2025-12-15 02:29:17:INFO:Epoch [35/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:29:19:INFO:Epoch36 finishs.
+2025-12-15 02:29:19:INFO:Epoch [36/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 02:29:22:INFO:Epoch37 finishs.
+2025-12-15 02:29:22:INFO:Epoch [37/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:29:24:INFO:Epoch38 finishs.
+2025-12-15 02:29:24:INFO:Epoch [38/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:29:26:INFO:Epoch39 finishs.
+2025-12-15 02:29:26:INFO:Epoch [39/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:29:26:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:29:28:INFO:Epoch40 finishs.
+2025-12-15 02:29:28:INFO:Epoch [40/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:29:31:INFO:Epoch41 finishs.
+2025-12-15 02:29:31:INFO:Epoch [41/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:29:31:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:29:33:INFO:Epoch42 finishs.
+2025-12-15 02:29:33:INFO:Epoch [42/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:29:35:INFO:Epoch43 finishs.
+2025-12-15 02:29:35:INFO:Epoch [43/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:29:35:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:29:37:INFO:Epoch44 finishs.
+2025-12-15 02:29:37:INFO:Epoch [44/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:29:39:INFO:Epoch45 finishs.
+2025-12-15 02:29:39:INFO:Epoch [45/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:29:39:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:29:42:INFO:Epoch46 finishs.
+2025-12-15 02:29:42:INFO:Epoch [46/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:29:44:INFO:Epoch47 finishs.
+2025-12-15 02:29:44:INFO:Epoch [47/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:29:44:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:29:46:INFO:Epoch48 finishs.
+2025-12-15 02:29:46:INFO:Epoch [48/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:29:48:INFO:Epoch49 finishs.
+2025-12-15 02:29:48:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:29:48:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:29:50:INFO:Epoch50 finishs.
+2025-12-15 02:29:50:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:29:53:INFO:Epoch51 finishs.
+2025-12-15 02:29:53:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:29:53:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:29:55:INFO:Epoch52 finishs.
+2025-12-15 02:29:55:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:29:55:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:29:57:INFO:Epoch53 finishs.
+2025-12-15 02:29:57:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:29:57:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:29:59:INFO:Epoch54 finishs.
+2025-12-15 02:29:59:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:30:02:INFO:Epoch55 finishs.
+2025-12-15 02:30:02:INFO:Epoch [55/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:30:02:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:30:04:INFO:Epoch56 finishs.
+2025-12-15 02:30:04:INFO:Epoch [56/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:30:04:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:30:06:INFO:Epoch57 finishs.
+2025-12-15 02:30:06:INFO:Epoch [57/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:08:INFO:Epoch58 finishs.
+2025-12-15 02:30:08:INFO:Epoch [58/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:08:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:30:10:INFO:Epoch59 finishs.
+2025-12-15 02:30:10:INFO:Epoch [59/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:10:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:30:13:INFO:Epoch60 finishs.
+2025-12-15 02:30:13:INFO:Epoch [60/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:13:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:30:15:INFO:Epoch61 finishs.
+2025-12-15 02:30:15:INFO:Epoch [61/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:17:INFO:Epoch62 finishs.
+2025-12-15 02:30:17:INFO:Epoch [62/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:17:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:30:19:INFO:Epoch63 finishs.
+2025-12-15 02:30:19:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:19:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:30:22:INFO:Epoch64 finishs.
+2025-12-15 02:30:22:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:24:INFO:Epoch65 finishs.
+2025-12-15 02:30:24:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:24:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:30:26:INFO:Epoch66 finishs.
+2025-12-15 02:30:26:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:26:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:30:28:INFO:Epoch67 finishs.
+2025-12-15 02:30:28:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:28:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:30:30:INFO:Epoch68 finishs.
+2025-12-15 02:30:30:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:30:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:30:33:INFO:Epoch69 finishs.
+2025-12-15 02:30:33:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:35:INFO:Epoch70 finishs.
+2025-12-15 02:30:35:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:35:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:30:37:INFO:Epoch71 finishs.
+2025-12-15 02:30:37:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:30:37:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:30:39:INFO:Epoch72 finishs.
+2025-12-15 02:30:39:INFO:Epoch [72/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:30:39:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:30:41:INFO:Epoch73 finishs.
+2025-12-15 02:30:41:INFO:Epoch [73/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:30:41:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:30:44:INFO:Epoch74 finishs.
+2025-12-15 02:30:44:INFO:Epoch [74/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:30:46:INFO:Epoch75 finishs.
+2025-12-15 02:30:46:INFO:Epoch [75/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:30:46:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:30:48:INFO:Epoch76 finishs.
+2025-12-15 02:30:48:INFO:Epoch [76/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:30:48:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:30:50:INFO:Epoch77 finishs.
+2025-12-15 02:30:50:INFO:Epoch [77/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:30:50:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:30:53:INFO:Epoch78 finishs.
+2025-12-15 02:30:53:INFO:Epoch [78/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:30:53:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:30:55:INFO:Epoch79 finishs.
+2025-12-15 02:30:55:INFO:Epoch [79/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:30:55:INFO:No improvement, patience counter: 5/5
+2025-12-15 02:30:55:INFO:Early stopping at epoch 79
+2025-12-15 02:30:56:INFO:Connections per pixel is 216.66660555555555 pixels, NCF=0.3750000661057809
+2025-12-15 02:30:56:INFO:Optical model build successfully
+2025-12-15 02:30:56:INFO:Start training with param={'number': 12, 'px': 1.2e-05, 'N_mod': 130, 'd': 0.0586466}
+2025-12-15 02:31:21:INFO:Epoch1 finishs.
+2025-12-15 02:31:21:INFO:Epoch [1/100], Mean train loss [1.0017],Mean valid loss [0.9904]
+2025-12-15 02:31:23:INFO:Epoch2 finishs.
+2025-12-15 02:31:23:INFO:Epoch [2/100], Mean train loss [0.9573],Mean valid loss [0.9030]
+2025-12-15 02:31:25:INFO:Epoch3 finishs.
+2025-12-15 02:31:25:INFO:Epoch [3/100], Mean train loss [0.8115],Mean valid loss [0.6964]
+2025-12-15 02:31:27:INFO:Epoch4 finishs.
+2025-12-15 02:31:27:INFO:Epoch [4/100], Mean train loss [0.5729],Mean valid loss [0.4452]
+2025-12-15 02:31:30:INFO:Epoch5 finishs.
+2025-12-15 02:31:30:INFO:Epoch [5/100], Mean train loss [0.3464],Mean valid loss [0.2566]
+2025-12-15 02:31:32:INFO:Epoch6 finishs.
+2025-12-15 02:31:32:INFO:Epoch [6/100], Mean train loss [0.1977],Mean valid loss [0.1466]
+2025-12-15 02:31:34:INFO:Epoch7 finishs.
+2025-12-15 02:31:34:INFO:Epoch [7/100], Mean train loss [0.1146],Mean valid loss [0.0872]
+2025-12-15 02:31:36:INFO:Epoch8 finishs.
+2025-12-15 02:31:36:INFO:Epoch [8/100], Mean train loss [0.0694],Mean valid loss [0.0536]
+2025-12-15 02:31:39:INFO:Epoch9 finishs.
+2025-12-15 02:31:39:INFO:Epoch [9/100], Mean train loss [0.0433],Mean valid loss [0.0343]
+2025-12-15 02:31:41:INFO:Epoch10 finishs.
+2025-12-15 02:31:41:INFO:Epoch [10/100], Mean train loss [0.0288],Mean valid loss [0.0241]
+2025-12-15 02:31:43:INFO:Epoch11 finishs.
+2025-12-15 02:31:43:INFO:Epoch [11/100], Mean train loss [0.0211],Mean valid loss [0.0185]
+2025-12-15 02:31:45:INFO:Epoch12 finishs.
+2025-12-15 02:31:45:INFO:Epoch [12/100], Mean train loss [0.0165],Mean valid loss [0.0147]
+2025-12-15 02:31:47:INFO:Epoch13 finishs.
+2025-12-15 02:31:47:INFO:Epoch [13/100], Mean train loss [0.0131],Mean valid loss [0.0116]
+2025-12-15 02:31:50:INFO:Epoch14 finishs.
+2025-12-15 02:31:50:INFO:Epoch [14/100], Mean train loss [0.0102],Mean valid loss [0.0089]
+2025-12-15 02:31:52:INFO:Epoch15 finishs.
+2025-12-15 02:31:52:INFO:Epoch [15/100], Mean train loss [0.0079],Mean valid loss [0.0068]
+2025-12-15 02:31:54:INFO:Epoch16 finishs.
+2025-12-15 02:31:54:INFO:Epoch [16/100], Mean train loss [0.0061],Mean valid loss [0.0053]
+2025-12-15 02:31:56:INFO:Epoch17 finishs.
+2025-12-15 02:31:56:INFO:Epoch [17/100], Mean train loss [0.0048],Mean valid loss [0.0043]
+2025-12-15 02:31:59:INFO:Epoch18 finishs.
+2025-12-15 02:31:59:INFO:Epoch [18/100], Mean train loss [0.0039],Mean valid loss [0.0035]
+2025-12-15 02:32:01:INFO:Epoch19 finishs.
+2025-12-15 02:32:01:INFO:Epoch [19/100], Mean train loss [0.0033],Mean valid loss [0.0030]
+2025-12-15 02:32:03:INFO:Epoch20 finishs.
+2025-12-15 02:32:03:INFO:Epoch [20/100], Mean train loss [0.0028],Mean valid loss [0.0026]
+2025-12-15 02:32:05:INFO:Epoch21 finishs.
+2025-12-15 02:32:05:INFO:Epoch [21/100], Mean train loss [0.0025],Mean valid loss [0.0023]
+2025-12-15 02:32:07:INFO:Epoch22 finishs.
+2025-12-15 02:32:07:INFO:Epoch [22/100], Mean train loss [0.0022],Mean valid loss [0.0021]
+2025-12-15 02:32:10:INFO:Epoch23 finishs.
+2025-12-15 02:32:10:INFO:Epoch [23/100], Mean train loss [0.0020],Mean valid loss [0.0019]
+2025-12-15 02:32:12:INFO:Epoch24 finishs.
+2025-12-15 02:32:12:INFO:Epoch [24/100], Mean train loss [0.0018],Mean valid loss [0.0018]
+2025-12-15 02:32:14:INFO:Epoch25 finishs.
+2025-12-15 02:32:14:INFO:Epoch [25/100], Mean train loss [0.0017],Mean valid loss [0.0016]
+2025-12-15 02:32:16:INFO:Epoch26 finishs.
+2025-12-15 02:32:16:INFO:Epoch [26/100], Mean train loss [0.0016],Mean valid loss [0.0016]
+2025-12-15 02:32:19:INFO:Epoch27 finishs.
+2025-12-15 02:32:19:INFO:Epoch [27/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 02:32:21:INFO:Epoch28 finishs.
+2025-12-15 02:32:21:INFO:Epoch [28/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 02:32:23:INFO:Epoch29 finishs.
+2025-12-15 02:32:23:INFO:Epoch [29/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:32:25:INFO:Epoch30 finishs.
+2025-12-15 02:32:25:INFO:Epoch [30/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:32:27:INFO:Epoch31 finishs.
+2025-12-15 02:32:27:INFO:Epoch [31/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 02:32:30:INFO:Epoch32 finishs.
+2025-12-15 02:32:30:INFO:Epoch [32/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:32:32:INFO:Epoch33 finishs.
+2025-12-15 02:32:32:INFO:Epoch [33/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:32:34:INFO:Epoch34 finishs.
+2025-12-15 02:32:34:INFO:Epoch [34/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:32:36:INFO:Epoch35 finishs.
+2025-12-15 02:32:36:INFO:Epoch [35/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:32:36:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:32:38:INFO:Epoch36 finishs.
+2025-12-15 02:32:38:INFO:Epoch [36/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:32:41:INFO:Epoch37 finishs.
+2025-12-15 02:32:41:INFO:Epoch [37/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:32:41:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:32:43:INFO:Epoch38 finishs.
+2025-12-15 02:32:43:INFO:Epoch [38/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:32:45:INFO:Epoch39 finishs.
+2025-12-15 02:32:45:INFO:Epoch [39/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:32:45:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:32:47:INFO:Epoch40 finishs.
+2025-12-15 02:32:47:INFO:Epoch [40/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:32:50:INFO:Epoch41 finishs.
+2025-12-15 02:32:50:INFO:Epoch [41/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:32:50:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:32:52:INFO:Epoch42 finishs.
+2025-12-15 02:32:52:INFO:Epoch [42/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:32:54:INFO:Epoch43 finishs.
+2025-12-15 02:32:54:INFO:Epoch [43/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:32:54:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:32:56:INFO:Epoch44 finishs.
+2025-12-15 02:32:56:INFO:Epoch [44/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:32:56:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:32:58:INFO:Epoch45 finishs.
+2025-12-15 02:32:58:INFO:Epoch [45/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:33:01:INFO:Epoch46 finishs.
+2025-12-15 02:33:01:INFO:Epoch [46/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:33:01:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:33:03:INFO:Epoch47 finishs.
+2025-12-15 02:33:03:INFO:Epoch [47/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:33:03:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:33:05:INFO:Epoch48 finishs.
+2025-12-15 02:33:05:INFO:Epoch [48/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:33:07:INFO:Epoch49 finishs.
+2025-12-15 02:33:07:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:33:07:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:33:10:INFO:Epoch50 finishs.
+2025-12-15 02:33:10:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:33:10:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:33:12:INFO:Epoch51 finishs.
+2025-12-15 02:33:12:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:33:14:INFO:Epoch52 finishs.
+2025-12-15 02:33:14:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:33:14:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:33:16:INFO:Epoch53 finishs.
+2025-12-15 02:33:16:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:33:16:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:33:18:INFO:Epoch54 finishs.
+2025-12-15 02:33:18:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:33:18:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:33:21:INFO:Epoch55 finishs.
+2025-12-15 02:33:21:INFO:Epoch [55/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:23:INFO:Epoch56 finishs.
+2025-12-15 02:33:23:INFO:Epoch [56/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:23:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:33:25:INFO:Epoch57 finishs.
+2025-12-15 02:33:25:INFO:Epoch [57/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:25:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:33:27:INFO:Epoch58 finishs.
+2025-12-15 02:33:27:INFO:Epoch [58/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:27:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:33:30:INFO:Epoch59 finishs.
+2025-12-15 02:33:30:INFO:Epoch [59/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:32:INFO:Epoch60 finishs.
+2025-12-15 02:33:32:INFO:Epoch [60/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:32:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:33:34:INFO:Epoch61 finishs.
+2025-12-15 02:33:34:INFO:Epoch [61/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:34:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:33:36:INFO:Epoch62 finishs.
+2025-12-15 02:33:36:INFO:Epoch [62/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:36:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:33:38:INFO:Epoch63 finishs.
+2025-12-15 02:33:38:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:38:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:33:41:INFO:Epoch64 finishs.
+2025-12-15 02:33:41:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:43:INFO:Epoch65 finishs.
+2025-12-15 02:33:43:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:43:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:33:45:INFO:Epoch66 finishs.
+2025-12-15 02:33:45:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:45:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:33:47:INFO:Epoch67 finishs.
+2025-12-15 02:33:47:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:47:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:33:49:INFO:Epoch68 finishs.
+2025-12-15 02:33:49:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:52:INFO:Epoch69 finishs.
+2025-12-15 02:33:52:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:52:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:33:54:INFO:Epoch70 finishs.
+2025-12-15 02:33:54:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:54:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:33:56:INFO:Epoch71 finishs.
+2025-12-15 02:33:56:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:33:56:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:33:58:INFO:Epoch72 finishs.
+2025-12-15 02:33:58:INFO:Epoch [72/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:34:01:INFO:Epoch73 finishs.
+2025-12-15 02:34:01:INFO:Epoch [73/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:34:01:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:34:03:INFO:Epoch74 finishs.
+2025-12-15 02:34:03:INFO:Epoch [74/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:34:03:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:34:05:INFO:Epoch75 finishs.
+2025-12-15 02:34:05:INFO:Epoch [75/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:34:05:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:34:07:INFO:Epoch76 finishs.
+2025-12-15 02:34:07:INFO:Epoch [76/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:34:07:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:34:09:INFO:Epoch77 finishs.
+2025-12-15 02:34:09:INFO:Epoch [77/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:34:09:INFO:No improvement, patience counter: 5/5
+2025-12-15 02:34:09:INFO:Early stopping at epoch 77
+2025-12-15 02:34:11:INFO:Connections per pixel is 199.99997142857146 pixels, NCF=0.3750000334821458
+2025-12-15 02:34:11:INFO:Optical model build successfully
+2025-12-15 02:34:11:INFO:Start training with param={'number': 13, 'px': 1.4e-05, 'N_mod': 120, 'd': 0.0736842}
+2025-12-15 02:34:36:INFO:Epoch1 finishs.
+2025-12-15 02:34:36:INFO:Epoch [1/100], Mean train loss [1.0014],Mean valid loss [0.9898]
+2025-12-15 02:34:38:INFO:Epoch2 finishs.
+2025-12-15 02:34:38:INFO:Epoch [2/100], Mean train loss [0.9565],Mean valid loss [0.9022]
+2025-12-15 02:34:41:INFO:Epoch3 finishs.
+2025-12-15 02:34:41:INFO:Epoch [3/100], Mean train loss [0.8103],Mean valid loss [0.6940]
+2025-12-15 02:34:43:INFO:Epoch4 finishs.
+2025-12-15 02:34:43:INFO:Epoch [4/100], Mean train loss [0.5711],Mean valid loss [0.4460]
+2025-12-15 02:34:46:INFO:Epoch5 finishs.
+2025-12-15 02:34:46:INFO:Epoch [5/100], Mean train loss [0.3502],Mean valid loss [0.2607]
+2025-12-15 02:34:48:INFO:Epoch6 finishs.
+2025-12-15 02:34:48:INFO:Epoch [6/100], Mean train loss [0.1986],Mean valid loss [0.1446]
+2025-12-15 02:34:50:INFO:Epoch7 finishs.
+2025-12-15 02:34:50:INFO:Epoch [7/100], Mean train loss [0.1115],Mean valid loss [0.0825]
+2025-12-15 02:34:53:INFO:Epoch8 finishs.
+2025-12-15 02:34:53:INFO:Epoch [8/100], Mean train loss [0.0646],Mean valid loss [0.0499]
+2025-12-15 02:34:55:INFO:Epoch9 finishs.
+2025-12-15 02:34:55:INFO:Epoch [9/100], Mean train loss [0.0417],Mean valid loss [0.0348]
+2025-12-15 02:34:58:INFO:Epoch10 finishs.
+2025-12-15 02:34:58:INFO:Epoch [10/100], Mean train loss [0.0303],Mean valid loss [0.0261]
+2025-12-15 02:35:00:INFO:Epoch11 finishs.
+2025-12-15 02:35:00:INFO:Epoch [11/100], Mean train loss [0.0230],Mean valid loss [0.0200]
+2025-12-15 02:35:02:INFO:Epoch12 finishs.
+2025-12-15 02:35:02:INFO:Epoch [12/100], Mean train loss [0.0176],Mean valid loss [0.0153]
+2025-12-15 02:35:05:INFO:Epoch13 finishs.
+2025-12-15 02:35:05:INFO:Epoch [13/100], Mean train loss [0.0135],Mean valid loss [0.0117]
+2025-12-15 02:35:07:INFO:Epoch14 finishs.
+2025-12-15 02:35:07:INFO:Epoch [14/100], Mean train loss [0.0102],Mean valid loss [0.0089]
+2025-12-15 02:35:10:INFO:Epoch15 finishs.
+2025-12-15 02:35:10:INFO:Epoch [15/100], Mean train loss [0.0078],Mean valid loss [0.0067]
+2025-12-15 02:35:12:INFO:Epoch16 finishs.
+2025-12-15 02:35:12:INFO:Epoch [16/100], Mean train loss [0.0059],Mean valid loss [0.0051]
+2025-12-15 02:35:14:INFO:Epoch17 finishs.
+2025-12-15 02:35:14:INFO:Epoch [17/100], Mean train loss [0.0046],Mean valid loss [0.0040]
+2025-12-15 02:35:17:INFO:Epoch18 finishs.
+2025-12-15 02:35:17:INFO:Epoch [18/100], Mean train loss [0.0036],Mean valid loss [0.0033]
+2025-12-15 02:35:19:INFO:Epoch19 finishs.
+2025-12-15 02:35:19:INFO:Epoch [19/100], Mean train loss [0.0030],Mean valid loss [0.0028]
+2025-12-15 02:35:22:INFO:Epoch20 finishs.
+2025-12-15 02:35:22:INFO:Epoch [20/100], Mean train loss [0.0026],Mean valid loss [0.0024]
+2025-12-15 02:35:24:INFO:Epoch21 finishs.
+2025-12-15 02:35:24:INFO:Epoch [21/100], Mean train loss [0.0023],Mean valid loss [0.0022]
+2025-12-15 02:35:26:INFO:Epoch22 finishs.
+2025-12-15 02:35:26:INFO:Epoch [22/100], Mean train loss [0.0021],Mean valid loss [0.0020]
+2025-12-15 02:35:29:INFO:Epoch23 finishs.
+2025-12-15 02:35:29:INFO:Epoch [23/100], Mean train loss [0.0020],Mean valid loss [0.0019]
+2025-12-15 02:35:31:INFO:Epoch24 finishs.
+2025-12-15 02:35:31:INFO:Epoch [24/100], Mean train loss [0.0018],Mean valid loss [0.0018]
+2025-12-15 02:35:34:INFO:Epoch25 finishs.
+2025-12-15 02:35:34:INFO:Epoch [25/100], Mean train loss [0.0018],Mean valid loss [0.0017]
+2025-12-15 02:35:36:INFO:Epoch26 finishs.
+2025-12-15 02:35:36:INFO:Epoch [26/100], Mean train loss [0.0017],Mean valid loss [0.0016]
+2025-12-15 02:35:39:INFO:Epoch27 finishs.
+2025-12-15 02:35:39:INFO:Epoch [27/100], Mean train loss [0.0016],Mean valid loss [0.0016]
+2025-12-15 02:35:41:INFO:Epoch28 finishs.
+2025-12-15 02:35:41:INFO:Epoch [28/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 02:35:43:INFO:Epoch29 finishs.
+2025-12-15 02:35:43:INFO:Epoch [29/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 02:35:46:INFO:Epoch30 finishs.
+2025-12-15 02:35:46:INFO:Epoch [30/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 02:35:48:INFO:Epoch31 finishs.
+2025-12-15 02:35:48:INFO:Epoch [31/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:35:51:INFO:Epoch32 finishs.
+2025-12-15 02:35:51:INFO:Epoch [32/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:35:53:INFO:Epoch33 finishs.
+2025-12-15 02:35:53:INFO:Epoch [33/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 02:35:55:INFO:Epoch34 finishs.
+2025-12-15 02:35:55:INFO:Epoch [34/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:35:58:INFO:Epoch35 finishs.
+2025-12-15 02:35:58:INFO:Epoch [35/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:36:00:INFO:Epoch36 finishs.
+2025-12-15 02:36:00:INFO:Epoch [36/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:36:00:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:36:03:INFO:Epoch37 finishs.
+2025-12-15 02:36:03:INFO:Epoch [37/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:36:05:INFO:Epoch38 finishs.
+2025-12-15 02:36:05:INFO:Epoch [38/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:36:08:INFO:Epoch39 finishs.
+2025-12-15 02:36:08:INFO:Epoch [39/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:36:08:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:36:10:INFO:Epoch40 finishs.
+2025-12-15 02:36:10:INFO:Epoch [40/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:36:12:INFO:Epoch41 finishs.
+2025-12-15 02:36:12:INFO:Epoch [41/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:36:12:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:36:15:INFO:Epoch42 finishs.
+2025-12-15 02:36:15:INFO:Epoch [42/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:36:17:INFO:Epoch43 finishs.
+2025-12-15 02:36:17:INFO:Epoch [43/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:36:17:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:36:20:INFO:Epoch44 finishs.
+2025-12-15 02:36:20:INFO:Epoch [44/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:36:20:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:36:22:INFO:Epoch45 finishs.
+2025-12-15 02:36:22:INFO:Epoch [45/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:36:24:INFO:Epoch46 finishs.
+2025-12-15 02:36:24:INFO:Epoch [46/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:36:24:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:36:27:INFO:Epoch47 finishs.
+2025-12-15 02:36:27:INFO:Epoch [47/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:36:29:INFO:Epoch48 finishs.
+2025-12-15 02:36:29:INFO:Epoch [48/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:36:29:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:36:32:INFO:Epoch49 finishs.
+2025-12-15 02:36:32:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:36:32:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:36:34:INFO:Epoch50 finishs.
+2025-12-15 02:36:34:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:36:36:INFO:Epoch51 finishs.
+2025-12-15 02:36:36:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:36:36:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:36:39:INFO:Epoch52 finishs.
+2025-12-15 02:36:39:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:36:39:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:36:41:INFO:Epoch53 finishs.
+2025-12-15 02:36:41:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:36:41:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:36:44:INFO:Epoch54 finishs.
+2025-12-15 02:36:44:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:36:46:INFO:Epoch55 finishs.
+2025-12-15 02:36:46:INFO:Epoch [55/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:36:46:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:36:49:INFO:Epoch56 finishs.
+2025-12-15 02:36:49:INFO:Epoch [56/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:36:49:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:36:51:INFO:Epoch57 finishs.
+2025-12-15 02:36:51:INFO:Epoch [57/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:36:51:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:36:53:INFO:Epoch58 finishs.
+2025-12-15 02:36:53:INFO:Epoch [58/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:36:56:INFO:Epoch59 finishs.
+2025-12-15 02:36:56:INFO:Epoch [59/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:36:56:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:36:58:INFO:Epoch60 finishs.
+2025-12-15 02:36:58:INFO:Epoch [60/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:36:58:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:37:01:INFO:Epoch61 finishs.
+2025-12-15 02:37:01:INFO:Epoch [61/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:01:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:37:03:INFO:Epoch62 finishs.
+2025-12-15 02:37:03:INFO:Epoch [62/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:05:INFO:Epoch63 finishs.
+2025-12-15 02:37:05:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:05:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:37:08:INFO:Epoch64 finishs.
+2025-12-15 02:37:08:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:08:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:37:10:INFO:Epoch65 finishs.
+2025-12-15 02:37:10:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:10:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:37:13:INFO:Epoch66 finishs.
+2025-12-15 02:37:13:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:15:INFO:Epoch67 finishs.
+2025-12-15 02:37:15:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:15:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:37:18:INFO:Epoch68 finishs.
+2025-12-15 02:37:18:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:18:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:37:20:INFO:Epoch69 finishs.
+2025-12-15 02:37:20:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:20:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:37:22:INFO:Epoch70 finishs.
+2025-12-15 02:37:22:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:22:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:37:25:INFO:Epoch71 finishs.
+2025-12-15 02:37:25:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:27:INFO:Epoch72 finishs.
+2025-12-15 02:37:27:INFO:Epoch [72/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:27:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:37:30:INFO:Epoch73 finishs.
+2025-12-15 02:37:30:INFO:Epoch [73/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:30:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:37:32:INFO:Epoch74 finishs.
+2025-12-15 02:37:32:INFO:Epoch [74/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:32:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:37:34:INFO:Epoch75 finishs.
+2025-12-15 02:37:34:INFO:Epoch [75/100], Mean train loss [0.0010],Mean valid loss [0.0009]
+2025-12-15 02:37:34:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:37:37:INFO:Epoch76 finishs.
+2025-12-15 02:37:37:INFO:Epoch [76/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:37:37:INFO:No improvement, patience counter: 5/5
+2025-12-15 02:37:37:INFO:Early stopping at epoch 76
+2025-12-15 02:37:39:INFO:Connections per pixel is 199.99997142857146 pixels, NCF=0.3750000334821458
+2025-12-15 02:37:39:INFO:Optical model build successfully
+2025-12-15 02:37:39:INFO:Start training with param={'number': 14, 'px': 1.4e-05, 'N_mod': 120, 'd': 0.0736842}
+2025-12-15 02:38:03:INFO:Epoch1 finishs.
+2025-12-15 02:38:03:INFO:Epoch [1/100], Mean train loss [1.0015],Mean valid loss [0.9902]
+2025-12-15 02:38:06:INFO:Epoch2 finishs.
+2025-12-15 02:38:06:INFO:Epoch [2/100], Mean train loss [0.9581],Mean valid loss [0.9061]
+2025-12-15 02:38:08:INFO:Epoch3 finishs.
+2025-12-15 02:38:08:INFO:Epoch [3/100], Mean train loss [0.8192],Mean valid loss [0.7085]
+2025-12-15 02:38:10:INFO:Epoch4 finishs.
+2025-12-15 02:38:10:INFO:Epoch [4/100], Mean train loss [0.5839],Mean valid loss [0.4509]
+2025-12-15 02:38:13:INFO:Epoch5 finishs.
+2025-12-15 02:38:13:INFO:Epoch [5/100], Mean train loss [0.3433],Mean valid loss [0.2439]
+2025-12-15 02:38:15:INFO:Epoch6 finishs.
+2025-12-15 02:38:15:INFO:Epoch [6/100], Mean train loss [0.1788],Mean valid loss [0.1247]
+2025-12-15 02:38:18:INFO:Epoch7 finishs.
+2025-12-15 02:38:18:INFO:Epoch [7/100], Mean train loss [0.0954],Mean valid loss [0.0724]
+2025-12-15 02:38:20:INFO:Epoch8 finishs.
+2025-12-15 02:38:20:INFO:Epoch [8/100], Mean train loss [0.0600],Mean valid loss [0.0501]
+2025-12-15 02:38:23:INFO:Epoch9 finishs.
+2025-12-15 02:38:23:INFO:Epoch [9/100], Mean train loss [0.0441],Mean valid loss [0.0389]
+2025-12-15 02:38:25:INFO:Epoch10 finishs.
+2025-12-15 02:38:25:INFO:Epoch [10/100], Mean train loss [0.0352],Mean valid loss [0.0316]
+2025-12-15 02:38:27:INFO:Epoch11 finishs.
+2025-12-15 02:38:27:INFO:Epoch [11/100], Mean train loss [0.0286],Mean valid loss [0.0252]
+2025-12-15 02:38:30:INFO:Epoch12 finishs.
+2025-12-15 02:38:30:INFO:Epoch [12/100], Mean train loss [0.0217],Mean valid loss [0.0178]
+2025-12-15 02:38:32:INFO:Epoch13 finishs.
+2025-12-15 02:38:32:INFO:Epoch [13/100], Mean train loss [0.0144],Mean valid loss [0.0111]
+2025-12-15 02:38:35:INFO:Epoch14 finishs.
+2025-12-15 02:38:35:INFO:Epoch [14/100], Mean train loss [0.0089],Mean valid loss [0.0071]
+2025-12-15 02:38:37:INFO:Epoch15 finishs.
+2025-12-15 02:38:37:INFO:Epoch [15/100], Mean train loss [0.0059],Mean valid loss [0.0049]
+2025-12-15 02:38:39:INFO:Epoch16 finishs.
+2025-12-15 02:38:39:INFO:Epoch [16/100], Mean train loss [0.0043],Mean valid loss [0.0037]
+2025-12-15 02:38:42:INFO:Epoch17 finishs.
+2025-12-15 02:38:42:INFO:Epoch [17/100], Mean train loss [0.0034],Mean valid loss [0.0030]
+2025-12-15 02:38:44:INFO:Epoch18 finishs.
+2025-12-15 02:38:44:INFO:Epoch [18/100], Mean train loss [0.0028],Mean valid loss [0.0026]
+2025-12-15 02:38:47:INFO:Epoch19 finishs.
+2025-12-15 02:38:47:INFO:Epoch [19/100], Mean train loss [0.0024],Mean valid loss [0.0022]
+2025-12-15 02:38:49:INFO:Epoch20 finishs.
+2025-12-15 02:38:49:INFO:Epoch [20/100], Mean train loss [0.0022],Mean valid loss [0.0020]
+2025-12-15 02:38:51:INFO:Epoch21 finishs.
+2025-12-15 02:38:51:INFO:Epoch [21/100], Mean train loss [0.0020],Mean valid loss [0.0019]
+2025-12-15 02:38:54:INFO:Epoch22 finishs.
+2025-12-15 02:38:54:INFO:Epoch [22/100], Mean train loss [0.0018],Mean valid loss [0.0018]
+2025-12-15 02:38:56:INFO:Epoch23 finishs.
+2025-12-15 02:38:56:INFO:Epoch [23/100], Mean train loss [0.0017],Mean valid loss [0.0017]
+2025-12-15 02:38:59:INFO:Epoch24 finishs.
+2025-12-15 02:38:59:INFO:Epoch [24/100], Mean train loss [0.0016],Mean valid loss [0.0016]
+2025-12-15 02:39:01:INFO:Epoch25 finishs.
+2025-12-15 02:39:01:INFO:Epoch [25/100], Mean train loss [0.0016],Mean valid loss [0.0015]
+2025-12-15 02:39:03:INFO:Epoch26 finishs.
+2025-12-15 02:39:03:INFO:Epoch [26/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 02:39:06:INFO:Epoch27 finishs.
+2025-12-15 02:39:06:INFO:Epoch [27/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 02:39:08:INFO:Epoch28 finishs.
+2025-12-15 02:39:08:INFO:Epoch [28/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:39:11:INFO:Epoch29 finishs.
+2025-12-15 02:39:11:INFO:Epoch [29/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:39:13:INFO:Epoch30 finishs.
+2025-12-15 02:39:13:INFO:Epoch [30/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 02:39:16:INFO:Epoch31 finishs.
+2025-12-15 02:39:16:INFO:Epoch [31/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:39:18:INFO:Epoch32 finishs.
+2025-12-15 02:39:18:INFO:Epoch [32/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:39:18:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:39:20:INFO:Epoch33 finishs.
+2025-12-15 02:39:20:INFO:Epoch [33/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:39:23:INFO:Epoch34 finishs.
+2025-12-15 02:39:23:INFO:Epoch [34/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:39:23:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:39:25:INFO:Epoch35 finishs.
+2025-12-15 02:39:25:INFO:Epoch [35/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:39:28:INFO:Epoch36 finishs.
+2025-12-15 02:39:28:INFO:Epoch [36/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:39:28:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:39:30:INFO:Epoch37 finishs.
+2025-12-15 02:39:30:INFO:Epoch [37/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:39:32:INFO:Epoch38 finishs.
+2025-12-15 02:39:32:INFO:Epoch [38/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:39:32:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:39:35:INFO:Epoch39 finishs.
+2025-12-15 02:39:35:INFO:Epoch [39/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:39:37:INFO:Epoch40 finishs.
+2025-12-15 02:39:37:INFO:Epoch [40/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:39:37:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:39:40:INFO:Epoch41 finishs.
+2025-12-15 02:39:40:INFO:Epoch [41/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:39:42:INFO:Epoch42 finishs.
+2025-12-15 02:39:42:INFO:Epoch [42/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:39:42:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:39:45:INFO:Epoch43 finishs.
+2025-12-15 02:39:45:INFO:Epoch [43/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:39:45:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:39:47:INFO:Epoch44 finishs.
+2025-12-15 02:39:47:INFO:Epoch [44/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:39:49:INFO:Epoch45 finishs.
+2025-12-15 02:39:49:INFO:Epoch [45/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:39:49:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:39:52:INFO:Epoch46 finishs.
+2025-12-15 02:39:52:INFO:Epoch [46/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:39:52:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:39:54:INFO:Epoch47 finishs.
+2025-12-15 02:39:54:INFO:Epoch [47/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:39:57:INFO:Epoch48 finishs.
+2025-12-15 02:39:57:INFO:Epoch [48/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:39:57:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:39:59:INFO:Epoch49 finishs.
+2025-12-15 02:39:59:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:39:59:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:40:01:INFO:Epoch50 finishs.
+2025-12-15 02:40:01:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:40:04:INFO:Epoch51 finishs.
+2025-12-15 02:40:04:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:40:04:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:40:06:INFO:Epoch52 finishs.
+2025-12-15 02:40:06:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:40:06:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:40:09:INFO:Epoch53 finishs.
+2025-12-15 02:40:09:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:40:11:INFO:Epoch54 finishs.
+2025-12-15 02:40:11:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:40:11:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:40:13:INFO:Epoch55 finishs.
+2025-12-15 02:40:13:INFO:Epoch [55/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:40:13:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:40:16:INFO:Epoch56 finishs.
+2025-12-15 02:40:16:INFO:Epoch [56/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:40:16:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:40:18:INFO:Epoch57 finishs.
+2025-12-15 02:40:18:INFO:Epoch [57/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:40:21:INFO:Epoch58 finishs.
+2025-12-15 02:40:21:INFO:Epoch [58/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:21:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:40:23:INFO:Epoch59 finishs.
+2025-12-15 02:40:23:INFO:Epoch [59/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:23:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:40:26:INFO:Epoch60 finishs.
+2025-12-15 02:40:26:INFO:Epoch [60/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:26:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:40:28:INFO:Epoch61 finishs.
+2025-12-15 02:40:28:INFO:Epoch [61/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:30:INFO:Epoch62 finishs.
+2025-12-15 02:40:30:INFO:Epoch [62/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:30:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:40:33:INFO:Epoch63 finishs.
+2025-12-15 02:40:33:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:33:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:40:35:INFO:Epoch64 finishs.
+2025-12-15 02:40:35:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:35:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:40:38:INFO:Epoch65 finishs.
+2025-12-15 02:40:38:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:38:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:40:40:INFO:Epoch66 finishs.
+2025-12-15 02:40:40:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:42:INFO:Epoch67 finishs.
+2025-12-15 02:40:42:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:42:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:40:45:INFO:Epoch68 finishs.
+2025-12-15 02:40:45:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:45:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:40:47:INFO:Epoch69 finishs.
+2025-12-15 02:40:47:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:47:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:40:50:INFO:Epoch70 finishs.
+2025-12-15 02:40:50:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:50:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:40:52:INFO:Epoch71 finishs.
+2025-12-15 02:40:52:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:55:INFO:Epoch72 finishs.
+2025-12-15 02:40:55:INFO:Epoch [72/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:55:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:40:57:INFO:Epoch73 finishs.
+2025-12-15 02:40:57:INFO:Epoch [73/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:57:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:40:59:INFO:Epoch74 finishs.
+2025-12-15 02:40:59:INFO:Epoch [74/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:40:59:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:41:02:INFO:Epoch75 finishs.
+2025-12-15 02:41:02:INFO:Epoch [75/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:41:02:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:41:04:INFO:Epoch76 finishs.
+2025-12-15 02:41:04:INFO:Epoch [76/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:41:07:INFO:Epoch77 finishs.
+2025-12-15 02:41:07:INFO:Epoch [77/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:41:07:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:41:09:INFO:Epoch78 finishs.
+2025-12-15 02:41:09:INFO:Epoch [78/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:41:09:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:41:11:INFO:Epoch79 finishs.
+2025-12-15 02:41:11:INFO:Epoch [79/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:41:11:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:41:14:INFO:Epoch80 finishs.
+2025-12-15 02:41:14:INFO:Epoch [80/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:41:14:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:41:16:INFO:Epoch81 finishs.
+2025-12-15 02:41:16:INFO:Epoch [81/100], Mean train loss [0.0009],Mean valid loss [0.0009]
+2025-12-15 02:41:16:INFO:No improvement, patience counter: 5/5
+2025-12-15 02:41:16:INFO:Early stopping at epoch 81
+2025-12-15 02:41:18:INFO:Connections per pixel is 199.99997142857146 pixels, NCF=0.3750000334821458
+2025-12-15 02:41:18:INFO:Optical model build successfully
+2025-12-15 02:41:18:INFO:Start training with param={'number': 15, 'px': 1.4e-05, 'N_mod': 120, 'd': 0.0736842}
+2025-12-15 02:41:43:INFO:Epoch1 finishs.
+2025-12-15 02:41:43:INFO:Epoch [1/100], Mean train loss [1.0011],Mean valid loss [0.9893]
+2025-12-15 02:41:45:INFO:Epoch2 finishs.
+2025-12-15 02:41:45:INFO:Epoch [2/100], Mean train loss [0.9553],Mean valid loss [0.8990]
+2025-12-15 02:41:48:INFO:Epoch3 finishs.
+2025-12-15 02:41:48:INFO:Epoch [3/100], Mean train loss [0.8022],Mean valid loss [0.6793]
+2025-12-15 02:41:50:INFO:Epoch4 finishs.
+2025-12-15 02:41:50:INFO:Epoch [4/100], Mean train loss [0.5499],Mean valid loss [0.4174]
+2025-12-15 02:41:52:INFO:Epoch5 finishs.
+2025-12-15 02:41:52:INFO:Epoch [5/100], Mean train loss [0.3154],Mean valid loss [0.2228]
+2025-12-15 02:41:55:INFO:Epoch6 finishs.
+2025-12-15 02:41:55:INFO:Epoch [6/100], Mean train loss [0.1644],Mean valid loss [0.1157]
+2025-12-15 02:41:57:INFO:Epoch7 finishs.
+2025-12-15 02:41:57:INFO:Epoch [7/100], Mean train loss [0.0886],Mean valid loss [0.0669]
+2025-12-15 02:42:00:INFO:Epoch8 finishs.
+2025-12-15 02:42:00:INFO:Epoch [8/100], Mean train loss [0.0549],Mean valid loss [0.0452]
+2025-12-15 02:42:02:INFO:Epoch9 finishs.
+2025-12-15 02:42:02:INFO:Epoch [9/100], Mean train loss [0.0389],Mean valid loss [0.0334]
+2025-12-15 02:42:05:INFO:Epoch10 finishs.
+2025-12-15 02:42:05:INFO:Epoch [10/100], Mean train loss [0.0292],Mean valid loss [0.0254]
+2025-12-15 02:42:07:INFO:Epoch11 finishs.
+2025-12-15 02:42:07:INFO:Epoch [11/100], Mean train loss [0.0224],Mean valid loss [0.0196]
+2025-12-15 02:42:09:INFO:Epoch12 finishs.
+2025-12-15 02:42:09:INFO:Epoch [12/100], Mean train loss [0.0174],Mean valid loss [0.0153]
+2025-12-15 02:42:12:INFO:Epoch13 finishs.
+2025-12-15 02:42:12:INFO:Epoch [13/100], Mean train loss [0.0136],Mean valid loss [0.0119]
+2025-12-15 02:42:14:INFO:Epoch14 finishs.
+2025-12-15 02:42:14:INFO:Epoch [14/100], Mean train loss [0.0106],Mean valid loss [0.0093]
+2025-12-15 02:42:17:INFO:Epoch15 finishs.
+2025-12-15 02:42:17:INFO:Epoch [15/100], Mean train loss [0.0082],Mean valid loss [0.0071]
+2025-12-15 02:42:19:INFO:Epoch16 finishs.
+2025-12-15 02:42:19:INFO:Epoch [16/100], Mean train loss [0.0063],Mean valid loss [0.0055]
+2025-12-15 02:42:21:INFO:Epoch17 finishs.
+2025-12-15 02:42:21:INFO:Epoch [17/100], Mean train loss [0.0049],Mean valid loss [0.0043]
+2025-12-15 02:42:24:INFO:Epoch18 finishs.
+2025-12-15 02:42:24:INFO:Epoch [18/100], Mean train loss [0.0039],Mean valid loss [0.0035]
+2025-12-15 02:42:26:INFO:Epoch19 finishs.
+2025-12-15 02:42:26:INFO:Epoch [19/100], Mean train loss [0.0032],Mean valid loss [0.0029]
+2025-12-15 02:42:29:INFO:Epoch20 finishs.
+2025-12-15 02:42:29:INFO:Epoch [20/100], Mean train loss [0.0027],Mean valid loss [0.0025]
+2025-12-15 02:42:31:INFO:Epoch21 finishs.
+2025-12-15 02:42:31:INFO:Epoch [21/100], Mean train loss [0.0024],Mean valid loss [0.0022]
+2025-12-15 02:42:33:INFO:Epoch22 finishs.
+2025-12-15 02:42:33:INFO:Epoch [22/100], Mean train loss [0.0021],Mean valid loss [0.0020]
+2025-12-15 02:42:36:INFO:Epoch23 finishs.
+2025-12-15 02:42:36:INFO:Epoch [23/100], Mean train loss [0.0019],Mean valid loss [0.0018]
+2025-12-15 02:42:38:INFO:Epoch24 finishs.
+2025-12-15 02:42:38:INFO:Epoch [24/100], Mean train loss [0.0018],Mean valid loss [0.0017]
+2025-12-15 02:42:41:INFO:Epoch25 finishs.
+2025-12-15 02:42:41:INFO:Epoch [25/100], Mean train loss [0.0017],Mean valid loss [0.0016]
+2025-12-15 02:42:43:INFO:Epoch26 finishs.
+2025-12-15 02:42:43:INFO:Epoch [26/100], Mean train loss [0.0016],Mean valid loss [0.0015]
+2025-12-15 02:42:46:INFO:Epoch27 finishs.
+2025-12-15 02:42:46:INFO:Epoch [27/100], Mean train loss [0.0015],Mean valid loss [0.0015]
+2025-12-15 02:42:48:INFO:Epoch28 finishs.
+2025-12-15 02:42:48:INFO:Epoch [28/100], Mean train loss [0.0015],Mean valid loss [0.0014]
+2025-12-15 02:42:50:INFO:Epoch29 finishs.
+2025-12-15 02:42:50:INFO:Epoch [29/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:42:53:INFO:Epoch30 finishs.
+2025-12-15 02:42:53:INFO:Epoch [30/100], Mean train loss [0.0014],Mean valid loss [0.0014]
+2025-12-15 02:42:55:INFO:Epoch31 finishs.
+2025-12-15 02:42:55:INFO:Epoch [31/100], Mean train loss [0.0014],Mean valid loss [0.0013]
+2025-12-15 02:42:58:INFO:Epoch32 finishs.
+2025-12-15 02:42:58:INFO:Epoch [32/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:43:00:INFO:Epoch33 finishs.
+2025-12-15 02:43:00:INFO:Epoch [33/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:43:02:INFO:Epoch34 finishs.
+2025-12-15 02:43:02:INFO:Epoch [34/100], Mean train loss [0.0013],Mean valid loss [0.0013]
+2025-12-15 02:43:05:INFO:Epoch35 finishs.
+2025-12-15 02:43:05:INFO:Epoch [35/100], Mean train loss [0.0013],Mean valid loss [0.0012]
+2025-12-15 02:43:05:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:43:07:INFO:Epoch36 finishs.
+2025-12-15 02:43:07:INFO:Epoch [36/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:43:10:INFO:Epoch37 finishs.
+2025-12-15 02:43:10:INFO:Epoch [37/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:43:10:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:43:12:INFO:Epoch38 finishs.
+2025-12-15 02:43:12:INFO:Epoch [38/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:43:15:INFO:Epoch39 finishs.
+2025-12-15 02:43:15:INFO:Epoch [39/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:43:15:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:43:17:INFO:Epoch40 finishs.
+2025-12-15 02:43:17:INFO:Epoch [40/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:43:19:INFO:Epoch41 finishs.
+2025-12-15 02:43:19:INFO:Epoch [41/100], Mean train loss [0.0012],Mean valid loss [0.0012]
+2025-12-15 02:43:19:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:43:22:INFO:Epoch42 finishs.
+2025-12-15 02:43:22:INFO:Epoch [42/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:43:22:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:43:24:INFO:Epoch43 finishs.
+2025-12-15 02:43:24:INFO:Epoch [43/100], Mean train loss [0.0012],Mean valid loss [0.0011]
+2025-12-15 02:43:27:INFO:Epoch44 finishs.
+2025-12-15 02:43:27:INFO:Epoch [44/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:43:27:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:43:29:INFO:Epoch45 finishs.
+2025-12-15 02:43:29:INFO:Epoch [45/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:43:29:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:43:31:INFO:Epoch46 finishs.
+2025-12-15 02:43:31:INFO:Epoch [46/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:43:34:INFO:Epoch47 finishs.
+2025-12-15 02:43:34:INFO:Epoch [47/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:43:34:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:43:36:INFO:Epoch48 finishs.
+2025-12-15 02:43:36:INFO:Epoch [48/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:43:36:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:43:39:INFO:Epoch49 finishs.
+2025-12-15 02:43:39:INFO:Epoch [49/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:43:41:INFO:Epoch50 finishs.
+2025-12-15 02:43:41:INFO:Epoch [50/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:43:41:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:43:44:INFO:Epoch51 finishs.
+2025-12-15 02:43:44:INFO:Epoch [51/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:43:44:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:43:46:INFO:Epoch52 finishs.
+2025-12-15 02:43:46:INFO:Epoch [52/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:43:48:INFO:Epoch53 finishs.
+2025-12-15 02:43:48:INFO:Epoch [53/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:43:48:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:43:51:INFO:Epoch54 finishs.
+2025-12-15 02:43:51:INFO:Epoch [54/100], Mean train loss [0.0011],Mean valid loss [0.0011]
+2025-12-15 02:43:51:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:43:53:INFO:Epoch55 finishs.
+2025-12-15 02:43:53:INFO:Epoch [55/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:43:56:INFO:Epoch56 finishs.
+2025-12-15 02:43:56:INFO:Epoch [56/100], Mean train loss [0.0011],Mean valid loss [0.0010]
+2025-12-15 02:43:56:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:43:58:INFO:Epoch57 finishs.
+2025-12-15 02:43:58:INFO:Epoch [57/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:43:58:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:44:00:INFO:Epoch58 finishs.
+2025-12-15 02:44:00:INFO:Epoch [58/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:00:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:44:03:INFO:Epoch59 finishs.
+2025-12-15 02:44:03:INFO:Epoch [59/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:05:INFO:Epoch60 finishs.
+2025-12-15 02:44:05:INFO:Epoch [60/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:05:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:44:08:INFO:Epoch61 finishs.
+2025-12-15 02:44:08:INFO:Epoch [61/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:08:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:44:10:INFO:Epoch62 finishs.
+2025-12-15 02:44:10:INFO:Epoch [62/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:12:INFO:Epoch63 finishs.
+2025-12-15 02:44:12:INFO:Epoch [63/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:12:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:44:15:INFO:Epoch64 finishs.
+2025-12-15 02:44:15:INFO:Epoch [64/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:15:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:44:17:INFO:Epoch65 finishs.
+2025-12-15 02:44:17:INFO:Epoch [65/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:17:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:44:20:INFO:Epoch66 finishs.
+2025-12-15 02:44:20:INFO:Epoch [66/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:20:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:44:22:INFO:Epoch67 finishs.
+2025-12-15 02:44:22:INFO:Epoch [67/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:25:INFO:Epoch68 finishs.
+2025-12-15 02:44:25:INFO:Epoch [68/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:25:INFO:No improvement, patience counter: 1/5
+2025-12-15 02:44:27:INFO:Epoch69 finishs.
+2025-12-15 02:44:27:INFO:Epoch [69/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:27:INFO:No improvement, patience counter: 2/5
+2025-12-15 02:44:29:INFO:Epoch70 finishs.
+2025-12-15 02:44:29:INFO:Epoch [70/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:29:INFO:No improvement, patience counter: 3/5
+2025-12-15 02:44:32:INFO:Epoch71 finishs.
+2025-12-15 02:44:32:INFO:Epoch [71/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:32:INFO:No improvement, patience counter: 4/5
+2025-12-15 02:44:34:INFO:Epoch72 finishs.
+2025-12-15 02:44:34:INFO:Epoch [72/100], Mean train loss [0.0010],Mean valid loss [0.0010]
+2025-12-15 02:44:34:INFO:No improvement, patience counter: 5/5
+2025-12-15 02:44:34:INFO:Early stopping at epoch 72

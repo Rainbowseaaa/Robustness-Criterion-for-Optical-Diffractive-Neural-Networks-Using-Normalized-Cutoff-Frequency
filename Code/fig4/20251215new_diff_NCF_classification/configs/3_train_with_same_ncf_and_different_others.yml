@@ -1,0 +1,14 @@
+===Model===: null
+DEBUG: true
+EXP_NAME: 3_model_with_same_ncf_and_different_params
+network:
+  lr: 0.001
+  pretrained: false
+seed: null
+train:
+  batch_size: 128
+  epochs: 5
+  image_res:
+  - 200
+  - 200
+  lr: 0.001

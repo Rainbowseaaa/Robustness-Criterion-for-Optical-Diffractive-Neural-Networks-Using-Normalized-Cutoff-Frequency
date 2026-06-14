@@ -1,0 +1,24 @@
+2025-12-15 17:59:05:INFO:Connections per pixel is 124.68750000000003 pixels, NCF=0.4450625869262865
+2025-12-15 17:59:05:INFO:Optical model build successfully
+2025-12-15 17:59:09:INFO:Model: model8, Layer: 1, Shiftx: 0.0, Loss: 0.12740816684038955, Accuracy: 0.964
+2025-12-15 17:59:10:INFO:Model: model8, Layer: 1, Shiftx: 0.15000000596046448, Loss: 0.14793153369469167, Accuracy: 0.9594
+2025-12-15 17:59:11:INFO:Model: model8, Layer: 1, Shiftx: 0.30000001192092896, Loss: 0.21156050290770922, Accuracy: 0.9456
+2025-12-15 17:59:12:INFO:Model: model8, Layer: 1, Shiftx: 0.45000001788139343, Loss: 0.4184518709212919, Accuracy: 0.9016
+2025-12-15 17:59:13:INFO:Model: model8, Layer: 1, Shiftx: 0.6000000238418579, Loss: 1.0267992404442798, Accuracy: 0.7047
+2025-12-15 17:59:14:INFO:Model: model8, Layer: 1, Shiftx: 0.75, Loss: 1.9976734058766425, Accuracy: 0.2795
+2025-12-15 17:59:15:INFO:Model: model8, Layer: 1, Shiftx: 0.9000000357627869, Loss: 2.470952863934674, Accuracy: 0.1149
+2025-12-15 17:59:16:INFO:Model: model8, Layer: 1, Shiftx: 1.0500000715255737, Loss: 2.264365558382831, Accuracy: 0.1933
+2025-12-15 17:59:17:INFO:Model: model8, Layer: 1, Shiftx: 1.2000000476837158, Loss: 1.8856242532971539, Accuracy: 0.3783
+2025-12-15 17:59:18:INFO:Model: model8, Layer: 1, Shiftz: 0.0, Loss: 0.12740816684038955, Accuracy: 0.964
+2025-12-15 17:59:19:INFO:Model: model8, Layer: 1, Shiftz: 1.662500023841858, Loss: 0.19011944571297756, Accuracy: 0.9545
+2025-12-15 17:59:20:INFO:Model: model8, Layer: 1, Shiftz: 3.325000047683716, Loss: 0.8446881095819836, Accuracy: 0.8245
+2025-12-15 17:59:22:INFO:Model: model8, Layer: 1, Shiftz: 4.987499713897705, Loss: 2.0852262611630596, Accuracy: 0.2675
+2025-12-15 17:59:23:INFO:Model: model8, Layer: 1, Shiftz: 6.650000095367432, Loss: 2.515129964562911, Accuracy: 0.0939
+2025-12-15 17:59:24:INFO:Model: model8, Layer: 1, Shiftz: 8.3125, Loss: 2.5506753257558317, Accuracy: 0.0853
+2025-12-15 17:59:25:INFO:Model: model8, Layer: 1, Shiftz: 9.97499942779541, Loss: 2.474735278117506, Accuracy: 0.073
+2025-12-15 17:59:26:INFO:Model: model8, Layer: 1, Shiftz: 11.637499809265137, Loss: 2.4926371755479257, Accuracy: 0.1217
+2025-12-15 17:59:27:INFO:Model: model8, Layer: 1, Shiftz: 13.300000190734863, Loss: 2.5584121806712092, Accuracy: 0.0977
+2025-12-15 17:59:28:INFO:Accuracy figure saved to ./results/1215-121342-model_with_different_structures-trWI/robustness_analysis-1215-1759041B77\combined_acc_impact.png
+2025-12-15 17:59:28:INFO:Loss figure saved to ./results/1215-121342-model_with_different_structures-trWI/robustness_analysis-1215-1759041B77\combined_loss_impact.png
+2025-12-15 17:59:28:INFO:Grouped accuracy means saved to ./results/1215-121342-model_with_different_structures-trWI/robustness_analysis-1215-1759041B77\grouped_acc_mean.csv
+2025-12-15 17:59:28:INFO:Grouped loss means saved to ./results/1215-121342-model_with_different_structures-trWI/robustness_analysis-1215-1759041B77\grouped_loss_mean.csv

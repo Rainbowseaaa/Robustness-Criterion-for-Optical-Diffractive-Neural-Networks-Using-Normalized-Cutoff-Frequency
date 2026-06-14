@@ -1,0 +1,15 @@
+===Model===: null
+DEBUG: true
+EXP_NAME: 3_model_with_different_params
+device: !!python/object/apply:torch.device
+- cuda
+network:
+  lr: 0.001
+  pretrained: false
+num_gpus: 1
+result_dir: ./results/0620-163639-3_model_with_different_params-8vzG
+seed: 8
+train:
+  batch_size: 128
+  epochs: 20
+  lr: 0.001

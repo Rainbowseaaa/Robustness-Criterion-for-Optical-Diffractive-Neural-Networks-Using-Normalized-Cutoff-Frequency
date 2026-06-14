@@ -1,0 +1,53 @@
+2025-10-28 21:10:04:INFO:EXP: 3_model_with_different_params
+2025-10-28 21:10:04:INFO:Using 1 NVIDIA GeForce RTX 4090 GPU(s)
+2025-10-28 21:10:04:INFO:params list is [[{'number': 1, 'px': 8e-06, 'N_mod': 100, 'd': 0.011278, 'crp': 4, 'image_res': [28, 28], 'sensor_N': 100}, {'number': 2, 'px': 8e-06, 'N_mod': 100, 'd': 0.011278, 'crp': 4, 'image_res': [84, 84], 'sensor_N': 100}]]
+2025-10-28 21:10:04:INFO:Connections per pixel is 93.74837500000001 pixels, NCF=1.066685155876035
+2025-10-28 21:10:04:INFO:Optical model build successfully
+2025-10-28 21:10:04:INFO:Connections per pixel is 93.74837500000001 pixels, NCF=1.066685155876035
+2025-10-28 21:10:04:INFO:Optical model build successfully
+2025-10-28 21:10:04:INFO:Connections per pixel is 93.74837500000001 pixels, NCF=1.066685155876035
+2025-10-28 21:10:04:INFO:Optical model build successfully
+2025-10-28 21:10:04:INFO:Start training with param={'number': 1, 'px': 8e-06, 'N_mod': 100, 'd': 0.011278, 'crp': 4, 'image_res': [28, 28], 'sensor_N': 100}
+2025-10-28 21:10:31:INFO:Epoch1 finishs.
+2025-10-28 21:10:31:INFO:Epoch [1/10], Mean train loss [1.0974],Mean train accuracies [0.7242]Mean valid loss [0.5242]Mean valid accuracies [0.8924] 
+2025-10-28 21:10:36:INFO:Epoch2 finishs.
+2025-10-28 21:10:36:INFO:Epoch [2/10], Mean train loss [0.4504],Mean train accuracies [0.9030]Mean valid loss [0.4095]Mean valid accuracies [0.9116] 
+2025-10-28 21:10:42:INFO:Epoch3 finishs.
+2025-10-28 21:10:42:INFO:Epoch [3/10], Mean train loss [0.3813],Mean train accuracies [0.9172]Mean valid loss [0.3701]Mean valid accuracies [0.9220] 
+2025-10-28 21:10:47:INFO:Epoch4 finishs.
+2025-10-28 21:10:47:INFO:Epoch [4/10], Mean train loss [0.3508],Mean train accuracies [0.9246]Mean valid loss [0.3474]Mean valid accuracies [0.9248] 
+2025-10-28 21:10:52:INFO:Epoch5 finishs.
+2025-10-28 21:10:52:INFO:Epoch [5/10], Mean train loss [0.3333],Mean train accuracies [0.9285]Mean valid loss [0.3355]Mean valid accuracies [0.9260] 
+2025-10-28 21:10:58:INFO:Epoch6 finishs.
+2025-10-28 21:10:58:INFO:Epoch [6/10], Mean train loss [0.3214],Mean train accuracies [0.9306]Mean valid loss [0.3279]Mean valid accuracies [0.9273] 
+2025-10-28 21:11:03:INFO:Epoch7 finishs.
+2025-10-28 21:11:03:INFO:Epoch [7/10], Mean train loss [0.3135],Mean train accuracies [0.9321]Mean valid loss [0.3167]Mean valid accuracies [0.9313] 
+2025-10-28 21:11:08:INFO:Epoch8 finishs.
+2025-10-28 21:11:08:INFO:Epoch [8/10], Mean train loss [0.3062],Mean train accuracies [0.9337]Mean valid loss [0.3126]Mean valid accuracies [0.9340] 
+2025-10-28 21:11:14:INFO:Epoch9 finishs.
+2025-10-28 21:11:14:INFO:Epoch [9/10], Mean train loss [0.3010],Mean train accuracies [0.9350]Mean valid loss [0.3075]Mean valid accuracies [0.9333] 
+2025-10-28 21:11:19:INFO:Epoch10 finishs.
+2025-10-28 21:11:19:INFO:Epoch [10/10], Mean train loss [0.2963],Mean train accuracies [0.9370]Mean valid loss [0.3057]Mean valid accuracies [0.9318] 
+2025-10-28 21:11:21:INFO:Connections per pixel is 93.74837500000001 pixels, NCF=1.066685155876035
+2025-10-28 21:11:21:INFO:Optical model build successfully
+2025-10-28 21:11:21:INFO:Start training with param={'number': 2, 'px': 8e-06, 'N_mod': 100, 'd': 0.011278, 'crp': 4, 'image_res': [84, 84], 'sensor_N': 100}
+2025-10-28 21:11:48:INFO:Epoch1 finishs.
+2025-10-28 21:11:48:INFO:Epoch [1/10], Mean train loss [1.6257],Mean train accuracies [0.6597]Mean valid loss [0.4106]Mean valid accuracies [0.8854] 
+2025-10-28 21:11:54:INFO:Epoch2 finishs.
+2025-10-28 21:11:54:INFO:Epoch [2/10], Mean train loss [0.3138],Mean train accuracies [0.9118]Mean valid loss [0.2654]Mean valid accuracies [0.9266] 
+2025-10-28 21:12:00:INFO:Epoch3 finishs.
+2025-10-28 21:12:00:INFO:Epoch [3/10], Mean train loss [0.2226],Mean train accuracies [0.9396]Mean valid loss [0.2077]Mean valid accuracies [0.9435] 
+2025-10-28 21:12:06:INFO:Epoch4 finishs.
+2025-10-28 21:12:06:INFO:Epoch [4/10], Mean train loss [0.1801],Mean train accuracies [0.9516]Mean valid loss [0.1847]Mean valid accuracies [0.9474] 
+2025-10-28 21:12:12:INFO:Epoch5 finishs.
+2025-10-28 21:12:12:INFO:Epoch [5/10], Mean train loss [0.1544],Mean train accuracies [0.9596]Mean valid loss [0.1602]Mean valid accuracies [0.9551] 
+2025-10-28 21:12:17:INFO:Epoch6 finishs.
+2025-10-28 21:12:17:INFO:Epoch [6/10], Mean train loss [0.1362],Mean train accuracies [0.9644]Mean valid loss [0.1474]Mean valid accuracies [0.9601] 
+2025-10-28 21:12:23:INFO:Epoch7 finishs.
+2025-10-28 21:12:23:INFO:Epoch [7/10], Mean train loss [0.1220],Mean train accuracies [0.9677]Mean valid loss [0.1450]Mean valid accuracies [0.9595] 
+2025-10-28 21:12:29:INFO:Epoch8 finishs.
+2025-10-28 21:12:29:INFO:Epoch [8/10], Mean train loss [0.1132],Mean train accuracies [0.9707]Mean valid loss [0.1310]Mean valid accuracies [0.9631] 
+2025-10-28 21:12:35:INFO:Epoch9 finishs.
+2025-10-28 21:12:35:INFO:Epoch [9/10], Mean train loss [0.1052],Mean train accuracies [0.9730]Mean valid loss [0.1310]Mean valid accuracies [0.9639] 
+2025-10-28 21:12:41:INFO:Epoch10 finishs.
+2025-10-28 21:12:41:INFO:Epoch [10/10], Mean train loss [0.0992],Mean train accuracies [0.9743]Mean valid loss [0.1261]Mean valid accuracies [0.9659] 

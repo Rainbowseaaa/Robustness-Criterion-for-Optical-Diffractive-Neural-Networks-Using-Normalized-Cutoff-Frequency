@@ -1,0 +1,17 @@
+===Model===: null
+DEBUG: true
+EXP_NAME: 1_linear_transform_model
+device: !!python/object/apply:torch.device
+- cuda
+network:
+  lr: 0.001
+  pretrained: false
+num_gpus: 1
+result_dir: ./results/1215-013649-1_linear_transform_model-YwfQ
+seed: 60
+train:
+  batch_size: 128
+  epochs: 100
+  lr: 0.001
+  min_delta: 2.0e-05
+  patience: 5

@@ -1,0 +1,14 @@
+===Model===: null
+DEBUG: true
+EXP_NAME: model_with_different_structures
+device: !!python/object/apply:torch.device
+- cuda
+network:
+  pretrained: false
+num_gpus: 1
+result_dir: ./results/1214-134845-model_with_different_structures-pbyc
+seed: 71
+train:
+  batch_size: 128
+  epochs: 20
+  lr: 0.001

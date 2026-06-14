@@ -1,0 +1,13 @@
+===Model===: null
+DEBUG: true
+EXP_NAME: 1_linear_transform_model
+network:
+  lr: 0.001
+  pretrained: false
+seed: null
+train:
+  batch_size: 128
+  epochs: 100
+  lr: 0.001
+  min_delta: 2.0e-05
+  patience: 5

@@ -1,0 +1,10 @@
+===Model===: null
+DEBUG: true
+EXP_NAME: model_with_different_structures
+network:
+  pretrained: false
+seed: null
+train:
+  batch_size: 128
+  epochs: 20
+  lr: 0.001
